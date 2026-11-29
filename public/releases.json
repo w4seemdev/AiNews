@@ -392,6 +392,15 @@
     ]
   },
   {
+    "id": "cbmickfvx3lxte81wi1wa1dpmxa4cknwxzlvqknsujhgdelmstlymze0ru9izgjwr3lumjfsxy1dwldh",
+    "lab": "Anthropic",
+    "title": "News",
+    "summary": "",
+    "date": "2026-11-19T18:08:01.000Z",
+    "category": "feature",
+    "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE81Wi1wa1dpMXA4ckNWXzlvQkNSUjhGdElMSTlyMzE0RU9iZGJwR3lUMjFSXy1DWldHaWhMZWsxQ2l3RzYzY001NENMalA4WS1xeVc0bUIzOTBlVG9UamNselBqT2ZSdzh1QnZUc2RJNFRTQQ?oc=5"
+  },
+  {
     "id": "https-blog-google-innovation-and-ai-technology-developers-tools-gemini-api-tool-",
     "lab": "Google DeepMind",
     "title": "Introducing Tool Retrieval in the Gemini API",
@@ -716,21 +725,6 @@
     ]
   },
   {
-    "id": "cbmiiafbvv95cuxooezpcuwyanbjn3atn3hwdgdnes1obvzxc1c5c2lwz3zzuwfwm2m2shfknhb2z3zl",
-    "lab": "Anthropic",
-    "title": "Donating Agent Skills to the Agentic AI Foundation",
-    "summary": "",
-    "date": "2026-10-22T07:00:00.000Z",
-    "category": "feature",
-    "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxOOEZpcUwyanBJN3AtN3hwdGdNeS1obVZxc1c5c2lWZ3ZZUWFWM2M2SHFKNHB2Z3ZlQndXWUNMU3NGU3g1NElZeEw1M1pHaUJOZzZqeWsxSlFDSzUwcGFVUmxOUDhuZklpeDZ1ODVQc2dHNnZkUnVSTjE1dzU5R1ZVcjJURHl6RW1z?oc=5",
-    "tags": [
-      "donating",
-      "agent",
-      "skills",
-      "agentic"
-    ]
-  },
-  {
     "id": "cbmiv0fvx3lxte9pbfh3azl4uddfvkrlzwvfzy1dvnu2wjjtbwzycmxkoex0szfhmexxzkh2weddbeq0",
     "lab": "xAI",
     "title": "Introducing the SpaceX Super Intelligence Partner Network",
@@ -761,6 +755,18 @@
     ]
   },
   {
+    "id": "cbmiu0fvx3lxtfbnslvnajjpukhdotzetth2mmrxmhhidu1jqul4zmuwu0d4quvtohptu3rfngftr05l",
+    "lab": "Anthropic",
+    "title": "Safeguards",
+    "summary": "",
+    "date": "2026-10-20T19:09:05.000Z",
+    "category": "feature",
+    "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTFBnSlVNajJPUkhDOTZETTh2MmRxMHhidU1jQUl4ZmUwU0d4QUVtOHptU3RFNGFtR05LUXA1bERWQUdYTVIzbmpsdkJfeHhLVHVzQmhr?oc=5",
+    "tags": [
+      "safeguards"
+    ]
+  },
+  {
     "id": "cbmiv0fvx3lxte1kck1smnp3z1lwz1vjwk1hmm9lyw1grnhuodnttwjuvs1tnutpdzu2yvdrrxrmbedy",
     "lab": "Anthropic",
     "title": "Announcements",
@@ -785,34 +791,6 @@
     ]
   },
   {
-    "id": "cbmix0fvx3lxtfbwmufbangwvddnuxbleefmoetsvfyzn3nsu1lvdvduql9infvtn0hfdevkns1yakjc",
-    "lab": "Anthropic",
-    "title": "Investing in the public benefit",
-    "summary": "",
-    "date": "2026-10-18T07:00:00.000Z",
-    "category": "feature",
-    "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFBWMUFBangwVDdnUXBLeEFmOEtSVFYzN3NSU1lVdVduQl9iNFVTN0hfdEVkNS1yakJCLWFtdkVqTXlLM1VhblU5empsdmVKTVNDVy1PZ1JoUW1HYUlLb0FV?oc=5",
-    "tags": [
-      "investing",
-      "public",
-      "benefit"
-    ]
-  },
-  {
-    "id": "cbmidefvx3lxte8zzvfudwfycc04rhnozhi0cghusxbutlk2rwzsunfky2mzewzry0nvav9ostjhbdvk",
-    "lab": "Anthropic",
-    "title": "Anthropic update on independent evaluators",
-    "summary": "",
-    "date": "2026-10-15T07:00:00.000Z",
-    "category": "feature",
-    "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE8zZVFudWFYcC04RHNOZHI0cGhuSXBUTlk2RWZsUnFkY2MzeWZRY0NVaV9OSTJHbDVkc3BBTHBWd1FKUDVCbjdYLTQtN2tGNUZXdnFYRmt2OUZTTzRoRVZNeWNteUE1Vy1DSXBGTTUxSFJqVmRf?oc=5",
-    "tags": [
-      "anthropic",
-      "independent",
-      "evaluators"
-    ]
-  },
-  {
     "id": "cbmiskfvx3lxte05zvhon0nkx3dmrnjrmgtrbdrqb1nlavretlkzzmvylwfrt1jnwkfhwg4xynlrqwqz",
     "lab": "Mistral",
     "title": "Timestral: Mistral's time-series foundation models",
@@ -825,6 +803,21 @@
       "mistral",
       "time",
       "series"
+    ]
+  },
+  {
+    "id": "cbmizkfvx3lxte5yttm0yuphdfbiujfdcnlzty1lvklpbgp4ztczuhjkzjgxsjbkckjsmdg2mhzwyui5",
+    "lab": "Anthropic",
+    "title": "Singapore office and government MOU",
+    "summary": "",
+    "date": "2026-10-14T07:00:00.000Z",
+    "category": "feature",
+    "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE5yTTM0YUphdFBiUjFDcnlZTy1lVklPbGp4ZTczUHJkZjgxSjBkckJSMDg2MHZwYUI5SkFGWlZlNHN4NFVQN3hDdERZSTFfVS1wNlZQRXV2YWE0ZnktZDFIZ3d0NEZLQQ?oc=5",
+    "tags": [
+      "singapore",
+      "office",
+      "government",
+      "mou"
     ]
   },
   {
