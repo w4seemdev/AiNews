@@ -5,15 +5,60 @@
     <link>https://ai-pulse.vercel.app</link>
     <description>Model, feature, API, and research drops from the top AI labs.</description>
     <language>en-us</language>
-    <lastBuildDate>Sun, 29 Nov 2026 14:58:43 GMT</lastBuildDate>
+    <lastBuildDate>Mon, 30 Nov 2026 18:15:27 GMT</lastBuildDate>
     <atom:link href="https://ai-pulse.vercel.app/feed.xml" rel="self" type="application/rss+xml"/>
     <item>
-      <title>Speech to Text</title>
-      <link>https://news.google.com/rss/articles/CBMiT0FVX3lxTE9oSEFrWTRnWnZIUlYtSU5LYjZRbFE4U3I5UGJBd0RrWDMwZ3MzVHppZjZGY3NDWkFnZy1PUlh6S0FhXzRtZWJwX0RmdXF2b3c?oc=5</link>
-      <guid isPermaLink="false">cbmit0fvx3lxte9osefrwtrnwnziulytsu5lyjzrbfe4u3i5ugjbd0rrwdmwz3mzvhppzjzgy3ndwkfn</guid>
-      <pubDate>Fri, 27 Nov 2026 07:29:13 GMT</pubDate>
-      <description>Source: DeepSeek</description>
-      <source url="https://ai-pulse.vercel.app">DeepSeek</source>
+      <title>Introducing Olmicro: Small, efficient hybrid models built in the open</title>
+      <link>https://huggingface.co/blog/allenai/olmicro</link>
+      <guid isPermaLink="false">https-huggingface-co-blog-allenai-olmicro</guid>
+      <pubDate>Mon, 30 Nov 2026 16:17:39 GMT</pubDate>
+      <description>Source: Hugging Face</description>
+      <source url="https://ai-pulse.vercel.app">Hugging Face</source>
+      <category>model</category>
+    </item>
+    <item>
+      <title>Granite Docling V2: Compact Vision-Language Models for End-to-End Document Conversion</title>
+      <link>https://huggingface.co/blog/ibm-granite/granite-docling-v2-compact-vision-language-models</link>
+      <guid isPermaLink="false">https-huggingface-co-blog-ibm-granite-granite-docling-v2-compact-vision-language</guid>
+      <pubDate>Mon, 30 Nov 2026 15:10:01 GMT</pubDate>
+      <description>Source: Hugging Face</description>
+      <source url="https://ai-pulse.vercel.app">Hugging Face</source>
+      <category>model</category>
+    </item>
+    <item>
+      <title>We&apos;re rolling out a new model training control for Search Services History.</title>
+      <link>https://blog.google/products-and-platforms/products/search/search-services-history-controls/</link>
+      <guid isPermaLink="false">https-blog-google-products-and-platforms-products-search-search-services-history</guid>
+      <pubDate>Mon, 30 Nov 2026 15:00:00 GMT</pubDate>
+      <description>Manage your Google data with a new setting that lets you opt out of AI training while keeping your Search, Maps, and Shopping history. Update yours. (Source: Google DeepMind)</description>
+      <source url="https://ai-pulse.vercel.app">Google DeepMind</source>
+      <category>feature</category>
+    </item>
+    <item>
+      <title>Mistral Multimodal Embed, aka Clipstral</title>
+      <link>https://news.google.com/rss/articles/CBMiXkFVX3lxTE1jZHdoSnhqRTI1cjdIQnFncDBCWmFQMVRyVHpJdHc5WTRqZGRIQWN3X1lLRmxUdzI5VVhHTVhaVGlyVGFoVjdXSFZCa25QLWxvN1NhMkJiXzRRc0hnWlE?oc=5</link>
+      <guid isPermaLink="false">cbmixkfvx3lxte1jzhdosnhqrti1cjdiqnfncdbcwmfqmvryvhpjdhc5wtrqzgriqwn3x1llrmxudzi5</guid>
+      <pubDate>Mon, 30 Nov 2026 14:42:57 GMT</pubDate>
+      <description>Source: Mistral</description>
+      <source url="https://ai-pulse.vercel.app">Mistral</source>
+      <category>feature</category>
+    </item>
+    <item>
+      <title>AutoFA: Towards Targeted AI Improvement</title>
+      <link>https://huggingface.co/blog/nvidia/autofa</link>
+      <guid isPermaLink="false">https-huggingface-co-blog-nvidia-autofa</guid>
+      <pubDate>Mon, 30 Nov 2026 13:56:10 GMT</pubDate>
+      <description>Source: Hugging Face</description>
+      <source url="https://ai-pulse.vercel.app">Hugging Face</source>
+      <category>feature</category>
+    </item>
+    <item>
+      <title>Edge AI in wonderland</title>
+      <link>https://huggingface.co/blog/Arm/edge-ai-in-wonderland</link>
+      <guid isPermaLink="false">https-huggingface-co-blog-arm-edge-ai-in-wonderland</guid>
+      <pubDate>Mon, 30 Nov 2026 11:16:32 GMT</pubDate>
+      <description>Source: Hugging Face</description>
+      <source url="https://ai-pulse.vercel.app">Hugging Face</source>
       <category>feature</category>
     </item>
     <item>
@@ -35,28 +80,10 @@
       <category>feature</category>
     </item>
     <item>
-      <title>Building on Nemotron 3.5 Parse: Open Data, Fine-Tuning, and Faster Inference</title>
-      <link>https://huggingface.co/blog/nvidia/building-on-nemotron-35-parse-open-data-fine-tunin</link>
-      <guid isPermaLink="false">https-huggingface-co-blog-nvidia-building-on-nemotron-35-parse-open-data-fine-tu</guid>
-      <pubDate>Thu, 26 Nov 2026 05:05:36 GMT</pubDate>
-      <description>Source: Hugging Face</description>
-      <source url="https://ai-pulse.vercel.app">Hugging Face</source>
-      <category>feature</category>
-    </item>
-    <item>
       <title>Swarms, Flocks, Gangs: How to build, train, and evaluate multi-agent systems</title>
       <link>https://huggingface.co/blog/training-swarms</link>
       <guid isPermaLink="false">https-huggingface-co-blog-training-swarms</guid>
       <pubDate>Thu, 26 Nov 2026 00:00:00 GMT</pubDate>
-      <description>Source: Hugging Face</description>
-      <source url="https://ai-pulse.vercel.app">Hugging Face</source>
-      <category>feature</category>
-    </item>
-    <item>
-      <title>Where scientists draw the line on AI agents</title>
-      <link>https://huggingface.co/blog/allenai/where-scientists-draw-the-line-on-ai-agents</link>
-      <guid isPermaLink="false">https-huggingface-co-blog-allenai-where-scientists-draw-the-line-on-ai-agents</guid>
-      <pubDate>Wed, 25 Nov 2026 18:52:55 GMT</pubDate>
       <description>Source: Hugging Face</description>
       <source url="https://ai-pulse.vercel.app">Hugging Face</source>
       <category>feature</category>
@@ -224,24 +251,6 @@
       <category>feature</category>
     </item>
     <item>
-      <title>Welcome Inkling 2 Mini, Cutting-edge Performance for your Local Setup</title>
-      <link>https://huggingface.co/blog/inkling2mini</link>
-      <guid isPermaLink="false">https-huggingface-co-blog-inkling2mini</guid>
-      <pubDate>Fri, 20 Nov 2026 00:00:00 GMT</pubDate>
-      <description>Source: Hugging Face</description>
-      <source url="https://ai-pulse.vercel.app">Hugging Face</source>
-      <category>feature</category>
-    </item>
-    <item>
-      <title>Introducing harness adapters: adapt your favorite model to your harness to improve performance and cost</title>
-      <link>https://huggingface.co/blog/harness-adapters-at-scale</link>
-      <guid isPermaLink="false">https-huggingface-co-blog-harness-adapters-at-scale</guid>
-      <pubDate>Fri, 20 Nov 2026 00:00:00 GMT</pubDate>
-      <description>Source: Hugging Face</description>
-      <source url="https://ai-pulse.vercel.app">Hugging Face</source>
-      <category>model</category>
-    </item>
-    <item>
       <title>News</title>
       <link>https://news.google.com/rss/articles/CBMickFVX3lxTE81Wi1wa1dpMXA4ckNWXzlvQkNSUjhGdElMSTlyMzE0RU9iZGJwR3lUMjFSXy1DWldHaWhMZWsxQ2l3RzYzY001NENMalA4WS1xeVc0bUIzOTBlVG9UamNselBqT2ZSdzh1QnZUc2RJNFRTQQ?oc=5</link>
       <guid isPermaLink="false">cbmickfvx3lxte81wi1wa1dpmxa4cknwxzlvqknsujhgdelmstlymze0ru9izgjwr3lumjfsxy1dwldh</guid>
@@ -305,15 +314,6 @@
       <category>feature</category>
     </item>
     <item>
-      <title>Put Gemini to work for you</title>
-      <link>https://blog.google/innovation-and-ai/products/gemini-app/tasks-in-gemini-free-new-features/</link>
-      <guid isPermaLink="false">https-blog-google-innovation-and-ai-products-gemini-app-tasks-in-gemini-free-new</guid>
-      <pubDate>Tue, 17 Nov 2026 17:00:00 GMT</pubDate>
-      <description>Tasks in Gemini is now free of charge in six countries, with new features starting in the U.S. and deeper Google Workspace integration to get things done on your behalf. (Source: Google DeepMind)</description>
-      <source url="https://ai-pulse.vercel.app">Google DeepMind</source>
-      <category>feature</category>
-    </item>
-    <item>
       <title>Building an accounting team with Grok Bot</title>
       <link>https://news.google.com/rss/articles/CBMiTkFVX3lxTE1xRHNKams0VnF1WVpQLV9yZ2JjYVFZZzZ5ZGx1cWNDMm9wTUlfcXA5Y1phaVBRLVdKN0Q0R3B4T21iUDJCMjFVcFkzVjBTUQ?oc=5</link>
       <guid isPermaLink="false">cbmitkfvx3lxte1xrhnkams0vnf1wvpqlv9yz2jjyvfzzzz5zgx1cwndmm9wtulfcxa5y1phavbrlvdk</guid>
@@ -323,28 +323,10 @@
       <category>feature</category>
     </item>
     <item>
-      <title>Conversation Title</title>
-      <link>https://news.google.com/rss/articles/CBMiZ0FVX3lxTFBWNzAxcFFRMXROTDduSWV2ZWM1NWZZUXpQVlBsOE9WNXV6YzVXUWk5emNWNTlkRUlicnlzdkVDdjI4UFpOWnc4eEc4TFhvS2lnRUxKSkVQMUpHbmlwSDV6a0N6dHVUU1k?oc=5</link>
-      <guid isPermaLink="false">cbmiz0fvx3lxtfbwnzaxcffrmxrotdduswv2zwm1nwzzuxpqvlbsoe9wnxv6yzvxuwk5emnwntlkruli</guid>
-      <pubDate>Fri, 13 Nov 2026 15:01:35 GMT</pubDate>
-      <description>Source: DeepSeek</description>
-      <source url="https://ai-pulse.vercel.app">DeepSeek</source>
-      <category>feature</category>
-    </item>
-    <item>
       <title>Model Content Safety</title>
       <link>https://news.google.com/rss/articles/CBMiV0FVX3lxTFBvX0NrYjA4TGZlVlpMbjZBQ2FKQjlNMmx4ZUJuaHdJMmtNQTRVNFJSTldMbUtrbUx1eVJVb1NtSWxfLUNvM2RLSkoyeDRocm82ZW5fWHM3bw?oc=5</link>
       <guid isPermaLink="false">cbmiv0fvx3lxtfbvx0nryja4tgzlvlpmbjzbq2fkqjlnmmx4zujuahdjmmtnqtrvnfjstldmbutrbux1</guid>
       <pubDate>Fri, 13 Nov 2026 15:01:35 GMT</pubDate>
-      <description>Source: DeepSeek</description>
-      <source url="https://ai-pulse.vercel.app">DeepSeek</source>
-      <category>feature</category>
-    </item>
-    <item>
-      <title>User Metadata Marker</title>
-      <link>https://news.google.com/rss/articles/CBMiY0FVX3lxTE5lMnVGSEVab3YtbVpJOTlrYVhNRFU5cWtIenhQazdBcENpanZwTERacF9TUGc0eUhVQWZ1bEVlbnBkLWM5Z3NEcnJQQ0RvdjFSeEh4b1pkaVhXN2ZJMS00TWhjQQ?oc=5</link>
-      <guid isPermaLink="false">cbmiy0fvx3lxte5lmnvgsevab3ytbvpjotlryvhnrfu5cwtienhqazdbcenpanzwteracf9tugc0euhv</guid>
-      <pubDate>Fri, 13 Nov 2026 15:01:34 GMT</pubDate>
       <description>Source: DeepSeek</description>
       <source url="https://ai-pulse.vercel.app">DeepSeek</source>
       <category>feature</category>
@@ -395,13 +377,31 @@
       <category>feature</category>
     </item>
     <item>
-      <title>Web Tools</title>
-      <link>https://news.google.com/rss/articles/CBMiW0FVX3lxTE5xVkJ6SVJORkF1bTNJVlJ0aXItUGV3SFdaQ016TTc2a01yZUgtUUZ5dzljMTU1T1h0bDBWelhydUFpWFpTZ3k4bzVZSFV0YlZKSDloOUlnMjhKMkE?oc=5</link>
-      <guid isPermaLink="false">cbmiw0fvx3lxte5xvkj6svjorkf1btnjvlj0axitugv3sfdaq016ttc2a01yzugtuuz5dzljmtu1t1h0</guid>
-      <pubDate>Fri, 13 Nov 2026 14:38:57 GMT</pubDate>
+      <title>Build a Chatbot</title>
+      <link>https://news.google.com/rss/articles/CBMiY0FVX3lxTE9VbEozRDl2STRRYTdmYlVkVHVJQ1l2dTJPY3RHeVhhWnNCOEFlUlJSZTZGRUFfM2d5MkVUdUdZakJqMGpHb0VSOXhHX0hJT1NNLTlaSzBFMUcwOEJWUlluMDloOA?oc=5</link>
+      <guid isPermaLink="false">cbmiy0fvx3lxte9vbeozrdl2strrytdmylvkvhvjq1l2dtjpy3rhevhhwnncoefluljsztzgruffm2d5</guid>
+      <pubDate>Fri, 13 Nov 2026 14:38:56 GMT</pubDate>
       <description>Source: DeepSeek</description>
       <source url="https://ai-pulse.vercel.app">DeepSeek</source>
       <category>feature</category>
+    </item>
+    <item>
+      <title>File Parsing</title>
+      <link>https://news.google.com/rss/articles/CBMiZEFVX3lxTE4wbzY1STktdHFzUlBRMlFLc1MzN055cjJYXzZNcmxsSFhzTzZfWndIUTNBdnNGaWlTRDZYODd0bUNSXy1VV2ZmYXM3dTJMVDcxNmRqalZCZExUMU5RWHJYMzBPeEM?oc=5</link>
+      <guid isPermaLink="false">cbmizefvx3lxte4wbzy1stktdhfzulbrmlflc1mzn055cjjyxzzncmxssfhztzzfwndiutnbdnngawlt</guid>
+      <pubDate>Fri, 13 Nov 2026 14:38:55 GMT</pubDate>
+      <description>Source: DeepSeek</description>
+      <source url="https://ai-pulse.vercel.app">DeepSeek</source>
+      <category>feature</category>
+    </item>
+    <item>
+      <title>The full DeepSeek App experience, now via API</title>
+      <link>https://news.google.com/rss/articles/CBMiWkFVX3lxTFAwb3ptZlJyME5OaXZIY0xraVNmY0FmY1AwRUdwNF9TTWhHbTRjcGk5UHJveTIyQ04yZzJOUEJUd3d1UG0wejVWQ3pSTkZzTGk1TFRIal9WWEFyUQ?oc=5</link>
+      <guid isPermaLink="false">cbmiwkfvx3lxtfawb3ptzljyme5oaxziy0xravnmy0fmy1awrudwnf9ttwhhbtrjcgk5uhjvetiyq04y</guid>
+      <pubDate>Fri, 13 Nov 2026 08:00:00 GMT</pubDate>
+      <description>Source: DeepSeek</description>
+      <source url="https://ai-pulse.vercel.app">DeepSeek</source>
+      <category>api</category>
     </item>
     <item>
       <title>Introducing Grok Bot 1.0</title>
@@ -438,6 +438,15 @@
       <description>Source: xAI</description>
       <source url="https://ai-pulse.vercel.app">xAI</source>
       <category>feature</category>
+    </item>
+    <item>
+      <title>Messages API</title>
+      <link>https://news.google.com/rss/articles/CBMiXkFVX3lxTE9NSnFFYWJ1S2pGNC1PQkR5ZWJGSUpNcDJUWkNYMS1ITkVfX1p1QUo5ZnRLN0lGckhxUDZ4MjhGcVZwdzJrdENLcG56MzQ2emVwYXVHYV9lU3dqaHNhQVE?oc=5</link>
+      <guid isPermaLink="false">cbmixkfvx3lxte9nsnffywj1s2pgnc1pqkr5zwjgsupncdjuwknyms1itkvfx1p1quo5znrln0lgckhx</guid>
+      <pubDate>Fri, 30 Oct 2026 10:59:04 GMT</pubDate>
+      <description>Source: DeepSeek</description>
+      <source url="https://ai-pulse.vercel.app">DeepSeek</source>
+      <category>api</category>
     </item>
     <item>
       <title>Mistral Large 4 (Le Chonk) is now open weight</title>
@@ -537,15 +546,6 @@
       <description>Source: xAI</description>
       <source url="https://ai-pulse.vercel.app">xAI</source>
       <category>model</category>
-    </item>
-    <item>
-      <title>Strengthening our defenses against distillation attacks</title>
-      <link>https://news.google.com/rss/articles/CBMiYkFVX3lxTFBhWjFvMDhlcHFwVkRUdVF0NVlFT3JVaHBxTmpLMUFlZUhtM3U1ZExneVRhVnlnNDQ2a0dndjM5UWF5R1FaOWxHbkVfUHo5QmRBZGRFQ2xlTkpKRDJQOGIzbjRR?oc=5</link>
-      <guid isPermaLink="false">cbmiykfvx3lxtfbhwjfvmdhlchfwvkrudvf0nvlft3jvahbxtmplmuflzuhtm3u1zexnevrhvnlnndq2</guid>
-      <pubDate>Mon, 12 Oct 2026 07:00:00 GMT</pubDate>
-      <description>Source: Anthropic</description>
-      <source url="https://ai-pulse.vercel.app">Anthropic</source>
-      <category>feature</category>
     </item>
   </channel>
 </rss>

@@ -1,15 +1,91 @@
 [
   {
-    "id": "cbmit0fvx3lxte9osefrwtrnwnziulytsu5lyjzrbfe4u3i5ugjbd0rrwdmwz3mzvhppzjzgy3ndwkfn",
-    "lab": "DeepSeek",
-    "title": "Speech to Text",
+    "id": "https-huggingface-co-blog-allenai-olmicro",
+    "lab": "Hugging Face",
+    "title": "Introducing Olmicro: Small, efficient hybrid models built in the open",
     "summary": "",
-    "date": "2026-11-27T07:29:13.000Z",
-    "category": "feature",
-    "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE9oSEFrWTRnWnZIUlYtSU5LYjZRbFE4U3I5UGJBd0RrWDMwZ3MzVHppZjZGY3NDWkFnZy1PUlh6S0FhXzRtZWJwX0RmdXF2b3c?oc=5",
+    "date": "2026-11-30T16:17:39.000Z",
+    "category": "model",
+    "url": "https://huggingface.co/blog/allenai/olmicro",
     "tags": [
-      "speech",
-      "text"
+      "olmicro",
+      "small",
+      "efficient",
+      "hybrid"
+    ]
+  },
+  {
+    "id": "https-huggingface-co-blog-ibm-granite-granite-docling-v2-compact-vision-language",
+    "lab": "Hugging Face",
+    "title": "Granite Docling V2: Compact Vision-Language Models for End-to-End Document Conversion",
+    "summary": "",
+    "date": "2026-11-30T15:10:01.000Z",
+    "category": "model",
+    "url": "https://huggingface.co/blog/ibm-granite/granite-docling-v2-compact-vision-language-models",
+    "tags": [
+      "end",
+      "granite",
+      "docling",
+      "compact"
+    ]
+  },
+  {
+    "id": "https-blog-google-products-and-platforms-products-search-search-services-history",
+    "lab": "Google DeepMind",
+    "title": "We're rolling out a new model training control for Search Services History.",
+    "summary": "Manage your Google data with a new setting that lets you opt out of AI training while keeping your Search, Maps, and Shopping history. Update yours.",
+    "date": "2026-11-30T15:00:00.000Z",
+    "category": "feature",
+    "url": "https://blog.google/products-and-platforms/products/search/search-services-history-controls/",
+    "image": "https://storage.googleapis.com/gweb-uniblog-publish-prod/images/Search_Control_social.max-600x600.format-webp.webp",
+    "tags": [
+      "training",
+      "search",
+      "history",
+      "rolling"
+    ]
+  },
+  {
+    "id": "cbmixkfvx3lxte1jzhdosnhqrti1cjdiqnfncdbcwmfqmvryvhpjdhc5wtrqzgriqwn3x1llrmxudzi5",
+    "lab": "Mistral",
+    "title": "Mistral Multimodal Embed, aka Clipstral",
+    "summary": "",
+    "date": "2026-11-30T14:42:57.000Z",
+    "category": "feature",
+    "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE1jZHdoSnhqRTI1cjdIQnFncDBCWmFQMVRyVHpJdHc5WTRqZGRIQWN3X1lLRmxUdzI5VVhHTVhaVGlyVGFoVjdXSFZCa25QLWxvN1NhMkJiXzRRc0hnWlE?oc=5",
+    "tags": [
+      "mistral",
+      "multimodal",
+      "embed",
+      "aka"
+    ]
+  },
+  {
+    "id": "https-huggingface-co-blog-nvidia-autofa",
+    "lab": "Hugging Face",
+    "title": "AutoFA: Towards Targeted AI Improvement",
+    "summary": "",
+    "date": "2026-11-30T13:56:10.000Z",
+    "category": "feature",
+    "url": "https://huggingface.co/blog/nvidia/autofa",
+    "tags": [
+      "autofa",
+      "towards",
+      "targeted",
+      "improvement"
+    ]
+  },
+  {
+    "id": "https-huggingface-co-blog-arm-edge-ai-in-wonderland",
+    "lab": "Hugging Face",
+    "title": "Edge AI in wonderland",
+    "summary": "",
+    "date": "2026-11-30T11:16:32.000Z",
+    "category": "feature",
+    "url": "https://huggingface.co/blog/Arm/edge-ai-in-wonderland",
+    "tags": [
+      "edge",
+      "wonderland"
     ]
   },
   {
@@ -43,21 +119,6 @@
     ]
   },
   {
-    "id": "https-huggingface-co-blog-nvidia-building-on-nemotron-35-parse-open-data-fine-tu",
-    "lab": "Hugging Face",
-    "title": "Building on Nemotron 3.5 Parse: Open Data, Fine-Tuning, and Faster Inference",
-    "summary": "",
-    "date": "2026-11-26T05:05:36.000Z",
-    "category": "feature",
-    "url": "https://huggingface.co/blog/nvidia/building-on-nemotron-35-parse-open-data-fine-tunin",
-    "tags": [
-      "building",
-      "nemotron",
-      "parse",
-      "open"
-    ]
-  },
-  {
     "id": "https-huggingface-co-blog-training-swarms",
     "lab": "Hugging Face",
     "title": "Swarms, Flocks, Gangs: How to build, train, and evaluate multi-agent systems",
@@ -70,21 +131,6 @@
       "flocks",
       "gangs",
       "build"
-    ]
-  },
-  {
-    "id": "https-huggingface-co-blog-allenai-where-scientists-draw-the-line-on-ai-agents",
-    "lab": "Hugging Face",
-    "title": "Where scientists draw the line on AI agents",
-    "summary": "",
-    "date": "2026-11-25T18:52:55.000Z",
-    "category": "feature",
-    "url": "https://huggingface.co/blog/allenai/where-scientists-draw-the-line-on-ai-agents",
-    "tags": [
-      "where",
-      "scientists",
-      "draw",
-      "line"
     ]
   },
   {
@@ -362,36 +408,6 @@
     ]
   },
   {
-    "id": "https-huggingface-co-blog-inkling2mini",
-    "lab": "Hugging Face",
-    "title": "Welcome Inkling 2 Mini, Cutting-edge Performance for your Local Setup",
-    "summary": "",
-    "date": "2026-11-20T00:00:00.000Z",
-    "category": "feature",
-    "url": "https://huggingface.co/blog/inkling2mini",
-    "tags": [
-      "welcome",
-      "inkling",
-      "mini",
-      "cutting"
-    ]
-  },
-  {
-    "id": "https-huggingface-co-blog-harness-adapters-at-scale",
-    "lab": "Hugging Face",
-    "title": "Introducing harness adapters: adapt your favorite model to your harness to improve performance and cost",
-    "summary": "",
-    "date": "2026-11-20T00:00:00.000Z",
-    "category": "model",
-    "url": "https://huggingface.co/blog/harness-adapters-at-scale",
-    "tags": [
-      "harness",
-      "adapters",
-      "adapt",
-      "favorite"
-    ]
-  },
-  {
     "id": "cbmickfvx3lxte81wi1wa1dpmxa4cknwxzlvqknsujhgdelmstlymze0ru9izgjwr3lumjfsxy1dwldh",
     "lab": "Anthropic",
     "title": "News",
@@ -489,22 +505,6 @@
     ]
   },
   {
-    "id": "https-blog-google-innovation-and-ai-products-gemini-app-tasks-in-gemini-free-new",
-    "lab": "Google DeepMind",
-    "title": "Put Gemini to work for you",
-    "summary": "Tasks in Gemini is now free of charge in six countries, with new features starting in the U.S. and deeper Google Workspace integration to get things done on your behalf.",
-    "date": "2026-11-17T17:00:00.000Z",
-    "category": "feature",
-    "url": "https://blog.google/innovation-and-ai/products/gemini-app/tasks-in-gemini-free-new-features/",
-    "image": "https://storage.googleapis.com/gweb-uniblog-publish-prod/images/Hero_2784_x_1566.max-600x600.format-webp.webp",
-    "tags": [
-      "gemini",
-      "put",
-      "work",
-      "tasks"
-    ]
-  },
-  {
     "id": "cbmitkfvx3lxte1xrhnkams0vnf1wvpqlv9yz2jjyvfzzzz5zgx1cwndmm9wtulfcxa5y1phavbrlvdk",
     "lab": "xAI",
     "title": "Building an accounting team with Grok Bot",
@@ -520,19 +520,6 @@
     ]
   },
   {
-    "id": "cbmiz0fvx3lxtfbwnzaxcffrmxrotdduswv2zwm1nwzzuxpqvlbsoe9wnxv6yzvxuwk5emnwntlkruli",
-    "lab": "DeepSeek",
-    "title": "Conversation Title",
-    "summary": "",
-    "date": "2026-11-13T15:01:35.000Z",
-    "category": "feature",
-    "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFBWNzAxcFFRMXROTDduSWV2ZWM1NWZZUXpQVlBsOE9WNXV6YzVXUWk5emNWNTlkRUlicnlzdkVDdjI4UFpOWnc4eEc4TFhvS2lnRUxKSkVQMUpHbmlwSDV6a0N6dHVUU1k?oc=5",
-    "tags": [
-      "conversation",
-      "title"
-    ]
-  },
-  {
     "id": "cbmiv0fvx3lxtfbvx0nryja4tgzlvlpmbjzbq2fkqjlnmmx4zujuahdjmmtnqtrvnfjstldmbutrbux1",
     "lab": "DeepSeek",
     "title": "Model Content Safety",
@@ -544,20 +531,6 @@
       "model",
       "content",
       "safety"
-    ]
-  },
-  {
-    "id": "cbmiy0fvx3lxte5lmnvgsevab3ytbvpjotlryvhnrfu5cwtienhqazdbcenpanzwteracf9tugc0euhv",
-    "lab": "DeepSeek",
-    "title": "User Metadata Marker",
-    "summary": "",
-    "date": "2026-11-13T15:01:34.000Z",
-    "category": "feature",
-    "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE5lMnVGSEVab3YtbVpJOTlrYVhNRFU5cWtIenhQazdBcENpanZwTERacF9TUGc0eUhVQWZ1bEVlbnBkLWM5Z3NEcnJQQ0RvdjFSeEh4b1pkaVhXN2ZJMS00TWhjQQ?oc=5",
-    "tags": [
-      "user",
-      "metadata",
-      "marker"
     ]
   },
   {
@@ -624,16 +597,44 @@
     ]
   },
   {
-    "id": "cbmiw0fvx3lxte5xvkj6svjorkf1btnjvlj0axitugv3sfdaq016ttc2a01yzugtuuz5dzljmtu1t1h0",
+    "id": "cbmiy0fvx3lxte9vbeozrdl2strrytdmylvkvhvjq1l2dtjpy3rhevhhwnncoefluljsztzgruffm2d5",
     "lab": "DeepSeek",
-    "title": "Web Tools",
+    "title": "Build a Chatbot",
     "summary": "",
-    "date": "2026-11-13T14:38:57.000Z",
+    "date": "2026-11-13T14:38:56.000Z",
     "category": "feature",
-    "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5xVkJ6SVJORkF1bTNJVlJ0aXItUGV3SFdaQ016TTc2a01yZUgtUUZ5dzljMTU1T1h0bDBWelhydUFpWFpTZ3k4bzVZSFV0YlZKSDloOUlnMjhKMkE?oc=5",
+    "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE9VbEozRDl2STRRYTdmYlVkVHVJQ1l2dTJPY3RHeVhhWnNCOEFlUlJSZTZGRUFfM2d5MkVUdUdZakJqMGpHb0VSOXhHX0hJT1NNLTlaSzBFMUcwOEJWUlluMDloOA?oc=5",
     "tags": [
-      "web",
-      "tools"
+      "build",
+      "chatbot"
+    ]
+  },
+  {
+    "id": "cbmizefvx3lxte4wbzy1stktdhfzulbrmlflc1mzn055cjjyxzzncmxssfhztzzfwndiutnbdnngawlt",
+    "lab": "DeepSeek",
+    "title": "File Parsing",
+    "summary": "",
+    "date": "2026-11-13T14:38:55.000Z",
+    "category": "feature",
+    "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE4wbzY1STktdHFzUlBRMlFLc1MzN055cjJYXzZNcmxsSFhzTzZfWndIUTNBdnNGaWlTRDZYODd0bUNSXy1VV2ZmYXM3dTJMVDcxNmRqalZCZExUMU5RWHJYMzBPeEM?oc=5",
+    "tags": [
+      "file",
+      "parsing"
+    ]
+  },
+  {
+    "id": "cbmiwkfvx3lxtfawb3ptzljyme5oaxziy0xravnmy0fmy1awrudwnf9ttwhhbtrjcgk5uhjvetiyq04y",
+    "lab": "DeepSeek",
+    "title": "The full DeepSeek App experience, now via API",
+    "summary": "",
+    "date": "2026-11-13T08:00:00.000Z",
+    "category": "api",
+    "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFAwb3ptZlJyME5OaXZIY0xraVNmY0FmY1AwRUdwNF9TTWhHbTRjcGk5UHJveTIyQ04yZzJOUEJUd3d1UG0wejVWQ3pSTkZzTGk1TFRIal9WWEFyUQ?oc=5",
+    "tags": [
+      "full",
+      "deepseek",
+      "app",
+      "experience"
     ]
   },
   {
@@ -692,6 +693,19 @@
       "every",
       "team",
       "data"
+    ]
+  },
+  {
+    "id": "cbmixkfvx3lxte9nsnffywj1s2pgnc1pqkr5zwjgsupncdjuwknyms1itkvfx1p1quo5znrln0lgckhx",
+    "lab": "DeepSeek",
+    "title": "Messages API",
+    "summary": "",
+    "date": "2026-10-30T10:59:04.000Z",
+    "category": "api",
+    "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE9NSnFFYWJ1S2pGNC1PQkR5ZWJGSUpNcDJUWkNYMS1ITkVfX1p1QUo5ZnRLN0lGckhxUDZ4MjhGcVZwdzJrdENLcG56MzQ2emVwYXVHYV9lU3dqaHNhQVE?oc=5",
+    "tags": [
+      "messages",
+      "api"
     ]
   },
   {
@@ -844,21 +858,6 @@
     "tags": [
       "grok",
       "voice"
-    ]
-  },
-  {
-    "id": "cbmiykfvx3lxtfbhwjfvmdhlchfwvkrudvf0nvlft3jvahbxtmplmuflzuhtm3u1zexnevrhvnlnndq2",
-    "lab": "Anthropic",
-    "title": "Strengthening our defenses against distillation attacks",
-    "summary": "",
-    "date": "2026-10-12T07:00:00.000Z",
-    "category": "feature",
-    "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTFBhWjFvMDhlcHFwVkRUdVF0NVlFT3JVaHBxTmpLMUFlZUhtM3U1ZExneVRhVnlnNDQ2a0dndjM5UWF5R1FaOWxHbkVfUHo5QmRBZGRFQ2xlTkpKRDJQOGIzbjRR?oc=5",
-    "tags": [
-      "strengthening",
-      "defenses",
-      "against",
-      "distillation"
     ]
   }
 ]
