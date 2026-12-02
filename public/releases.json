@@ -1,17 +1,124 @@
 [
   {
-    "id": "https-huggingface-co-blog-allenai-olmicro",
-    "lab": "Hugging Face",
-    "title": "Introducing Olmicro: Small, efficient hybrid models built in the open",
+    "id": "https-deepmind-google-blog-cellgemma-predicting-cell-responses-to-help-accelerat",
+    "lab": "Google DeepMind",
+    "title": "CellGemma: Predicting cell responses to help accelerate cancer research",
     "summary": "",
-    "date": "2026-11-30T16:17:39.000Z",
-    "category": "model",
-    "url": "https://huggingface.co/blog/allenai/olmicro",
+    "date": "2026-12-01T17:01:46.000Z",
+    "category": "research",
+    "url": "https://deepmind.google/blog/cellgemma-predicting-cell-responses-to-help-accelerate-cancer-research/",
     "tags": [
-      "olmicro",
-      "small",
-      "efficient",
-      "hybrid"
+      "cellgemma",
+      "predicting",
+      "cell",
+      "responses"
+    ]
+  },
+  {
+    "id": "https-deepmind-google-blog-scientific-data-curation-citation-verification-with-g",
+    "lab": "Google DeepMind",
+    "title": "Accurate scientific data curation and citation verification with Google Antigravity",
+    "summary": "New Scientific Literature customizations to turn papers into datasets and verified manuscripts.",
+    "date": "2026-12-01T16:58:29.000Z",
+    "category": "research",
+    "url": "https://deepmind.google/blog/scientific-data-curation-citation-verification-with-google-antigravity/",
+    "image": "https://lh3.googleusercontent.com/ekkQ6Btl85pQ3igeIjWSa4QxXw_zZDmP_UCzT1wPNQvevAb7eyrgl2BEeUK31HvN0ElX1H8kiDADcz26CslS_kvoa3t30JLB9fGhxL3eOk5wQ7pV3g=w528-h297-n-nu-rw-lo",
+    "tags": [
+      "scientific",
+      "accurate",
+      "data",
+      "curation"
+    ]
+  },
+  {
+    "id": "https-openai-com-index-openai-aws-reinvent-2026",
+    "lab": "OpenAI",
+    "title": "OpenAI and AWS expand partnership at re:Invent",
+    "summary": "OpenAI and AWS are expanding their partnership to help enterprises strengthen cyber defenses and bring AI into production.",
+    "date": "2026-12-01T16:30:00.000Z",
+    "category": "feature",
+    "url": "https://openai.com/index/openai-aws-reinvent-2026",
+    "tags": [
+      "openai",
+      "aws",
+      "partnership",
+      "expand"
+    ]
+  },
+  {
+    "id": "https-huggingface-co-blog-allenai-dr-tulu2",
+    "lab": "Hugging Face",
+    "title": "Introducing DR Tulu 2: An open deep research agent trained in diverse simulated environments",
+    "summary": "",
+    "date": "2026-12-01T15:56:55.000Z",
+    "category": "research",
+    "url": "https://huggingface.co/blog/allenai/dr-tulu2",
+    "tags": [
+      "tulu",
+      "open",
+      "deep",
+      "research"
+    ]
+  },
+  {
+    "id": "https-huggingface-co-blog-ibm-research-cuga-lessons-from-vakra",
+    "lab": "Hugging Face",
+    "title": "Harness Engineering Through Configuration: What VAKRA Taught CUGA",
+    "summary": "",
+    "date": "2026-12-01T15:50:26.000Z",
+    "category": "feature",
+    "url": "https://huggingface.co/blog/ibm-research/cuga-lessons-from-vakra",
+    "tags": [
+      "harness",
+      "engineering",
+      "through",
+      "configuration"
+    ]
+  },
+  {
+    "id": "cbmibefvx3lxte9ade5gny1hdljtbwtubmowrlvhmtzrtjrqvxy2bxbydfnuz1ziajvwnelwmwzzvzbv",
+    "lab": "Mistral",
+    "title": "Voxtral Transcribe 3: Under the hood.",
+    "summary": "",
+    "date": "2026-12-01T15:11:33.000Z",
+    "category": "feature",
+    "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9adE5GNy1hdlJtbWtubmowRlVHMTZrTjRQVXY2bXBYdFNUZ1ZIajVwNElwMWZzVzBVSGdaNXNTTXpVYXJQbXlaMlRqN2NlWC1heG9udE8xMVEyS1E0WWlxWHZlcVpudjZRQ3JPUQ?oc=5",
+    "tags": [
+      "voxtral",
+      "transcribe",
+      "under",
+      "hood"
+    ]
+  },
+  {
+    "id": "https-huggingface-co-blog-huggingface-state-of-os-hf-fall-2026",
+    "lab": "Hugging Face",
+    "title": "State of Open Source on Hugging Face: Fall 2026",
+    "summary": "",
+    "date": "2026-11-30T22:15:02.000Z",
+    "category": "feature",
+    "url": "https://huggingface.co/blog/huggingface/state-of-os-hf-fall-2026",
+    "tags": [
+      "state",
+      "open",
+      "source",
+      "hugging"
+    ]
+  },
+  {
+    "id": "https-blog-google-innovation-and-ai-technology-developers-tools-google-antigravi",
+    "lab": "Google DeepMind",
+    "title": "How agents are reshaping software engineering",
+    "summary": "Google Antigravity lead Varun Mohan shares how autonomous agents and Gemini 4 are reshaping everyday software engineering.",
+    "date": "2026-11-30T17:00:00.000Z",
+    "category": "model",
+    "url": "https://blog.google/innovation-and-ai/technology/developers-tools/google-antigravity-varun-mohan/",
+    "image": "https://storage.googleapis.com/gweb-uniblog-publish-prod/images/Varun_Antigravity_Hero_2784x156.max-600x600.format-webp.webp",
+    "tags": [
+      "agents",
+      "reshaping",
+      "software",
+      "engineering"
     ]
   },
   {
@@ -89,6 +196,51 @@
     ]
   },
   {
+    "id": "https-openai-com-business-customer-stories-netomi-2026",
+    "lab": "OpenAI",
+    "title": "Netomi unlocks the agentic web for the enterprise",
+    "summary": "Netomi’s Agentic Digital Experience Studio uses OpenAI’s frontier intelligence to shape a brand’s digital world as each customer explores it.",
+    "date": "2026-11-30T08:00:00.000Z",
+    "category": "feature",
+    "url": "https://openai.com/business/customer-stories/netomi-2026",
+    "tags": [
+      "netomi",
+      "agentic",
+      "digital",
+      "unlocks"
+    ]
+  },
+  {
+    "id": "https-openai-com-index-people-must-remain-in-control-of-the-future",
+    "lab": "OpenAI",
+    "title": "People must remain in control of the future",
+    "summary": "OpenAI proposes a starting point for shared AI safety standards to help ensure people remain in control as AI becomes more capable.",
+    "date": "2026-11-30T00:00:00.000Z",
+    "category": "feature",
+    "url": "https://openai.com/index/people-must-remain-in-control-of-the-future",
+    "tags": [
+      "people",
+      "remain",
+      "control",
+      "must"
+    ]
+  },
+  {
+    "id": "https-openai-com-business-customer-stories-smart-biz-it-dots",
+    "lab": "OpenAI",
+    "title": "Smart Biz iT builds a cyber coach for small businesses with dots",
+    "summary": "Founder Shawn Thornton’s dot coordinates tasks and follow-ups and catches issues, helping his small team serve clients while developing SecuriNav.",
+    "date": "2026-11-30T00:00:00.000Z",
+    "category": "feature",
+    "url": "https://openai.com/business/customer-stories/smart-biz-it-dots",
+    "tags": [
+      "small",
+      "smart",
+      "biz",
+      "builds"
+    ]
+  },
+  {
     "id": "https-huggingface-co-blog-video-trainium3",
     "lab": "Hugging Face",
     "title": "Taking Trainium3 to the Track: Generating Videos with LTX-2.5",
@@ -131,21 +283,6 @@
       "flocks",
       "gangs",
       "build"
-    ]
-  },
-  {
-    "id": "https-huggingface-co-blog-ibm-research-an-indic-voice-agent-with-cuga",
-    "lab": "Hugging Face",
-    "title": "An Indic Voice Agent with CUGA",
-    "summary": "",
-    "date": "2026-11-25T10:22:09.000Z",
-    "category": "feature",
-    "url": "https://huggingface.co/blog/ibm-research/an-indic-voice-agent-with-cuga",
-    "tags": [
-      "indic",
-      "voice",
-      "agent",
-      "cuga"
     ]
   },
   {
@@ -241,21 +378,6 @@
     ]
   },
   {
-    "id": "https-openai-com-business-customer-stories-ifood",
-    "lab": "OpenAI",
-    "title": "How iFood scales coding agents across 15,000 repositories",
-    "summary": "",
-    "date": "2026-11-24T00:00:00.000Z",
-    "category": "feature",
-    "url": "https://openai.com/business/customer-stories/ifood",
-    "tags": [
-      "ifood",
-      "scales",
-      "coding",
-      "agents"
-    ]
-  },
-  {
     "id": "https-openai-com-business-customer-stories-clay-plugins-openai",
     "lab": "OpenAI",
     "title": "Clay helps sales teams win with Codex and ChatGPT",
@@ -268,6 +390,21 @@
       "codex",
       "chatgpt",
       "helps"
+    ]
+  },
+  {
+    "id": "https-openai-com-business-customer-stories-ifood",
+    "lab": "OpenAI",
+    "title": "How iFood scales coding agents across 15,000 repositories",
+    "summary": "",
+    "date": "2026-11-24T00:00:00.000Z",
+    "category": "feature",
+    "url": "https://openai.com/business/customer-stories/ifood",
+    "tags": [
+      "ifood",
+      "scales",
+      "coding",
+      "agents"
     ]
   },
   {
@@ -318,81 +455,6 @@
     ]
   },
   {
-    "id": "https-openai-com-business-learn-connected-intelligence-for-in-house-legal",
-    "lab": "OpenAI",
-    "title": "Connected intelligence for in-house legal",
-    "summary": "Watch OpenAI’s Stacey Wang and Craig Bruney, Mary O’Carroll of LECG, and Cooley’s Richard Segal explore how AI can help in-house legal teams connect business context, build reusable workflows and get more from outside counsel.",
-    "date": "2026-11-23T08:00:00.000Z",
-    "category": "feature",
-    "url": "https://openai.com/business/learn/connected-intelligence-for-in-house-legal",
-    "tags": [
-      "house",
-      "legal",
-      "connected",
-      "intelligence"
-    ]
-  },
-  {
-    "id": "https-openai-com-business-customer-stories-richpanel-ai-customer-support",
-    "lab": "OpenAI",
-    "title": "Richpanel helps companies automate 50% of support in 30 days",
-    "summary": "Richpanel uses GPT-6 Astra and GPT-6.1 Sol to equip its AI support agents with tools and procedures, and GPT-6 Luna for their conversations.",
-    "date": "2026-11-23T08:00:00.000Z",
-    "category": "model",
-    "url": "https://openai.com/business/customer-stories/richpanel-ai-customer-support",
-    "tags": [
-      "gpt",
-      "richpanel",
-      "support",
-      "helps"
-    ]
-  },
-  {
-    "id": "https-huggingface-co-blog-agentic-evals",
-    "lab": "Hugging Face",
-    "title": "How to build and maintain an agentic evaluation",
-    "summary": "",
-    "date": "2026-11-23T00:00:00.000Z",
-    "category": "feature",
-    "url": "https://huggingface.co/blog/agentic-evals",
-    "tags": [
-      "build",
-      "maintain",
-      "agentic",
-      "evaluation"
-    ]
-  },
-  {
-    "id": "https-openai-com-index-perplexity-and-intelligence",
-    "lab": "OpenAI",
-    "title": "Perplexity and Intelligence",
-    "summary": "How perplexity measures progress in AI models, and why it could help developers establish a shared approach to evaluating emerging capabilities.",
-    "date": "2026-11-22T00:00:00.000Z",
-    "category": "feature",
-    "url": "https://openai.com/index/perplexity-and-intelligence",
-    "tags": [
-      "perplexity",
-      "intelligence",
-      "measures",
-      "progress"
-    ]
-  },
-  {
-    "id": "https-openai-com-index-combatting-adversarial-distillation",
-    "lab": "OpenAI",
-    "title": "Combatting adversarial distillation",
-    "summary": "OpenAI’s layered approach to adversarial distillation combines model training, safeguards, detection, and enforcement to protect against capability extraction.",
-    "date": "2026-11-20T10:00:00.000Z",
-    "category": "feature",
-    "url": "https://openai.com/index/combatting-adversarial-distillation",
-    "tags": [
-      "adversarial",
-      "distillation",
-      "combatting",
-      "openai"
-    ]
-  },
-  {
     "id": "cbmiukfvx3lxte1pmhrici1urtbsyvnznnj5uvfis1gtrjdjnwjznupdv0jxdzjvwhvuveh5dxhvcvby",
     "lab": "Anthropic",
     "title": "Anthropic announces closing of initial public offering, including full exercise of underwriters’ option to purchase additional shares, and closing of concurrent private placement",
@@ -406,15 +468,6 @@
       "initial",
       "public"
     ]
-  },
-  {
-    "id": "cbmickfvx3lxte81wi1wa1dpmxa4cknwxzlvqknsujhgdelmstlymze0ru9izgjwr3lumjfsxy1dwldh",
-    "lab": "Anthropic",
-    "title": "News",
-    "summary": "",
-    "date": "2026-11-19T18:08:01.000Z",
-    "category": "feature",
-    "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE81Wi1wa1dpMXA4ckNWXzlvQkNSUjhGdElMSTlyMzE0RU9iZGJwR3lUMjFSXy1DWldHaWhMZWsxQ2l3RzYzY001NENMalA4WS1xeVc0bUIzOTBlVG9UamNselBqT2ZSdzh1QnZUc2RJNFRTQQ?oc=5"
   },
   {
     "id": "https-blog-google-innovation-and-ai-technology-developers-tools-gemini-api-tool-",
@@ -449,47 +502,6 @@
     ]
   },
   {
-    "id": "https-deepmind-google-blog-introducing-gemini-4-neon",
-    "lab": "Google DeepMind",
-    "title": "Introducing Gemini 4 Neon",
-    "summary": "",
-    "date": "2026-11-18T21:35:43.000Z",
-    "category": "model",
-    "url": "https://deepmind.google/blog/introducing-gemini-4-neon/",
-    "tags": [
-      "gemini",
-      "neon"
-    ]
-  },
-  {
-    "id": "https-deepmind-google-blog-genie-4-is-now-available",
-    "lab": "Google DeepMind",
-    "title": "Genie 4 is now available",
-    "summary": "",
-    "date": "2026-11-18T18:13:42.000Z",
-    "category": "feature",
-    "url": "https://deepmind.google/blog/genie-4-is-now-available/",
-    "tags": [
-      "genie"
-    ]
-  },
-  {
-    "id": "https-blog-google-innovation-and-ai-products-gemini-app-gemini-lower-memory-devi",
-    "lab": "Google DeepMind",
-    "title": "The Gemini app is now available on lower-memory Android devices.",
-    "summary": "The Google Gemini app now supports lower-memory Android devices. Access Gemini Live and custom image creation on your phone. Download the app today.",
-    "date": "2026-11-18T17:00:00.000Z",
-    "category": "feature",
-    "url": "https://blog.google/innovation-and-ai/products/gemini-app/gemini-lower-memory-devices/",
-    "image": "https://storage.googleapis.com/gweb-uniblog-publish-prod/images/Gemini_app_Android_social_share.max-600x600.format-webp.webp",
-    "tags": [
-      "gemini",
-      "app",
-      "lower",
-      "memory"
-    ]
-  },
-  {
     "id": "cbmie0fvx3lxte0wb1jnwepudjjcr014znpedkq1mufxotzsrv9su2wxclptymrmvjy3d2r3bwj2u2zx",
     "lab": "Anthropic",
     "title": "Anthropic prices initial public offering",
@@ -507,7 +519,7 @@
   {
     "id": "cbmitkfvx3lxte1xrhnkams0vnf1wvpqlv9yz2jjyvfzzzz5zgx1cwndmm9wtulfcxa5y1phavbrlvdk",
     "lab": "xAI",
-    "title": "Building an accounting team with Grok Bot",
+    "title": "Building an accounting team with Grok Bot | SpaceXSI",
     "summary": "",
     "date": "2026-11-16T08:00:00.000Z",
     "category": "feature",
@@ -556,6 +568,19 @@
     "tags": [
       "text",
       "speech"
+    ]
+  },
+  {
+    "id": "cbmit0fvx3lxte9osefrwtrnwnziulytsu5lyjzrbfe4u3i5ugjbd0rrwdmwz3mzvhppzjzgy3ndwkfn",
+    "lab": "DeepSeek",
+    "title": "Speech to Text",
+    "summary": "",
+    "date": "2026-11-13T14:50:53.000Z",
+    "category": "feature",
+    "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE9oSEFrWTRnWnZIUlYtSU5LYjZRbFE4U3I5UGJBd0RrWDMwZ3MzVHppZjZGY3NDWkFnZy1PUlh6S0FhXzRtZWJwX0RmdXF2b3c?oc=5",
+    "tags": [
+      "speech",
+      "text"
     ]
   },
   {
@@ -640,14 +665,15 @@
   {
     "id": "cbmirefvx3lxte1isw1vmwc4cemzm2nnaefic3lqne1tajl4vevgwhdarknleen6ttu5rfbqmlj5sljk",
     "lab": "xAI",
-    "title": "Introducing Grok Bot 1.0",
+    "title": "Introducing Grok Bot 1.0 | SpaceXSI",
     "summary": "",
     "date": "2026-11-11T08:00:00.000Z",
     "category": "model",
     "url": "https://news.google.com/rss/articles/CBMiREFVX3lxTE1iSW1VMWc4cEMzM2NnaEFic3lqNE1tajl4VEVGWHdaRkNLeEN6TTU5RFBqMlJ5SlJKNlhTZVVERkZJYk1h?oc=5",
     "tags": [
       "grok",
-      "bot"
+      "bot",
+      "spacexsi"
     ]
   },
   {
@@ -696,19 +722,6 @@
     ]
   },
   {
-    "id": "cbmixkfvx3lxte9nsnffywj1s2pgnc1pqkr5zwjgsupncdjuwknyms1itkvfx1p1quo5znrln0lgckhx",
-    "lab": "DeepSeek",
-    "title": "Messages API",
-    "summary": "",
-    "date": "2026-10-30T10:59:04.000Z",
-    "category": "api",
-    "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE9NSnFFYWJ1S2pGNC1PQkR5ZWJGSUpNcDJUWkNYMS1ITkVfX1p1QUo5ZnRLN0lGckhxUDZ4MjhGcVZwdzJrdENLcG56MzQ2emVwYXVHYV9lU3dqaHNhQVE?oc=5",
-    "tags": [
-      "messages",
-      "api"
-    ]
-  },
-  {
     "id": "cbmiv0fvx3lxtfbmctvulwp4c3dyy2lgelvhag9gdnrzddlpceixluhjctjrz0dcbfrxmvdtafnft1nt",
     "lab": "Mistral",
     "title": "Mistral Large 4 (Le Chonk) is now open weight",
@@ -736,6 +749,21 @@
       "files",
       "sec",
       "proposed"
+    ]
+  },
+  {
+    "id": "cbmiiafbvv95cuxooezpcuwyanbjn3atn3hwdgdnes1obvzxc1c5c2lwz3zzuwfwm2m2shfknhb2z3zl",
+    "lab": "Anthropic",
+    "title": "Donating Agent Skills to the Agentic AI Foundation",
+    "summary": "",
+    "date": "2026-10-22T07:00:00.000Z",
+    "category": "feature",
+    "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxOOEZpcUwyanBJN3AtN3hwdGdNeS1obVZxc1c5c2lWZ3ZZUWFWM2M2SHFKNHB2Z3ZlQndXWUNMU3NGU3g1NElZeEw1M1pHaUJOZzZqeWsxSlFDSzUwcGFVUmxOUDhuZklpeDZ1ODVQc2dHNnZkUnVSTjE1dzU5R1ZVcjJURHl6RW1z?oc=5",
+    "tags": [
+      "donating",
+      "agent",
+      "skills",
+      "agentic"
     ]
   },
   {
@@ -769,25 +797,16 @@
     ]
   },
   {
-    "id": "cbmiu0fvx3lxtfbnslvnajjpukhdotzetth2mmrxmhhidu1jqul4zmuwu0d4quvtohptu3rfngftr05l",
+    "id": "cbmitkfvx3lxte5huwd1bmvwb0nybhzmsmpdstryaus0n0lxazboowvycdbktfo1v2nymthkm0jfnjet",
     "lab": "Anthropic",
-    "title": "Safeguards",
+    "title": "Models",
     "summary": "",
-    "date": "2026-10-20T19:09:05.000Z",
+    "date": "2026-10-20T18:42:38.000Z",
     "category": "feature",
-    "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTFBnSlVNajJPUkhDOTZETTh2MmRxMHhidU1jQUl4ZmUwU0d4QUVtOHptU3RFNGFtR05LUXA1bERWQUdYTVIzbmpsdkJfeHhLVHVzQmhr?oc=5",
+    "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE5hUWd1bmVwb0NYbHZMSmpDSTRyaUs0N0lXazBOOWVYcDBkTFo1V2NyMThKM0JFNjEtV0llNmJ1Wl85LWYzUmlselk3cng1QQ?oc=5",
     "tags": [
-      "safeguards"
+      "models"
     ]
-  },
-  {
-    "id": "cbmiv0fvx3lxte1kck1smnp3z1lwz1vjwk1hmm9lyw1grnhuodnttwjuvs1tnutpdzu2yvdrrxrmbedy",
-    "lab": "Anthropic",
-    "title": "Announcements",
-    "summary": "",
-    "date": "2026-10-20T17:03:24.000Z",
-    "category": "feature",
-    "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE1Kck1SMnp3Z1lwZ1VjWk1hMm9lYW1GRnhuODNtTWJuVS1TNUtPdzU2YVdrRXRmbEdYVWlJM2Y1cVo0QzRpR1dBM2hpRnl3ZEs2WmlGSmUwcw?oc=5"
   },
   {
     "id": "cbmiskfvx3lxtfb3sgxrsdawanvjtmvga3homjbmzhy3yzvkwdnaqm5uqwxjb2nlni12yu1ry28tt0fp",
@@ -802,6 +821,33 @@
       "speech",
       "text",
       "tts"
+    ]
+  },
+  {
+    "id": "cbmix0fvx3lxtfbwmufbangwvddnuxbleefmoetsvfyzn3nsu1lvdvduql9infvtn0hfdevkns1yakjc",
+    "lab": "Anthropic",
+    "title": "Investing in the public benefit",
+    "summary": "",
+    "date": "2026-10-18T07:00:00.000Z",
+    "category": "feature",
+    "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFBWMUFBangwVDdnUXBLeEFmOEtSVFYzN3NSU1lVdVduQl9iNFVTN0hfdEVkNS1yakJCLWFtdkVqTXlLM1VhblU5empsdmVKTVNDVy1PZ1JoUW1HYUlLb0FV?oc=5",
+    "tags": [
+      "investing",
+      "public",
+      "benefit"
+    ]
+  },
+  {
+    "id": "cbmidefvx3lxte8zzvfudwfycc04rhnozhi0cghusxbutlk2rwzsunfky2mzewzry0nvav9ostjhbdvk",
+    "lab": "Anthropic",
+    "title": "An update on independent evaluators",
+    "summary": "",
+    "date": "2026-10-15T07:00:00.000Z",
+    "category": "feature",
+    "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE8zZVFudWFYcC04RHNOZHI0cGhuSXBUTlk2RWZsUnFkY2MzeWZRY0NVaV9OSTJHbDVkc3BBTHBWd1FKUDVCbjdYLTQtN2tGNUZXdnFYRmt2OUZTTzRoRVZNeWNteUE1Vy1DSXBGTTUxSFJqVmRf?oc=5",
+    "tags": [
+      "independent",
+      "evaluators"
     ]
   },
   {
@@ -820,21 +866,6 @@
     ]
   },
   {
-    "id": "cbmizkfvx3lxte5yttm0yuphdfbiujfdcnlzty1lvklpbgp4ztczuhjkzjgxsjbkckjsmdg2mhzwyui5",
-    "lab": "Anthropic",
-    "title": "Singapore office and government MOU",
-    "summary": "",
-    "date": "2026-10-14T07:00:00.000Z",
-    "category": "feature",
-    "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE5yTTM0YUphdFBiUjFDcnlZTy1lVklPbGp4ZTczUHJkZjgxSjBkckJSMDg2MHZwYUI5SkFGWlZlNHN4NFVQN3hDdERZSTFfVS1wNlZQRXV2YWE0ZnktZDFIZ3d0NEZLQQ?oc=5",
-    "tags": [
-      "singapore",
-      "office",
-      "government",
-      "mou"
-    ]
-  },
-  {
     "id": "cbmiw0fvx3lxte40a2x1bxc2vhhzafl0slrhdghowjnqnhlkz3dgcwpzshnwufvhbuhwsky3zxvru3dx",
     "lab": "Anthropic",
     "title": "Preparing for the 2026 US midterms",
@@ -845,19 +876,6 @@
     "tags": [
       "preparing",
       "midterms"
-    ]
-  },
-  {
-    "id": "cbmirefvx3lxte1moucxzkpjvvvyyjllowk1v0sxb1qyy3dvlwtpcdbfbepqqzldqzfpekdzsuvkbnho",
-    "lab": "xAI",
-    "title": "Introducing Grok Voice 3.0",
-    "summary": "",
-    "date": "2026-10-14T07:00:00.000Z",
-    "category": "model",
-    "url": "https://news.google.com/rss/articles/CBMiREFVX3lxTE1mOUcxZkpjVVVyYjlLOWk1V0sxb1QyY3dVLWtpcDBFbEpqQzlDQzFPekdzSUVKbnhoaHZNd3ZzYzlweElu?oc=5",
-    "tags": [
-      "grok",
-      "voice"
     ]
   }
 ]
