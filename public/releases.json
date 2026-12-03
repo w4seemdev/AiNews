@@ -1,5 +1,230 @@
 [
   {
+    "id": "https-huggingface-co-blog-qvac-visionpsy2-blog",
+    "lab": "Hugging Face",
+    "title": "VisionPsy2: Pushing the Sub-1B Frontier for On-Device VLMs",
+    "summary": "",
+    "date": "2026-12-03T05:01:31.000Z",
+    "category": "feature",
+    "url": "https://huggingface.co/blog/qvac/visionpsy2-blog",
+    "tags": [
+      "visionpsy2",
+      "pushing",
+      "sub",
+      "frontier"
+    ]
+  },
+  {
+    "id": "cbmifefvx3lxtfbpvdm3yuppdznmnnqxzeffzuh6tdn4x254ugzuquywlwfizk9srugwthkxczjketh6",
+    "lab": "Anthropic",
+    "title": "Joint statement on transition to post-quantum cryptography",
+    "summary": "",
+    "date": "2026-12-03T03:24:45.000Z",
+    "category": "feature",
+    "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTFBpVDM3YUpPdzNMNnQxZEFFZUh6TDN4X254UGZuQUYwLWFiZk9SRUgwTHkxczJKeTh6ZnpKRkhNNmNvWk9xTWdsb0UxTjFNNTVjVVNMcVZnempLR1JiN1JLRzY1M3JtR3VIOUVMZE1ScngwLUpJWEpFOHZuNEY?oc=5",
+    "tags": [
+      "joint",
+      "statement",
+      "transition",
+      "post"
+    ]
+  },
+  {
+    "id": "https-openai-com-index-the-demand-for-frontier-intelligence",
+    "lab": "OpenAI",
+    "title": "The demand for frontier intelligence",
+    "summary": "OpenAI Economic Research examines how business use of frontier reasoning models is growing and how usage varies across roles and capabilities.",
+    "date": "2026-12-02T20:00:00.000Z",
+    "category": "research",
+    "url": "https://openai.com/index/the-demand-for-frontier-intelligence",
+    "tags": [
+      "frontier",
+      "demand",
+      "intelligence",
+      "openai"
+    ]
+  },
+  {
+    "id": "https-openai-com-business-customer-stories-leave-a-nest",
+    "lab": "OpenAI",
+    "title": "How Leave a Nest’s CIO caught an outdated slide with his dot",
+    "summary": "The day before a seminar, George Yoshida’s dot spotted an outdated slide. The CIO of Leave a Nest shares how his dot also helps him handle IT requests in Slack.",
+    "date": "2026-12-02T20:00:00.000Z",
+    "category": "feature",
+    "url": "https://openai.com/business/customer-stories/leave-a-nest",
+    "tags": [
+      "dot",
+      "leave",
+      "nest",
+      "cio"
+    ]
+  },
+  {
+    "id": "cbmir0fvx3lxte5qdhk1tfbqnwwxv0lav2xjbjblvlnuwez5deiwmtfys2q2qvdpchhcwmled1v1nnrr",
+    "lab": "Mistral",
+    "title": "GLM-5.4 is now available on Mistral Cloud, on day zero.",
+    "summary": "",
+    "date": "2026-12-02T17:16:28.000Z",
+    "category": "feature",
+    "url": "https://news.google.com/rss/articles/CBMiR0FVX3lxTE5qdHk1TFBQNWwxV0laV2xjbjBLVlNuWEZ5dEIwMTFYS2Q2QVdpcHhCWmlEd1V1NnRrSU5UbERzb05jU0RYUHZn?oc=5",
+    "tags": [
+      "glm",
+      "mistral",
+      "cloud",
+      "zero"
+    ]
+  },
+  {
+    "id": "https-huggingface-co-blog-allenai-molmoweb2",
+    "lab": "Hugging Face",
+    "title": "Introducing MolmoWeb 2: Advancing open visual web agents with reinforcement learning",
+    "summary": "",
+    "date": "2026-12-02T15:59:23.000Z",
+    "category": "model",
+    "url": "https://huggingface.co/blog/allenai/molmoweb2",
+    "tags": [
+      "molmoweb",
+      "advancing",
+      "open",
+      "visual"
+    ]
+  },
+  {
+    "id": "https-huggingface-co-blog-servicenow-ai-eva-bench-goes-multilingual",
+    "lab": "Hugging Face",
+    "title": "EVA-Bench Goes Multilingual: What English Scores Don't Tell You",
+    "summary": "",
+    "date": "2026-12-02T15:06:47.000Z",
+    "category": "feature",
+    "url": "https://huggingface.co/blog/ServiceNow-AI/eva-bench-goes-multilingual",
+    "tags": [
+      "eva",
+      "bench",
+      "goes",
+      "multilingual"
+    ]
+  },
+  {
+    "id": "cbmiykfvx3lxte10swnarzjwn1zjefdwu2nmrepputdqnwy4uw9rvvrvnfjgcfrwdgqtohryag8zreww",
+    "lab": "Mistral",
+    "title": "Keyrings and TextOrca: a diversity-preserving, distortion-free watermark and a stronger detector, served under speculative decoding",
+    "summary": "",
+    "date": "2026-12-02T14:39:42.000Z",
+    "category": "feature",
+    "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE10SWNaRzJWN1ZJeFdwU2NmREpPUTdqNWY4UW9rVVRvNFJGcFRWdGQtOHRYaG8zREwwRlVNWUZpNmxnSDVtQy1oR0ExZFp3M01WVmRHSmRCZDV4XzFPczltMGd3?oc=5",
+    "tags": [
+      "keyrings",
+      "textorca",
+      "diversity",
+      "preserving"
+    ]
+  },
+  {
+    "id": "cbmiwefvx3lxte1ftflxa0ztuhatodruqzvscnu5tzlryvc1yk9gzfnnbur0zi04wtlzrhppuud1udzr",
+    "lab": "Mistral",
+    "title": "Content authenticity and detection tools for generative AI transparency",
+    "summary": "",
+    "date": "2026-12-02T14:39:41.000Z",
+    "category": "feature",
+    "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE1fTFlxa0ZTUHAtODRUQzVScnU5TzlrYVc1Yk9GZFNNbUR0Zi04WTlZRHppUUd1UDZRNjFaYkFfdjM4RTdNODZuVW8wMGJqZUVkOG5uUk5vZUE?oc=5",
+    "tags": [
+      "content",
+      "authenticity",
+      "detection",
+      "tools"
+    ]
+  },
+  {
+    "id": "https-openai-com-index-joint-statement-post-quantum-cryptography",
+    "lab": "OpenAI",
+    "title": "Joint statement on transition to post-quantum cryptography",
+    "summary": "Amazon, Anthropic, Apple, Cloudflare, Google, Microsoft, OpenAI, and Oracle back the U.S. call for faster adoption of NIST’s post-quantum cryptography standards.",
+    "date": "2026-12-02T08:00:00.000Z",
+    "category": "feature",
+    "url": "https://openai.com/index/joint-statement-post-quantum-cryptography",
+    "tags": [
+      "post",
+      "quantum",
+      "cryptography",
+      "joint"
+    ]
+  },
+  {
+    "id": "https-openai-com-index-expanding-our-salesforce-partnership",
+    "lab": "OpenAI",
+    "title": "OpenAI and Salesforce expand partnership to bring Salesforce workflows to ChatGPT and dots",
+    "summary": "OpenAI and Salesforce expand their partnership to bring sales, marketing, and revenue operations workflows to ChatGPT and dots through the updated plugin.",
+    "date": "2026-12-02T01:05:00.000Z",
+    "category": "feature",
+    "url": "https://openai.com/index/expanding-our-salesforce-partnership",
+    "tags": [
+      "salesforce",
+      "openai",
+      "expand",
+      "partnership"
+    ]
+  },
+  {
+    "id": "https-huggingface-co-blog-voice-code-bench",
+    "lab": "Hugging Face",
+    "title": "Voice Code Bench joins the Open ASR Leaderboard",
+    "summary": "",
+    "date": "2026-12-02T00:00:00.000Z",
+    "category": "feature",
+    "url": "https://huggingface.co/blog/voice-code-bench",
+    "tags": [
+      "voice",
+      "code",
+      "bench",
+      "joins"
+    ]
+  },
+  {
+    "id": "https-openai-com-business-customer-stories-godaddy",
+    "lab": "OpenAI",
+    "title": "How GoDaddy brings OpenAI Daybreak into everyday security work",
+    "summary": "GoDaddy uses OpenAI Daybreak to accelerate code review and vulnerability triage, strengthen red teaming, and integrate security testing into product development.",
+    "date": "2026-12-02T00:00:00.000Z",
+    "category": "feature",
+    "url": "https://openai.com/business/customer-stories/godaddy",
+    "tags": [
+      "godaddy",
+      "openai",
+      "daybreak",
+      "security"
+    ]
+  },
+  {
+    "id": "https-openai-com-business-customer-stories-momentic",
+    "lab": "OpenAI",
+    "title": "Momentic builds software tests that adapt as products change",
+    "summary": "Using GPT-6.2 Sol and GPT-6 Luna, Momentic’s agents test workflows, bug-bash apps, diagnose failures, and more, freeing engineers to build.",
+    "date": "2026-12-02T00:00:00.000Z",
+    "category": "model",
+    "url": "https://openai.com/business/customer-stories/momentic",
+    "tags": [
+      "momentic",
+      "gpt",
+      "builds",
+      "software"
+    ]
+  },
+  {
+    "id": "https-openai-com-index-bringing-dots-to-more-people-in-chatgpt",
+    "lab": "OpenAI",
+    "title": "Bringing dots to more people in ChatGPT",
+    "summary": "Dots are now available with ChatGPT Plus worldwide. Get a proactive assistant that handles everyday tasks, works across your apps, and helps at home and at work.",
+    "date": "2026-12-02T00:00:00.000Z",
+    "category": "feature",
+    "url": "https://openai.com/index/bringing-dots-to-more-people-in-chatgpt",
+    "tags": [
+      "dots",
+      "chatgpt",
+      "bringing",
+      "people"
+    ]
+  },
+  {
     "id": "https-deepmind-google-blog-cellgemma-predicting-cell-responses-to-help-accelerat",
     "lab": "Google DeepMind",
     "title": "CellGemma: Predicting cell responses to help accelerate cancer research",
@@ -43,21 +268,6 @@
       "aws",
       "partnership",
       "expand"
-    ]
-  },
-  {
-    "id": "https-huggingface-co-blog-allenai-dr-tulu2",
-    "lab": "Hugging Face",
-    "title": "Introducing DR Tulu 2: An open deep research agent trained in diverse simulated environments",
-    "summary": "",
-    "date": "2026-12-01T15:56:55.000Z",
-    "category": "research",
-    "url": "https://huggingface.co/blog/allenai/dr-tulu2",
-    "tags": [
-      "tulu",
-      "open",
-      "deep",
-      "research"
     ]
   },
   {
@@ -226,21 +436,6 @@
     ]
   },
   {
-    "id": "https-openai-com-business-customer-stories-smart-biz-it-dots",
-    "lab": "OpenAI",
-    "title": "Smart Biz iT builds a cyber coach for small businesses with dots",
-    "summary": "Founder Shawn Thornton’s dot coordinates tasks and follow-ups and catches issues, helping his small team serve clients while developing SecuriNav.",
-    "date": "2026-11-30T00:00:00.000Z",
-    "category": "feature",
-    "url": "https://openai.com/business/customer-stories/smart-biz-it-dots",
-    "tags": [
-      "small",
-      "smart",
-      "biz",
-      "builds"
-    ]
-  },
-  {
     "id": "https-huggingface-co-blog-video-trainium3",
     "lab": "Hugging Face",
     "title": "Taking Trainium3 to the Track: Generating Videos with LTX-2.5",
@@ -253,51 +448,6 @@
       "trainium3",
       "track",
       "generating"
-    ]
-  },
-  {
-    "id": "https-huggingface-co-blog-ggml-org-llamacpp-amd-bench",
-    "lab": "Hugging Face",
-    "title": "Introducing the llama.cpp benchmark dashboard for AMD Ryzen and Radeon",
-    "summary": "",
-    "date": "2026-11-26T11:37:17.000Z",
-    "category": "feature",
-    "url": "https://huggingface.co/blog/ggml-org/llamacpp-amd-bench",
-    "tags": [
-      "llama",
-      "cpp",
-      "benchmark",
-      "dashboard"
-    ]
-  },
-  {
-    "id": "https-huggingface-co-blog-training-swarms",
-    "lab": "Hugging Face",
-    "title": "Swarms, Flocks, Gangs: How to build, train, and evaluate multi-agent systems",
-    "summary": "",
-    "date": "2026-11-26T00:00:00.000Z",
-    "category": "feature",
-    "url": "https://huggingface.co/blog/training-swarms",
-    "tags": [
-      "swarms",
-      "flocks",
-      "gangs",
-      "build"
-    ]
-  },
-  {
-    "id": "https-huggingface-co-blog-inkling-2-mini-inference-hillclimb",
-    "lab": "Hugging Face",
-    "title": "Hill-climbing Inkling 2 Mini inference on one RTX PRO 6000",
-    "summary": "",
-    "date": "2026-11-25T00:00:00.000Z",
-    "category": "feature",
-    "url": "https://huggingface.co/blog/inkling-2-mini-inference-hillclimb",
-    "tags": [
-      "hill",
-      "climbing",
-      "inkling",
-      "mini"
     ]
   },
   {
@@ -330,96 +480,6 @@
       "spec",
       "skills",
       "google"
-    ]
-  },
-  {
-    "id": "https-openai-com-index-gpt-6-models-demonstrate-intrinsic-protein-design-capabil",
-    "lab": "OpenAI",
-    "title": "GPT-6 models demonstrate intrinsic protein-design capabilities",
-    "summary": "GPT-6 models design protein structures and sequences using reasoning and code. Lab tests found evidence of binding across five targets.",
-    "date": "2026-11-24T13:00:00.000Z",
-    "category": "model",
-    "url": "https://openai.com/index/gpt-6-models-demonstrate-intrinsic-protein-design-capabilities",
-    "tags": [
-      "gpt",
-      "models",
-      "protein",
-      "design"
-    ]
-  },
-  {
-    "id": "https-openai-com-index-searching-for-distant-planets-with-astra",
-    "lab": "OpenAI",
-    "title": "Searching for distant planets with Astra",
-    "summary": "See how two amateur astronomers used Codex and Astra to find potential exoplanets in public data from NASA’s Kepler and TESS space telescopes.",
-    "date": "2026-11-24T11:00:00.000Z",
-    "category": "feature",
-    "url": "https://openai.com/index/searching-for-distant-planets-with-astra",
-    "tags": [
-      "astra",
-      "searching",
-      "distant",
-      "planets"
-    ]
-  },
-  {
-    "id": "https-openai-com-business-customer-stories-intentful-dots",
-    "lab": "OpenAI",
-    "title": "How Intentful uses dots to make more time for growth",
-    "summary": "Marina Petrova’s dot Aria helps research websites and build proposals, while proactively flagging messages and resolving issues.",
-    "date": "2026-11-24T00:00:00.000Z",
-    "category": "research",
-    "url": "https://openai.com/business/customer-stories/intentful-dots",
-    "tags": [
-      "intentful",
-      "uses",
-      "dots",
-      "make"
-    ]
-  },
-  {
-    "id": "https-openai-com-business-customer-stories-clay-plugins-openai",
-    "lab": "OpenAI",
-    "title": "Clay helps sales teams win with Codex and ChatGPT",
-    "summary": "ChatGPT and Codex integrations help Clay’s users research deals and turn data into go-to-market plays, with GPT-6 models handling the reasoning.",
-    "date": "2026-11-24T00:00:00.000Z",
-    "category": "research",
-    "url": "https://openai.com/business/customer-stories/clay-plugins-openai",
-    "tags": [
-      "clay",
-      "codex",
-      "chatgpt",
-      "helps"
-    ]
-  },
-  {
-    "id": "https-openai-com-business-customer-stories-ifood",
-    "lab": "OpenAI",
-    "title": "How iFood scales coding agents across 15,000 repositories",
-    "summary": "",
-    "date": "2026-11-24T00:00:00.000Z",
-    "category": "feature",
-    "url": "https://openai.com/business/customer-stories/ifood",
-    "tags": [
-      "ifood",
-      "scales",
-      "coding",
-      "agents"
-    ]
-  },
-  {
-    "id": "https-openai-com-index-introducing-shirudo",
-    "lab": "OpenAI",
-    "title": "OpenAI and Cisco introduce Shirudo",
-    "summary": "OpenAI and Cisco introduce Shirudo, an open-source runtime for Linux. It helps teams protect running systems while they roll out patches.",
-    "date": "2026-11-23T21:20:00.000Z",
-    "category": "feature",
-    "url": "https://openai.com/index/introducing-shirudo",
-    "tags": [
-      "openai",
-      "cisco",
-      "shirudo",
-      "open"
     ]
   },
   {
@@ -532,6 +592,19 @@
     ]
   },
   {
+    "id": "cbmiz0fvx3lxtfbwnzaxcffrmxrotdduswv2zwm1nwzzuxpqvlbsoe9wnxv6yzvxuwk5emnwntlkruli",
+    "lab": "DeepSeek",
+    "title": "Conversation Title",
+    "summary": "",
+    "date": "2026-11-13T15:01:35.000Z",
+    "category": "feature",
+    "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFBWNzAxcFFRMXROTDduSWV2ZWM1NWZZUXpQVlBsOE9WNXV6YzVXUWk5emNWNTlkRUlicnlzdkVDdjI4UFpOWnc4eEc4TFhvS2lnRUxKSkVQMUpHbmlwSDV6a0N6dHVUU1k?oc=5",
+    "tags": [
+      "conversation",
+      "title"
+    ]
+  },
+  {
     "id": "cbmiv0fvx3lxtfbvx0nryja4tgzlvlpmbjzbq2fkqjlnmmx4zujuahdjmmtnqtrvnfjstldmbutrbux1",
     "lab": "DeepSeek",
     "title": "Model Content Safety",
@@ -543,6 +616,20 @@
       "model",
       "content",
       "safety"
+    ]
+  },
+  {
+    "id": "cbmiy0fvx3lxte5lmnvgsevab3ytbvpjotlryvhnrfu5cwtienhqazdbcenpanzwteracf9tugc0euhv",
+    "lab": "DeepSeek",
+    "title": "User Metadata Marker",
+    "summary": "",
+    "date": "2026-11-13T15:01:34.000Z",
+    "category": "feature",
+    "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE5lMnVGSEVab3YtbVpJOTlrYVhNRFU5cWtIenhQazdBcENpanZwTERacF9TUGc0eUhVQWZ1bEVlbnBkLWM5Z3NEcnJQQ0RvdjFSeEh4b1pkaVhXN2ZJMS00TWhjQQ?oc=5",
+    "tags": [
+      "user",
+      "metadata",
+      "marker"
     ]
   },
   {
@@ -622,44 +709,16 @@
     ]
   },
   {
-    "id": "cbmiy0fvx3lxte9vbeozrdl2strrytdmylvkvhvjq1l2dtjpy3rhevhhwnncoefluljsztzgruffm2d5",
+    "id": "cbmiw0fvx3lxte5xvkj6svjorkf1btnjvlj0axitugv3sfdaq016ttc2a01yzugtuuz5dzljmtu1t1h0",
     "lab": "DeepSeek",
-    "title": "Build a Chatbot",
+    "title": "Web Tools",
     "summary": "",
-    "date": "2026-11-13T14:38:56.000Z",
+    "date": "2026-11-13T14:38:57.000Z",
     "category": "feature",
-    "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE9VbEozRDl2STRRYTdmYlVkVHVJQ1l2dTJPY3RHeVhhWnNCOEFlUlJSZTZGRUFfM2d5MkVUdUdZakJqMGpHb0VSOXhHX0hJT1NNLTlaSzBFMUcwOEJWUlluMDloOA?oc=5",
+    "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5xVkJ6SVJORkF1bTNJVlJ0aXItUGV3SFdaQ016TTc2a01yZUgtUUZ5dzljMTU1T1h0bDBWelhydUFpWFpTZ3k4bzVZSFV0YlZKSDloOUlnMjhKMkE?oc=5",
     "tags": [
-      "build",
-      "chatbot"
-    ]
-  },
-  {
-    "id": "cbmizefvx3lxte4wbzy1stktdhfzulbrmlflc1mzn055cjjyxzzncmxssfhztzzfwndiutnbdnngawlt",
-    "lab": "DeepSeek",
-    "title": "File Parsing",
-    "summary": "",
-    "date": "2026-11-13T14:38:55.000Z",
-    "category": "feature",
-    "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE4wbzY1STktdHFzUlBRMlFLc1MzN055cjJYXzZNcmxsSFhzTzZfWndIUTNBdnNGaWlTRDZYODd0bUNSXy1VV2ZmYXM3dTJMVDcxNmRqalZCZExUMU5RWHJYMzBPeEM?oc=5",
-    "tags": [
-      "file",
-      "parsing"
-    ]
-  },
-  {
-    "id": "cbmiwkfvx3lxtfawb3ptzljyme5oaxziy0xravnmy0fmy1awrudwnf9ttwhhbtrjcgk5uhjvetiyq04y",
-    "lab": "DeepSeek",
-    "title": "The full DeepSeek App experience, now via API",
-    "summary": "",
-    "date": "2026-11-13T08:00:00.000Z",
-    "category": "api",
-    "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFAwb3ptZlJyME5OaXZIY0xraVNmY0FmY1AwRUdwNF9TTWhHbTRjcGk5UHJveTIyQ04yZzJOUEJUd3d1UG0wejVWQ3pSTkZzTGk1TFRIal9WWEFyUQ?oc=5",
-    "tags": [
-      "full",
-      "deepseek",
-      "app",
-      "experience"
+      "web",
+      "tools"
     ]
   },
   {
@@ -737,6 +796,21 @@
     ]
   },
   {
+    "id": "cbmir0fvx3lxte82oux3q0jobgxhcuvamlhkml9fvknkouvusvlbs1nymfpyze55vl9zc2xwrmtcams1",
+    "lab": "xAI",
+    "title": "Your next sales teammate should be a Grok Bot",
+    "summary": "",
+    "date": "2026-10-27T07:00:00.000Z",
+    "category": "feature",
+    "url": "https://news.google.com/rss/articles/CBMiR0FVX3lxTE82OUx3Q0JobGxhcUVaMlhkMl9fVkNKOUVuSVlBS1NyMFpyZE55Vl9zc2xWRmtCams1M3lwTjhKaDcxMnJUR19n?oc=5",
+    "tags": [
+      "next",
+      "sales",
+      "teammate",
+      "should"
+    ]
+  },
+  {
     "id": "cbmitkfvx3lxtfbnzudln3hwaxffbndlu0ftmc1invzzenp4cl92wxjqm3vdwtzusxn2s1ntdzbjetbd",
     "lab": "Anthropic",
     "title": "Anthropic files S-1 with the SEC for proposed initial public offering",
@@ -797,18 +871,6 @@
     ]
   },
   {
-    "id": "cbmitkfvx3lxte5huwd1bmvwb0nybhzmsmpdstryaus0n0lxazboowvycdbktfo1v2nymthkm0jfnjet",
-    "lab": "Anthropic",
-    "title": "Models",
-    "summary": "",
-    "date": "2026-10-20T18:42:38.000Z",
-    "category": "feature",
-    "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE5hUWd1bmVwb0NYbHZMSmpDSTRyaUs0N0lXazBOOWVYcDBkTFo1V2NyMThKM0JFNjEtV0llNmJ1Wl85LWYzUmlselk3cng1QQ?oc=5",
-    "tags": [
-      "models"
-    ]
-  },
-  {
     "id": "cbmiskfvx3lxtfb3sgxrsdawanvjtmvga3homjbmzhy3yzvkwdnaqm5uqwxjb2nlni12yu1ry28tt0fp",
     "lab": "Mistral",
     "title": "Voxtral 3: Speech-to-Text, TTS & Voice Agents",
@@ -821,61 +883,6 @@
       "speech",
       "text",
       "tts"
-    ]
-  },
-  {
-    "id": "cbmix0fvx3lxtfbwmufbangwvddnuxbleefmoetsvfyzn3nsu1lvdvduql9infvtn0hfdevkns1yakjc",
-    "lab": "Anthropic",
-    "title": "Investing in the public benefit",
-    "summary": "",
-    "date": "2026-10-18T07:00:00.000Z",
-    "category": "feature",
-    "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFBWMUFBangwVDdnUXBLeEFmOEtSVFYzN3NSU1lVdVduQl9iNFVTN0hfdEVkNS1yakJCLWFtdkVqTXlLM1VhblU5empsdmVKTVNDVy1PZ1JoUW1HYUlLb0FV?oc=5",
-    "tags": [
-      "investing",
-      "public",
-      "benefit"
-    ]
-  },
-  {
-    "id": "cbmidefvx3lxte8zzvfudwfycc04rhnozhi0cghusxbutlk2rwzsunfky2mzewzry0nvav9ostjhbdvk",
-    "lab": "Anthropic",
-    "title": "An update on independent evaluators",
-    "summary": "",
-    "date": "2026-10-15T07:00:00.000Z",
-    "category": "feature",
-    "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE8zZVFudWFYcC04RHNOZHI0cGhuSXBUTlk2RWZsUnFkY2MzeWZRY0NVaV9OSTJHbDVkc3BBTHBWd1FKUDVCbjdYLTQtN2tGNUZXdnFYRmt2OUZTTzRoRVZNeWNteUE1Vy1DSXBGTTUxSFJqVmRf?oc=5",
-    "tags": [
-      "independent",
-      "evaluators"
-    ]
-  },
-  {
-    "id": "cbmiskfvx3lxte05zvhon0nkx3dmrnjrmgtrbdrqb1nlavretlkzzmvylwfrt1jnwkfhwg4xynlrqwqz",
-    "lab": "Mistral",
-    "title": "Timestral: Mistral's time-series foundation models",
-    "summary": "",
-    "date": "2026-10-15T07:00:00.000Z",
-    "category": "feature",
-    "url": "https://news.google.com/rss/articles/CBMiSkFVX3lxTE05ZVhoN0NkX3dmRnJrMGtrbDRQb1NlaVRETlkzZmVyLWFrT1JNWkFhWG4xYnlrQWQzbmh5RS1EU01nYV92ZUMxR1l3?oc=5",
-    "tags": [
-      "timestral",
-      "mistral",
-      "time",
-      "series"
-    ]
-  },
-  {
-    "id": "cbmiw0fvx3lxte40a2x1bxc2vhhzafl0slrhdghowjnqnhlkz3dgcwpzshnwufvhbuhwsky3zxvru3dx",
-    "lab": "Anthropic",
-    "title": "Preparing for the 2026 US midterms",
-    "summary": "",
-    "date": "2026-10-14T07:00:00.000Z",
-    "category": "feature",
-    "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE40a2x1bXc2VHhZaFl0SlRhdGhoWjNqNHlKZ3dGcWpzSHNWUFVHbUhwSkY3ZXVrU3dXVWJGSEh5cUlvMjUzMm5YQ2E3VHF2cUFBZ3NneDJGTnQyVUk?oc=5",
-    "tags": [
-      "preparing",
-      "midterms"
     ]
   }
 ]
