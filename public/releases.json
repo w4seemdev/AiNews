@@ -1,5 +1,50 @@
 [
   {
+    "id": "cbmiw0fvx3lxte1nczhzzs0zn1ywdgjfsxkwvgz1bmvkwmd1c3fnouhpytnxvkpkvm1oy2hvaxdzdwx3",
+    "lab": "Mistral",
+    "title": "Mistral Crash Dynamics (Crashtral): physics foundation model",
+    "summary": "",
+    "date": "2026-12-05T12:15:25.000Z",
+    "category": "model",
+    "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1NczhzZS0zN1YwdGJfSXkwVGZ1bmVKWmd1c3FNOUhpYTNxVkpkVm1oY2hVaXdzdWx3TEJ1Z2NKc1Frb1RsM2xFXzdxT0VKTUdDRmVzazlVOGpVMHc?oc=5",
+    "tags": [
+      "mistral",
+      "crash",
+      "dynamics",
+      "crashtral"
+    ]
+  },
+  {
+    "id": "https-openai-com-index-expanding-ai-access-california-government",
+    "lab": "OpenAI",
+    "title": "Expanding AI access for California’s public servants",
+    "summary": "Eligible California state and local agencies can get ChatGPT Enterprise with no monthly platform fee per user and 50% off usage. Learn how to request a quote.",
+    "date": "2026-12-04T16:00:00.000Z",
+    "category": "feature",
+    "url": "https://openai.com/index/expanding-ai-access-california-government",
+    "tags": [
+      "california",
+      "expanding",
+      "access",
+      "public"
+    ]
+  },
+  {
+    "id": "https-huggingface-co-blog-multiversecomputingcai-ash-a-compact-robot-model",
+    "lab": "Hugging Face",
+    "title": "Ash: a leading Physical AI model built for the edge",
+    "summary": "",
+    "date": "2026-12-04T15:30:06.000Z",
+    "category": "feature",
+    "url": "https://huggingface.co/blog/MultiverseComputingCAI/ash-a-compact-robot-model",
+    "tags": [
+      "ash",
+      "leading",
+      "physical",
+      "model"
+    ]
+  },
+  {
     "id": "https-huggingface-co-blog-qwen4",
     "lab": "Hugging Face",
     "title": "Welcome Qwen 4: Cutting-edge intelligence on-device",
@@ -12,6 +57,21 @@
       "qwen",
       "cutting",
       "edge"
+    ]
+  },
+  {
+    "id": "https-openai-com-business-customer-stories-sierra-internal-ai-codex",
+    "lab": "OpenAI",
+    "title": "Sierra completes 3 months of work in 2 days with Codex",
+    "summary": "Sierra uses Codex to build and scale an internal AI platform that helps employees find answers, prepare for meetings, ship code, and more.",
+    "date": "2026-12-04T00:00:00.000Z",
+    "category": "feature",
+    "url": "https://openai.com/business/customer-stories/sierra-internal-ai-codex",
+    "tags": [
+      "sierra",
+      "codex",
+      "completes",
+      "months"
     ]
   },
   {
@@ -56,21 +116,6 @@
       "bringing",
       "understanding",
       "grounding"
-    ]
-  },
-  {
-    "id": "cbmiw0fvx3lxte1nczhzzs0zn1ywdgjfsxkwvgz1bmvkwmd1c3fnouhpytnxvkpkvm1oy2hvaxdzdwx3",
-    "lab": "Mistral",
-    "title": "Mistral Crash Dynamics (Crashtral): physics foundation model",
-    "summary": "",
-    "date": "2026-12-03T14:38:19.000Z",
-    "category": "model",
-    "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1NczhzZS0zN1YwdGJfSXkwVGZ1bmVKWmd1c3FNOUhpYTNxVkpkVm1oY2hVaXdzdWx3TEJ1Z2NKc1Frb1RsM2xFXzdxT0VKTUdDRmVzazlVOGpVMHc?oc=5",
-    "tags": [
-      "mistral",
-      "crash",
-      "dynamics",
-      "crashtral"
     ]
   },
   {
@@ -147,6 +192,21 @@
       "pushing",
       "sub",
       "frontier"
+    ]
+  },
+  {
+    "id": "cbmifefvx3lxtfbpvdm3yuppdznmnnqxzeffzuh6tdn4x254ugzuquywlwfizk9srugwthkxczjketh6",
+    "lab": "Anthropic",
+    "title": "Joint statement on transition to post-quantum cryptography",
+    "summary": "",
+    "date": "2026-12-03T03:24:45.000Z",
+    "category": "feature",
+    "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTFBpVDM3YUpPdzNMNnQxZEFFZUh6TDN4X254UGZuQUYwLWFiZk9SRUgwTHkxczJKeTh6ZnpKRkhNNmNvWk9xTWdsb0UxTjFNNTVjVVNMcVZnempLR1JiN1JLRzY1M3JtR3VIOUVMZE1ScngwLUpJWEpFOHZuNEY?oc=5",
+    "tags": [
+      "joint",
+      "statement",
+      "transition",
+      "post"
     ]
   },
   {
@@ -297,36 +357,6 @@
       "openai",
       "daybreak",
       "security"
-    ]
-  },
-  {
-    "id": "https-openai-com-business-customer-stories-momentic",
-    "lab": "OpenAI",
-    "title": "Momentic builds software tests that adapt as products change",
-    "summary": "Using GPT-6.2 Sol and GPT-6 Luna, Momentic’s agents test workflows, bug-bash apps, diagnose failures, and more, freeing engineers to build.",
-    "date": "2026-12-02T00:00:00.000Z",
-    "category": "model",
-    "url": "https://openai.com/business/customer-stories/momentic",
-    "tags": [
-      "momentic",
-      "gpt",
-      "builds",
-      "software"
-    ]
-  },
-  {
-    "id": "https-openai-com-index-bringing-dots-to-more-people-in-chatgpt",
-    "lab": "OpenAI",
-    "title": "Bringing dots to more people in ChatGPT",
-    "summary": "Dots are now available with ChatGPT Plus worldwide. Get a proactive assistant that handles everyday tasks, works across your apps, and helps at home and at work.",
-    "date": "2026-12-02T00:00:00.000Z",
-    "category": "feature",
-    "url": "https://openai.com/index/bringing-dots-to-more-people-in-chatgpt",
-    "tags": [
-      "dots",
-      "chatgpt",
-      "bringing",
-      "people"
     ]
   },
   {
@@ -483,19 +513,6 @@
     ]
   },
   {
-    "id": "https-huggingface-co-blog-arm-edge-ai-in-wonderland",
-    "lab": "Hugging Face",
-    "title": "Edge AI in wonderland",
-    "summary": "",
-    "date": "2026-11-30T11:16:32.000Z",
-    "category": "feature",
-    "url": "https://huggingface.co/blog/Arm/edge-ai-in-wonderland",
-    "tags": [
-      "edge",
-      "wonderland"
-    ]
-  },
-  {
     "id": "https-blog-google-products-and-platforms-products-gemini-gemini-golden-state",
     "lab": "Google DeepMind",
     "title": "How Gemini is changing the game for Golden State's organization and fans.",
@@ -541,6 +558,45 @@
       "search",
       "tailored",
       "uniquely"
+    ]
+  },
+  {
+    "id": "cbmiukfvx3lxte1pmhrici1urtbsyvnznnj5uvfis1gtrjdjnwjznupdv0jxdzjvwhvuveh5dxhvcvby",
+    "lab": "Anthropic",
+    "title": "Anthropic announces closing of initial public offering, including full exercise of underwriters’ option to purchase additional shares, and closing of concurrent private placement",
+    "summary": "",
+    "date": "2026-11-20T08:00:00.000Z",
+    "category": "feature",
+    "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE1pMHRici1uRTBSYVNzNnJ5UVFiS1gtRjdJNWJZNUpDV0JxdzJVWHVUVEh5dXhVcVBYWXpSQWs2N1dnclY1aXJFaDhzM21OamVwQ1E?oc=5",
+    "tags": [
+      "closing",
+      "anthropic",
+      "initial",
+      "public"
+    ]
+  },
+  {
+    "id": "cbmickfvx3lxte81wi1wa1dpmxa4cknwxzlvqknsujhgdelmstlymze0ru9izgjwr3lumjfsxy1dwldh",
+    "lab": "Anthropic",
+    "title": "News",
+    "summary": "",
+    "date": "2026-11-19T18:08:01.000Z",
+    "category": "feature",
+    "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE81Wi1wa1dpMXA4ckNWXzlvQkNSUjhGdElMSTlyMzE0RU9iZGJwR3lUMjFSXy1DWldHaWhMZWsxQ2l3RzYzY001NENMalA4WS1xeVc0bUIzOTBlVG9UamNselBqT2ZSdzh1QnZUc2RJNFRTQQ?oc=5"
+  },
+  {
+    "id": "cbmie0fvx3lxte0wb1jnwepudjjcr014znpedkq1mufxotzsrv9su2wxclptymrmvjy3d2r3bwj2u2zx",
+    "lab": "Anthropic",
+    "title": "Anthropic prices initial public offering",
+    "summary": "",
+    "date": "2026-11-18T08:00:00.000Z",
+    "category": "feature",
+    "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE0wb1JNWEpudjJCR014ZnpEdkQ1MUFXOTZsRV9sU2wxclptYmRMVjY3d2R3bWJ2U2ZXdlktS1lNVE45b2NrVkY4aERJOXRJVkpRdy1kd2tRek52UG8wcXUwUEQwaUlEM0p1aE9YRlRvbnkyZVJUSmFLcWhFOA?oc=5",
+    "tags": [
+      "anthropic",
+      "prices",
+      "initial",
+      "public"
     ]
   },
   {
@@ -674,17 +730,18 @@
     ]
   },
   {
-    "id": "cbmirefvx3lxte1isw1vmwc4cemzm2nnaefic3lqne1tajl4vevgwhdarknleen6ttu5rfbqmlj5sljk",
-    "lab": "xAI",
-    "title": "Introducing Grok Bot 1.0 | SpaceXSI",
+    "id": "cbmiwkfvx3lxte51yvf6ethycm5nblzrv2zpedrhwutvri03bmxzmgnux0pjmzuzrdfwshh5clr6vvn1",
+    "lab": "Anthropic",
+    "title": "Anthropic launches roadshow for proposed initial public offering",
     "summary": "",
-    "date": "2026-11-11T08:00:00.000Z",
-    "category": "model",
-    "url": "https://news.google.com/rss/articles/CBMiREFVX3lxTE1iSW1VMWc4cEMzM2NnaEFic3lqNE1tajl4VEVGWHdaRkNLeEN6TTU5RFBqMlJ5SlJKNlhTZVVERkZJYk1h?oc=5",
+    "date": "2026-11-10T08:00:00.000Z",
+    "category": "feature",
+    "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE51YVF6eThycm5nblZRV2ZpeDRhWUtVRi03bmxZMGNuX0pJMzUzRDFWSHh5clR6VVN1R3ZzaTNFWHNvYjRwUTNCUERQbFQ3WmFyMkxVcGpFTUpjQQ?oc=5",
     "tags": [
-      "grok",
-      "bot",
-      "spacexsi"
+      "anthropic",
+      "roadshow",
+      "proposed",
+      "initial"
     ]
   },
   {
@@ -718,18 +775,33 @@
     ]
   },
   {
-    "id": "cbmir0fvx3lxte82oux3q0jobgxhcuvamlhkml9fvknkouvusvlbs1nymfpyze55vl9zc2xwrmtcams1",
-    "lab": "xAI",
-    "title": "Your next sales teammate should be a Grok Bot",
+    "id": "cbmitkfvx3lxtfbnzudln3hwaxffbndlu0ftmc1invzzenp4cl92wxjqm3vdwtzusxn2s1ntdzbjetbd",
+    "lab": "Anthropic",
+    "title": "Anthropic files S-1 with the SEC for proposed initial public offering",
     "summary": "",
-    "date": "2026-10-27T07:00:00.000Z",
+    "date": "2026-10-26T07:00:00.000Z",
     "category": "feature",
-    "url": "https://news.google.com/rss/articles/CBMiR0FVX3lxTE82OUx3Q0JobGxhcUVaMlhkMl9fVkNKOUVuSVlBS1NyMFpyZE55Vl9zc2xWRmtCams1M3lwTjhKaDcxMnJUR19n?oc=5",
+    "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTFBnZUdLN3hwaXFFbndLU0FTMC1INVZzenp4cl92WXJqM3VDWTZUSXN2S1NTdzBjeTBDaUZmRHFud1M1azhBX3pmcFAxR3Nzdw?oc=5",
     "tags": [
-      "next",
-      "sales",
-      "teammate",
-      "should"
+      "anthropic",
+      "files",
+      "sec",
+      "proposed"
+    ]
+  },
+  {
+    "id": "cbmif0fvx3lxte93es1edwp1nuvxzg1jyxf5ohrwzjgtakz2wxh6wmy3ohrfwndmtezlvmrazgjjsexg",
+    "lab": "Anthropic",
+    "title": "Open call for guest investigators in the life sciences",
+    "summary": "",
+    "date": "2026-10-22T07:00:00.000Z",
+    "category": "feature",
+    "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE93eS1EdWp1NUVXZG1jYXF5OHRWZjgtakZ2WXh6WmY3OHRfWndmTEZlVmRaZGJjSExGdGZvZDZjSEgwbDVKNmZ4WlZxVUliWGdRdE82VzdzVFF6OE0xNEtDeXdaaFJlUXNzdDRNNzJic2lSeHhKWHhKZ3l5MkVGaWc?oc=5",
+    "tags": [
+      "open",
+      "call",
+      "guest",
+      "investigators"
     ]
   },
   {
@@ -748,6 +820,18 @@
     ]
   },
   {
+    "id": "cbmiu0fvx3lxtfbnslvnajjpukhdotzetth2mmrxmhhidu1jqul4zmuwu0d4quvtohptu3rfngftr05l",
+    "lab": "Anthropic",
+    "title": "Safeguards",
+    "summary": "",
+    "date": "2026-10-20T19:09:05.000Z",
+    "category": "feature",
+    "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTFBnSlVNajJPUkhDOTZETTh2MmRxMHhidU1jQUl4ZmUwU0d4QUVtOHptU3RFNGFtR05LUXA1bERWQUdYTVIzbmpsdkJfeHhLVHVzQmhr?oc=5",
+    "tags": [
+      "safeguards"
+    ]
+  },
+  {
     "id": "cbmiskfvx3lxtfb3sgxrsdawanvjtmvga3homjbmzhy3yzvkwdnaqm5uqwxjb2nlni12yu1ry28tt0fp",
     "lab": "Mistral",
     "title": "Voxtral 3: Speech-to-Text, TTS & Voice Agents",
@@ -763,116 +847,31 @@
     ]
   },
   {
-    "id": "cbmirefvx3lxte1moucxzkpjvvvyyjllowk1v0sxb1qyy3dvlwtpcdbfbepqqzldqzfpekdzsuvkbnho",
-    "lab": "xAI",
-    "title": "Introducing Grok Voice 3.0 | SpaceXSI",
+    "id": "cbmizkfvx3lxte5yttm0yuphdfbiujfdcnlzty1lvklpbgp4ztczuhjkzjgxsjbkckjsmdg2mhzwyui5",
+    "lab": "Anthropic",
+    "title": "Singapore office and government MOU",
     "summary": "",
     "date": "2026-10-14T07:00:00.000Z",
-    "category": "model",
-    "url": "https://news.google.com/rss/articles/CBMiREFVX3lxTE1mOUcxZkpjVVVyYjlLOWk1V0sxb1QyY3dVLWtpcDBFbEpqQzlDQzFPekdzSUVKbnhoaHZNd3ZzYzlweElu?oc=5",
+    "category": "feature",
+    "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE5yTTM0YUphdFBiUjFDcnlZTy1lVklPbGp4ZTczUHJkZjgxSjBkckJSMDg2MHZwYUI5SkFGWlZlNHN4NFVQN3hDdERZSTFfVS1wNlZQRXV2YWE0ZnktZDFIZ3d0NEZLQQ?oc=5",
     "tags": [
-      "grok",
-      "voice",
-      "spacexsi"
+      "singapore",
+      "office",
+      "government",
+      "mou"
     ]
   },
   {
-    "id": "cbmir0fvx3lxte1xshzsr1pnauw0lxbebhzky0owdtz3n1hstlq1mgj5cm9nykrcoxgytkhfuhvmavph",
-    "lab": "xAI",
-    "title": "Introducing The X Subscription | SpaceXSI",
+    "id": "cbmiw0fvx3lxte40a2x1bxc2vhhzafl0slrhdghowjnqnhlkz3dgcwpzshnwufvhbuhwsky3zxvru3dx",
+    "lab": "Anthropic",
+    "title": "Preparing for the 2026 US midterms",
     "summary": "",
-    "date": "2026-10-12T07:00:00.000Z",
+    "date": "2026-10-14T07:00:00.000Z",
     "category": "feature",
-    "url": "https://news.google.com/rss/articles/CBMiR0FVX3lxTE1xSHZsR1pnaUw0LXBEbHZkY0owdTZ3N1hsTlQ1MGJ5cm9nYkRCOXgyTkhFUHVmaVphZ1FNU0xfWkFMN29jMnpN?oc=5",
+    "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE40a2x1bXc2VHhZaFl0SlRhdGhoWjNqNHlKZ3dGcWpzSHNWUFVHbUhwSkY3ZXVrU3dXVWJGSEh5cUlvMjUzMm5YQ2E3VHF2cUFBZ3NneDJGTnQyVUk?oc=5",
     "tags": [
-      "subscription",
-      "spacexsi"
-    ]
-  },
-  {
-    "id": "cbmivkfvx3lxte43avl1aknmbudsc3v3rxdmbnldrwflsepestitltq5aevsdvq2x1ncb0duuwztvkoz",
-    "lab": "xAI",
-    "title": "How SpaceXSI is using Grok Bot to scale customer support",
-    "summary": "",
-    "date": "2026-09-22T07:00:00.000Z",
-    "category": "feature",
-    "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE43aVl1akNMbUdsc3V3RXdMbnlDRWFlSEpESTItLTQ5aEVsdVQ2X1NCb0duUWZTVkozVDhOd21KWEg4YlU3RE5fQWp2YnV4ZUFmaUVxRGV3?oc=5",
-    "tags": [
-      "spacexsi",
-      "grok",
-      "bot",
-      "scale"
-    ]
-  },
-  {
-    "id": "cbmis0fvx3lxte1stwppufizuxexbhjkannltkl1otetm3djyzfecdc3ztmwcxrawvfjyuzvuulyuulo",
-    "lab": "xAI",
-    "title": "Memory in Grok Build | SpaceXSI",
-    "summary": "",
-    "date": "2026-09-16T07:00:00.000Z",
-    "category": "feature",
-    "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE1sTWppUFIzUXExbHJkanNLTkl1OTEtM3djYzFEcDc3ZTMwcXRaWVFJYUZVUUlyUUlOczBZLUtJV1hZa1NDdERySTAyZw?oc=5",
-    "tags": [
-      "memory",
-      "grok",
-      "build",
-      "spacexsi"
-    ]
-  },
-  {
-    "id": "cbmitefvx3lxtfa2wxfzmfpxzfjgtulwr05tr3d2nfo2d3hrqlj0ufk0nxbkvw1qewnrnex2ylkzvljf",
-    "lab": "xAI",
-    "title": "Designing Grok Bot for a world of persistent agents",
-    "summary": "",
-    "date": "2026-09-03T07:00:00.000Z",
-    "category": "feature",
-    "url": "https://news.google.com/rss/articles/CBMiTEFVX3lxTFA2WXFzMFpXZFJGTUlWR05TR3d2NFo2d3hRQlJ0UFk0NXBkVW1QeWNrNEx2YlkzVlJfNWVjZHE5aWd3UnhIQzFrdmo0ZVM?oc=5",
-    "tags": [
-      "designing",
-      "grok",
-      "bot",
-      "world"
-    ]
-  },
-  {
-    "id": "cbmiu0fvx3lxtfbns3uysvhhou9jovhuntleogduvvc3tnfhavdfchn4n24xcjg0a0wxrzzbuelrvuxr",
-    "lab": "xAI",
-    "title": "Grok Bot for Enterprise",
-    "summary": "",
-    "date": "2026-09-03T07:00:00.000Z",
-    "category": "feature",
-    "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTFBNS3UySVhhOU9JOVhUNTlEOGduVVc3TnFHaVdfcHN4N24xcjg0a0wxRzZBUElRVUxRVGlpdmlKOE5zbjZHNFo1LS1mbldEdkRsRlZR?oc=5",
-    "tags": [
-      "grok",
-      "bot",
-      "enterprise"
-    ]
-  },
-  {
-    "id": "cbmivkfvx3lxte5hcgwzqnzhuw4tmzrqnupbmhjlsxvjt1vnstvprjhusurlx29znkvntmdrsgnpqv9v",
-    "lab": "xAI",
-    "title": "Biosecurity at the frontier",
-    "summary": "",
-    "date": "2026-09-01T07:00:00.000Z",
-    "category": "feature",
-    "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE5HcGwzQnZHUW4tMzRqNUpBMHJLSXVjT1VNSTVpRjhuSURLX29ZNkVnTmdRSGNpQV9vdkwyMEh2NV95enI4VHdWeVpicjVDRG1UZUU1aWt3?oc=5",
-    "tags": [
-      "biosecurity",
-      "frontier"
-    ]
-  },
-  {
-    "id": "cbmir0fvx3lxte9fmghorfhhrlromxbtd3vft21temtkmgtmrtlhaxuzvm1tzlldmtffd0nkvkh2mg53",
-    "lab": "xAI",
-    "title": "Grok Bot now works with X",
-    "summary": "",
-    "date": "2026-08-29T07:00:00.000Z",
-    "category": "feature",
-    "url": "https://news.google.com/rss/articles/CBMiR0FVX3lxTE9FMGhoRFhhRlROMXBTd3VfT21temtkMGtMRTlHaXUzVm1tZllDMTFFd0NkVkh2MG53R285Nk8xZ2FacHVOVHJB?oc=5",
-    "tags": [
-      "grok",
-      "bot",
-      "works"
+      "preparing",
+      "midterms"
     ]
   }
 ]
