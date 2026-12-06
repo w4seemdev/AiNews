@@ -4,7 +4,7 @@
     "lab": "Mistral",
     "title": "Mistral Crash Dynamics (Crashtral): physics foundation model",
     "summary": "",
-    "date": "2026-12-05T12:15:25.000Z",
+    "date": "2026-12-06T12:05:54.000Z",
     "category": "model",
     "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1NczhzZS0zN1YwdGJfSXkwVGZ1bmVKWmd1c3FNOUhpYTNxVkpkVm1oY2hVaXdzdWx3TEJ1Z2NKc1Frb1RsM2xFXzdxT0VKTUdDRmVzazlVOGpVMHc?oc=5",
     "tags": [
@@ -12,6 +12,36 @@
       "crash",
       "dynamics",
       "crashtral"
+    ]
+  },
+  {
+    "id": "cbmia0fvx3lxte90x09tuxlqqnu2emdndxcyce5xwhvbtdv3awdtz1o2vwcxwtvgsk4ttnphu2lttvvb",
+    "lab": "Anthropic",
+    "title": "Joint statement from Anthropic and OpenAI on recent advances in cryptography",
+    "summary": "",
+    "date": "2026-12-05T17:26:01.000Z",
+    "category": "feature",
+    "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE90X09tUXlQQnU2emdNdXcycE5xWHVBTDV3aWdtZ1o2VWcxWTVGSk4tTnphU2ltTVVBZmZWbnlraGdSRTdyelNvTEd0M0ZhelpONmVRaHl3alkxUmpmS3p2WUNYQlB5VGZhVkFB?oc=5",
+    "tags": [
+      "joint",
+      "statement",
+      "anthropic",
+      "openai"
+    ]
+  },
+  {
+    "id": "https-openai-com-index-joint-statement-recent-advances-cryptography",
+    "lab": "OpenAI",
+    "title": "Joint statement from OpenAI and Anthropic on recent advances in cryptography",
+    "summary": "OpenAI and Anthropic report weaknesses in some cryptography used online and support faster adoption of NIST’s post-quantum standards, which are unaffected.",
+    "date": "2026-12-05T09:00:00.000Z",
+    "category": "feature",
+    "url": "https://openai.com/index/joint-statement-recent-advances-cryptography",
+    "tags": [
+      "openai",
+      "anthropic",
+      "cryptography",
+      "joint"
     ]
   },
   {
@@ -303,7 +333,7 @@
     "id": "https-openai-com-index-joint-statement-post-quantum-cryptography",
     "lab": "OpenAI",
     "title": "Joint statement on transition to post-quantum cryptography",
-    "summary": "Amazon, Anthropic, Apple, Cloudflare, Google, Microsoft, OpenAI, and Oracle back the U.S. call for faster adoption of NIST’s post-quantum cryptography standards.",
+    "summary": "Amazon, Anthropic, Apple, Cloudflare, Google, Meta, Microsoft, OpenAI, and Oracle back the U.S. call for faster adoption of NIST’s post-quantum cryptography standards.",
     "date": "2026-12-02T08:00:00.000Z",
     "category": "feature",
     "url": "https://openai.com/index/joint-statement-post-quantum-cryptography",
@@ -342,21 +372,6 @@
       "code",
       "bench",
       "joins"
-    ]
-  },
-  {
-    "id": "https-openai-com-business-customer-stories-godaddy",
-    "lab": "OpenAI",
-    "title": "How GoDaddy brings OpenAI Daybreak into everyday security work",
-    "summary": "GoDaddy uses OpenAI Daybreak to accelerate code review and vulnerability triage, strengthen red teaming, and integrate security testing into product development.",
-    "date": "2026-12-02T00:00:00.000Z",
-    "category": "feature",
-    "url": "https://openai.com/business/customer-stories/godaddy",
-    "tags": [
-      "godaddy",
-      "openai",
-      "daybreak",
-      "security"
     ]
   },
   {
@@ -563,14 +578,14 @@
   {
     "id": "cbmiukfvx3lxte1pmhrici1urtbsyvnznnj5uvfis1gtrjdjnwjznupdv0jxdzjvwhvuveh5dxhvcvby",
     "lab": "Anthropic",
-    "title": "Anthropic announces closing of initial public offering, including full exercise of underwriters’ option to purchase additional shares, and closing of concurrent private placement",
+    "title": "Anthropic announces closing of initial public offering",
     "summary": "",
     "date": "2026-11-20T08:00:00.000Z",
     "category": "feature",
     "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE1pMHRici1uRTBSYVNzNnJ5UVFiS1gtRjdJNWJZNUpDV0JxdzJVWHVUVEh5dXhVcVBYWXpSQWs2N1dnclY1aXJFaDhzM21OamVwQ1E?oc=5",
     "tags": [
-      "closing",
       "anthropic",
+      "closing",
       "initial",
       "public"
     ]
@@ -859,19 +874,6 @@
       "office",
       "government",
       "mou"
-    ]
-  },
-  {
-    "id": "cbmiw0fvx3lxte40a2x1bxc2vhhzafl0slrhdghowjnqnhlkz3dgcwpzshnwufvhbuhwsky3zxvru3dx",
-    "lab": "Anthropic",
-    "title": "Preparing for the 2026 US midterms",
-    "summary": "",
-    "date": "2026-10-14T07:00:00.000Z",
-    "category": "feature",
-    "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE40a2x1bXc2VHhZaFl0SlRhdGhoWjNqNHlKZ3dGcWpzSHNWUFVHbUhwSkY3ZXVrU3dXVWJGSEh5cUlvMjUzMm5YQ2E3VHF2cUFBZ3NneDJGTnQyVUk?oc=5",
-    "tags": [
-      "preparing",
-      "midterms"
     ]
   }
 ]
