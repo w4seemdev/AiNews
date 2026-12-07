@@ -4,7 +4,7 @@
     "lab": "Mistral",
     "title": "Mistral Crash Dynamics (Crashtral): physics foundation model",
     "summary": "",
-    "date": "2026-12-06T12:05:54.000Z",
+    "date": "2026-12-07T15:38:41.000Z",
     "category": "model",
     "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1NczhzZS0zN1YwdGJfSXkwVGZ1bmVKWmd1c3FNOUhpYTNxVkpkVm1oY2hVaXdzdWx3TEJ1Z2NKc1Frb1RsM2xFXzdxT0VKTUdDRmVzazlVOGpVMHc?oc=5",
     "tags": [
@@ -12,6 +12,19 @@
       "crash",
       "dynamics",
       "crashtral"
+    ]
+  },
+  {
+    "id": "https-huggingface-co-blog-harness-adapters-for-all",
+    "lab": "Hugging Face",
+    "title": "Harness Adapters for All, Now!",
+    "summary": "",
+    "date": "2026-12-07T00:00:00.000Z",
+    "category": "feature",
+    "url": "https://huggingface.co/blog/harness-adapters-for-all",
+    "tags": [
+      "harness",
+      "adapters"
     ]
   },
   {
@@ -510,21 +523,6 @@
       "multimodal",
       "embed",
       "aka"
-    ]
-  },
-  {
-    "id": "https-huggingface-co-blog-nvidia-autofa",
-    "lab": "Hugging Face",
-    "title": "AutoFA: Towards Targeted AI Improvement",
-    "summary": "",
-    "date": "2026-11-30T13:56:10.000Z",
-    "category": "feature",
-    "url": "https://huggingface.co/blog/nvidia/autofa",
-    "tags": [
-      "autofa",
-      "towards",
-      "targeted",
-      "improvement"
     ]
   },
   {

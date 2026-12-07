@@ -5,16 +5,25 @@
     <link>https://ai-pulse.vercel.app</link>
     <description>Model, feature, API, and research drops from the top AI labs.</description>
     <language>en-us</language>
-    <lastBuildDate>Sun, 06 Dec 2026 15:09:43 GMT</lastBuildDate>
+    <lastBuildDate>Mon, 07 Dec 2026 18:21:05 GMT</lastBuildDate>
     <atom:link href="https://ai-pulse.vercel.app/feed.xml" rel="self" type="application/rss+xml"/>
     <item>
       <title>Mistral Crash Dynamics (Crashtral): physics foundation model</title>
       <link>https://news.google.com/rss/articles/CBMiW0FVX3lxTE1NczhzZS0zN1YwdGJfSXkwVGZ1bmVKWmd1c3FNOUhpYTNxVkpkVm1oY2hVaXdzdWx3TEJ1Z2NKc1Frb1RsM2xFXzdxT0VKTUdDRmVzazlVOGpVMHc?oc=5</link>
       <guid isPermaLink="false">cbmiw0fvx3lxte1nczhzzs0zn1ywdgjfsxkwvgz1bmvkwmd1c3fnouhpytnxvkpkvm1oy2hvaxdzdwx3</guid>
-      <pubDate>Sun, 06 Dec 2026 12:05:54 GMT</pubDate>
+      <pubDate>Mon, 07 Dec 2026 15:38:41 GMT</pubDate>
       <description>Source: Mistral</description>
       <source url="https://ai-pulse.vercel.app">Mistral</source>
       <category>model</category>
+    </item>
+    <item>
+      <title>Harness Adapters for All, Now!</title>
+      <link>https://huggingface.co/blog/harness-adapters-for-all</link>
+      <guid isPermaLink="false">https-huggingface-co-blog-harness-adapters-for-all</guid>
+      <pubDate>Mon, 07 Dec 2026 00:00:00 GMT</pubDate>
+      <description>Source: Hugging Face</description>
+      <source url="https://ai-pulse.vercel.app">Hugging Face</source>
+      <category>feature</category>
     </item>
     <item>
       <title>Joint statement from Anthropic and OpenAI on recent advances in cryptography</title>
@@ -311,15 +320,6 @@
       <pubDate>Mon, 30 Nov 2026 14:42:57 GMT</pubDate>
       <description>Source: Mistral</description>
       <source url="https://ai-pulse.vercel.app">Mistral</source>
-      <category>feature</category>
-    </item>
-    <item>
-      <title>AutoFA: Towards Targeted AI Improvement</title>
-      <link>https://huggingface.co/blog/nvidia/autofa</link>
-      <guid isPermaLink="false">https-huggingface-co-blog-nvidia-autofa</guid>
-      <pubDate>Mon, 30 Nov 2026 13:56:10 GMT</pubDate>
-      <description>Source: Hugging Face</description>
-      <source url="https://ai-pulse.vercel.app">Hugging Face</source>
       <category>feature</category>
     </item>
     <item>
