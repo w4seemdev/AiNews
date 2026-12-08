@@ -1,10 +1,87 @@
 [
   {
+    "id": "https-blog-google-products-and-platforms-products-search-nano-banana-3-search",
+    "lab": "Google DeepMind",
+    "title": "Create and edit images in Search with Nano Banana 3, our best image model yet.",
+    "summary": "Create and edit images in Google Search with Nano Banana 3. Enjoy precise step-by-step editing and transparent backgrounds. See what's new.",
+    "date": "2026-12-08T17:00:00.000Z",
+    "category": "feature",
+    "url": "https://blog.google/products-and-platforms/products/search/nano-banana-3-search/",
+    "image": "https://storage.googleapis.com/gweb-uniblog-publish-prod/images/1920x1080_Holiday_Sweaters.max-600x600.format-webp.webp",
+    "tags": [
+      "create",
+      "edit",
+      "images",
+      "search"
+    ]
+  },
+  {
+    "id": "https-blog-google-products-marketingplatform-analytics-end-of-year-analytics",
+    "lab": "Google DeepMind",
+    "title": "See what worked in 2026 before you plan 2027, with Ask Advisor in Google Analytics.",
+    "summary": "Review your 2026 results with Ask Advisor in Google Analytics. Use conversational Gemini insights to diagnose performance. Get the details.",
+    "date": "2026-12-08T17:00:00.000Z",
+    "category": "feature",
+    "url": "https://blog.google/products/marketingplatform/analytics/end-of-year-analytics/",
+    "image": "https://storage.googleapis.com/gweb-uniblog-publish-prod/images/Trends_and_Holiday_Google_Analy.max-600x600.format-webp.webp",
+    "tags": [
+      "ask",
+      "advisor",
+      "google",
+      "analytics"
+    ]
+  },
+  {
+    "id": "https-deepmind-google-blog-nano-banana-3-brings-precise-creative-control-to-your",
+    "lab": "Google DeepMind",
+    "title": "Nano Banana 3 brings precise creative control to your images",
+    "summary": "",
+    "date": "2026-12-08T14:20:38.000Z",
+    "category": "feature",
+    "url": "https://deepmind.google/blog/nano-banana-3-brings-precise-creative-control-to-your-images/",
+    "tags": [
+      "nano",
+      "banana",
+      "brings",
+      "precise"
+    ]
+  },
+  {
+    "id": "https-openai-com-index-millennium-expands-openai-access",
+    "lab": "OpenAI",
+    "title": "Millennium expands access to OpenAI models and expertise",
+    "summary": "Millennium is expanding access to ChatGPT and Codex under a multiyear agreement. OpenAI engineers will continue working with the investment firm’s teams.",
+    "date": "2026-12-08T05:00:00.000Z",
+    "category": "feature",
+    "url": "https://openai.com/index/millennium-expands-openai-access",
+    "tags": [
+      "millennium",
+      "access",
+      "openai",
+      "expands"
+    ]
+  },
+  {
+    "id": "https-huggingface-co-blog-ssh-post-quantum",
+    "lab": "Hugging Face",
+    "title": "Post-quantum SSH on the Hub",
+    "summary": "",
+    "date": "2026-12-08T00:00:00.000Z",
+    "category": "feature",
+    "url": "https://huggingface.co/blog/ssh-post-quantum",
+    "tags": [
+      "post",
+      "quantum",
+      "ssh",
+      "hub"
+    ]
+  },
+  {
     "id": "cbmiw0fvx3lxte1nczhzzs0zn1ywdgjfsxkwvgz1bmvkwmd1c3fnouhpytnxvkpkvm1oy2hvaxdzdwx3",
     "lab": "Mistral",
     "title": "Mistral Crash Dynamics (Crashtral): physics foundation model",
     "summary": "",
-    "date": "2026-12-07T15:38:41.000Z",
+    "date": "2026-12-07T18:32:47.000Z",
     "category": "model",
     "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1NczhzZS0zN1YwdGJfSXkwVGZ1bmVKWmd1c3FNOUhpYTNxVkpkVm1oY2hVaXdzdWx3TEJ1Z2NKc1Frb1RsM2xFXzdxT0VKTUdDRmVzazlVOGpVMHc?oc=5",
     "tags": [
@@ -12,6 +89,22 @@
       "crash",
       "dynamics",
       "crashtral"
+    ]
+  },
+  {
+    "id": "https-blog-google-innovation-and-ai-technology-developers-tools-kaggle-ai-evalua",
+    "lab": "Google DeepMind",
+    "title": "Join Google and Kaggle’s new AI Evaluation Intensive",
+    "summary": "Google is launching a new 5-Day AI Evaluation Intensive course with Kaggle, and registration is now open.",
+    "date": "2026-12-07T18:00:00.000Z",
+    "category": "feature",
+    "url": "https://blog.google/innovation-and-ai/technology/developers-tools/kaggle-ai-evaluation-intensive-course-january-2027/",
+    "image": "https://storage.googleapis.com/gweb-uniblog-publish-prod/images/Kaggle_Technical-Overlay_Benchm.max-600x600.format-webp.webp",
+    "tags": [
+      "google",
+      "kaggle",
+      "evaluation",
+      "intensive"
     ]
   },
   {
@@ -358,21 +451,6 @@
     ]
   },
   {
-    "id": "https-openai-com-index-expanding-our-salesforce-partnership",
-    "lab": "OpenAI",
-    "title": "OpenAI and Salesforce expand partnership to bring Salesforce workflows to ChatGPT and dots",
-    "summary": "OpenAI and Salesforce expand their partnership to bring sales, marketing, and revenue operations workflows to ChatGPT and dots through the updated plugin.",
-    "date": "2026-12-02T01:05:00.000Z",
-    "category": "feature",
-    "url": "https://openai.com/index/expanding-our-salesforce-partnership",
-    "tags": [
-      "salesforce",
-      "openai",
-      "expand",
-      "partnership"
-    ]
-  },
-  {
     "id": "https-huggingface-co-blog-voice-code-bench",
     "lab": "Hugging Face",
     "title": "Voice Code Bench joins the Open ASR Leaderboard",
@@ -480,37 +558,6 @@
     ]
   },
   {
-    "id": "https-huggingface-co-blog-ibm-granite-granite-docling-v2-compact-vision-language",
-    "lab": "Hugging Face",
-    "title": "Granite Docling V2: Compact Vision-Language Models for End-to-End Document Conversion",
-    "summary": "",
-    "date": "2026-11-30T15:10:01.000Z",
-    "category": "model",
-    "url": "https://huggingface.co/blog/ibm-granite/granite-docling-v2-compact-vision-language-models",
-    "tags": [
-      "end",
-      "granite",
-      "docling",
-      "compact"
-    ]
-  },
-  {
-    "id": "https-blog-google-products-and-platforms-products-search-search-services-history",
-    "lab": "Google DeepMind",
-    "title": "We're rolling out a new model training control for Search Services History.",
-    "summary": "Manage your Google data with a new setting that lets you opt out of AI training while keeping your Search, Maps, and Shopping history. Update yours.",
-    "date": "2026-11-30T15:00:00.000Z",
-    "category": "feature",
-    "url": "https://blog.google/products-and-platforms/products/search/search-services-history-controls/",
-    "image": "https://storage.googleapis.com/gweb-uniblog-publish-prod/images/Search_Control_social.max-600x600.format-webp.webp",
-    "tags": [
-      "training",
-      "search",
-      "history",
-      "rolling"
-    ]
-  },
-  {
     "id": "cbmixkfvx3lxte1jzhdosnhqrti1cjdiqnfncdbcwmfqmvryvhpjdhc5wtrqzgriqwn3x1llrmxudzi5",
     "lab": "Mistral",
     "title": "Mistral Multimodal Embed, aka Clipstral",
@@ -523,54 +570,6 @@
       "multimodal",
       "embed",
       "aka"
-    ]
-  },
-  {
-    "id": "https-blog-google-products-and-platforms-products-gemini-gemini-golden-state",
-    "lab": "Google DeepMind",
-    "title": "How Gemini is changing the game for Golden State's organization and fans.",
-    "summary": "Google Gemini partners with Golden State to power fan experiences and business operations for the Warriors, Valkyries, and Chase Center. See the news.",
-    "date": "2026-11-24T16:00:00.000Z",
-    "category": "feature",
-    "url": "https://blog.google/products-and-platforms/products/gemini/gemini-golden-state/",
-    "image": "https://storage.googleapis.com/gweb-uniblog-publish-prod/images/Google_Gemini_1.max-600x600.format-webp.webp",
-    "tags": [
-      "gemini",
-      "golden",
-      "state",
-      "changing"
-    ]
-  },
-  {
-    "id": "https-deepmind-google-blog-interpreting-mass-spectra-with-google-antigravity",
-    "lab": "Google DeepMind",
-    "title": "From spectrum to structure: Identifying molecules with Mass Spec Skills for Google Antigravity",
-    "summary": "Mass Spec Skills empowers scientists using Google Antigravity to interpret tandem mass spectra.",
-    "date": "2026-11-24T13:07:53.000Z",
-    "category": "feature",
-    "url": "https://deepmind.google/blog/interpreting-mass-spectra-with-google-antigravity/",
-    "image": "https://lh3.googleusercontent.com/CtAfS_JWygw2R9cuDNty3xd0S4WFRzVew1vtNDiPaN1ZOGa88hCwTiCLxtgCtpSFER2t3jFO-moRkPnQYPjXziNgMvKHVc0wkOkzBTdGRoOYL3Ld=w528-h297-n-nu-rw-lo",
-    "tags": [
-      "mass",
-      "spec",
-      "skills",
-      "google"
-    ]
-  },
-  {
-    "id": "https-blog-google-products-and-platforms-products-search-google-search-personal-",
-    "lab": "Google DeepMind",
-    "title": "A more tailored Google Search that’s uniquely yours",
-    "summary": "Get more helpful Search responses by securely opting in to connect Google Wallet, Drive, and the Gemini app to Personal Intelligence in AI Mode.",
-    "date": "2026-11-23T17:00:00.000Z",
-    "category": "feature",
-    "url": "https://blog.google/products-and-platforms/products/search/google-search-personal-intelligence-apps/",
-    "image": "https://storage.googleapis.com/gweb-uniblog-publish-prod/images/Blog_pContext_Drive_1118.max-600x600.format-webp.webp",
-    "tags": [
-      "google",
-      "search",
-      "tailored",
-      "uniquely"
     ]
   },
   {
@@ -610,136 +609,6 @@
       "prices",
       "initial",
       "public"
-    ]
-  },
-  {
-    "id": "cbmiz0fvx3lxtfbwnzaxcffrmxrotdduswv2zwm1nwzzuxpqvlbsoe9wnxv6yzvxuwk5emnwntlkruli",
-    "lab": "DeepSeek",
-    "title": "Conversation Title",
-    "summary": "",
-    "date": "2026-11-13T15:01:35.000Z",
-    "category": "feature",
-    "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFBWNzAxcFFRMXROTDduSWV2ZWM1NWZZUXpQVlBsOE9WNXV6YzVXUWk5emNWNTlkRUlicnlzdkVDdjI4UFpOWnc4eEc4TFhvS2lnRUxKSkVQMUpHbmlwSDV6a0N6dHVUU1k?oc=5",
-    "tags": [
-      "conversation",
-      "title"
-    ]
-  },
-  {
-    "id": "cbmiv0fvx3lxtfbvx0nryja4tgzlvlpmbjzbq2fkqjlnmmx4zujuahdjmmtnqtrvnfjstldmbutrbux1",
-    "lab": "DeepSeek",
-    "title": "Model Content Safety",
-    "summary": "",
-    "date": "2026-11-13T15:01:35.000Z",
-    "category": "feature",
-    "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTFBvX0NrYjA4TGZlVlpMbjZBQ2FKQjlNMmx4ZUJuaHdJMmtNQTRVNFJSTldMbUtrbUx1eVJVb1NtSWxfLUNvM2RLSkoyeDRocm82ZW5fWHM3bw?oc=5",
-    "tags": [
-      "model",
-      "content",
-      "safety"
-    ]
-  },
-  {
-    "id": "cbmiy0fvx3lxte5lmnvgsevab3ytbvpjotlryvhnrfu5cwtienhqazdbcenpanzwteracf9tugc0euhv",
-    "lab": "DeepSeek",
-    "title": "User Metadata Marker",
-    "summary": "",
-    "date": "2026-11-13T15:01:34.000Z",
-    "category": "feature",
-    "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE5lMnVGSEVab3YtbVpJOTlrYVhNRFU5cWtIenhQazdBcENpanZwTERacF9TUGc0eUhVQWZ1bEVlbnBkLWM5Z3NEcnJQQ0RvdjFSeEh4b1pkaVhXN2ZJMS00TWhjQQ?oc=5",
-    "tags": [
-      "user",
-      "metadata",
-      "marker"
-    ]
-  },
-  {
-    "id": "cbmit0fvx3lxte10ufrzbvpvdmlztgpeu3j5d3eyb2dzz0sztwfscxoxyurqss1ym1pxrnz4uddun0vq",
-    "lab": "DeepSeek",
-    "title": "OCR",
-    "summary": "",
-    "date": "2026-11-13T14:51:02.000Z",
-    "category": "feature",
-    "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE10UFRZbVpVdmlZTGpEU3J5d3Eyb2dZZ0szTWFscXoxYURqSS1yM1pXRnZ4UDduN0VqbGNFVndzWUktak9sakNZQzBzQmJTMG8?oc=5",
-    "tags": [
-      "ocr"
-    ]
-  },
-  {
-    "id": "cbmit0fvx3lxtfa1qtfnmuq2vw1wandfanjxs0l0vmk3tvraenjuddu0exhmy29julrylwzkquvoowhh",
-    "lab": "DeepSeek",
-    "title": "Text to Speech",
-    "summary": "",
-    "date": "2026-11-13T14:50:57.000Z",
-    "category": "feature",
-    "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTFA1QTFnMUQ2VW1WandfanJxS0l0Vmk3TVRaenJUdDU0eXhMY29jUlRYLWZKQUVoOWhHRGxsUXhoMWYxdUVGMURQUUppRFlkaVU?oc=5",
-    "tags": [
-      "text",
-      "speech"
-    ]
-  },
-  {
-    "id": "cbmit0fvx3lxte9osefrwtrnwnziulytsu5lyjzrbfe4u3i5ugjbd0rrwdmwz3mzvhppzjzgy3ndwkfn",
-    "lab": "DeepSeek",
-    "title": "Speech to Text",
-    "summary": "",
-    "date": "2026-11-13T14:50:53.000Z",
-    "category": "feature",
-    "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE9oSEFrWTRnWnZIUlYtSU5LYjZRbFE4U3I5UGJBd0RrWDMwZ3MzVHppZjZGY3NDWkFnZy1PUlh6S0FhXzRtZWJwX0RmdXF2b3c?oc=5",
-    "tags": [
-      "speech",
-      "text"
-    ]
-  },
-  {
-    "id": "cbmiu0fvx3lxte5lumpmlwpvddcxavzznkdonlaxcvhts2tlwk81tdjozufpemjkx3bsq0jsyuvrume5",
-    "lab": "DeepSeek",
-    "title": "Text to Speech",
-    "summary": "",
-    "date": "2026-11-13T14:39:00.000Z",
-    "category": "feature",
-    "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE5LUmpMLWpvdDcxaVZZNkdoNlAxcVhTS2tLWk81TDJOZUFpemJkX3BSQ0JSYUVrUmE5bGtmcTZrMmpyQjR0SzREWlZLRVlSU3FDWnM0?oc=5",
-    "tags": [
-      "text",
-      "speech"
-    ]
-  },
-  {
-    "id": "cbmiu0fvx3lxtfbpri1yze9rtf95c09lddduefv6t05amuk4dzvva0vtbfgyvfnwcwtldjjesefsqnb1",
-    "lab": "DeepSeek",
-    "title": "OCR",
-    "summary": "",
-    "date": "2026-11-13T14:38:59.000Z",
-    "category": "feature",
-    "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTFBPRi1YZE9rTF95c09ldDdueFV6T05aMUk4dzVva0VTbFgyVFNwcWtLdjJESEFSQnB1YjkxVklEZERicDEtRmJXOUJIMmgzSFY0b0tZ?oc=5",
-    "tags": [
-      "ocr"
-    ]
-  },
-  {
-    "id": "cbmiu0fvx3lxte12y0vjt3btdvkznnnsalv6tmw3a290rvbrzm5euwfkbu9zv21tevzbzzvrc29qamzj",
-    "lab": "DeepSeek",
-    "title": "Speech to Text",
-    "summary": "",
-    "date": "2026-11-13T14:38:58.000Z",
-    "category": "feature",
-    "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE12Y0VjT3BtdVkzNnNsalV6Tmw3a290RVBrZm5EUWFKbU9zV21teVZBZzVRc29qamZjZHhReVFiYndTLUhLSGtpMG1LQm9FMUFEZUx3?oc=5",
-    "tags": [
-      "speech",
-      "text"
-    ]
-  },
-  {
-    "id": "cbmiw0fvx3lxte5xvkj6svjorkf1btnjvlj0axitugv3sfdaq016ttc2a01yzugtuuz5dzljmtu1t1h0",
-    "lab": "DeepSeek",
-    "title": "Web Tools",
-    "summary": "",
-    "date": "2026-11-13T14:38:57.000Z",
-    "category": "feature",
-    "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5xVkJ6SVJORkF1bTNJVlJ0aXItUGV3SFdaQ016TTc2a01yZUgtUUZ5dzljMTU1T1h0bDBWelhydUFpWFpTZ3k4bzVZSFV0YlZKSDloOUlnMjhKMkE?oc=5",
-    "tags": [
-      "web",
-      "tools"
     ]
   },
   {
@@ -803,6 +672,21 @@
     ]
   },
   {
+    "id": "cbmiiafbvv95cuxooezpcuwyanbjn3atn3hwdgdnes1obvzxc1c5c2lwz3zzuwfwm2m2shfknhb2z3zl",
+    "lab": "Anthropic",
+    "title": "Donating Agent Skills to the Agentic AI Foundation",
+    "summary": "",
+    "date": "2026-10-22T07:00:00.000Z",
+    "category": "feature",
+    "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxOOEZpcUwyanBJN3AtN3hwdGdNeS1obVZxc1c5c2lWZ3ZZUWFWM2M2SHFKNHB2Z3ZlQndXWUNMU3NGU3g1NElZeEw1M1pHaUJOZzZqeWsxSlFDSzUwcGFVUmxOUDhuZklpeDZ1ODVQc2dHNnZkUnVSTjE1dzU5R1ZVcjJURHl6RW1z?oc=5",
+    "tags": [
+      "donating",
+      "agent",
+      "skills",
+      "agentic"
+    ]
+  },
+  {
     "id": "cbmif0fvx3lxte93es1edwp1nuvxzg1jyxf5ohrwzjgtakz2wxh6wmy3ohrfwndmtezlvmrazgjjsexg",
     "lab": "Anthropic",
     "title": "Open call for guest investigators in the life sciences",
@@ -860,18 +744,149 @@
     ]
   },
   {
-    "id": "cbmizkfvx3lxte5yttm0yuphdfbiujfdcnlzty1lvklpbgp4ztczuhjkzjgxsjbkckjsmdg2mhzwyui5",
-    "lab": "Anthropic",
-    "title": "Singapore office and government MOU",
+    "id": "cbmihafbvv95cuxqrezqdkrabwx0znpom2z0dzdewuitu0fsd2qwsfq2zu05lurwmzrjwenuquy5bfdl",
+    "lab": "Meta",
+    "title": "Reimagining Independence: How Meta’s AI Models Are Helping the University of Pittsburgh Transform Assistive Robotics",
     "summary": "",
-    "date": "2026-10-14T07:00:00.000Z",
+    "date": "2026-07-27T07:00:00.000Z",
     "category": "feature",
-    "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE5yTTM0YUphdFBiUjFDcnlZTy1lVklPbGp4ZTczUHJkZjgxSjBkckJSMDg2MHZwYUI5SkFGWlZlNHN4NFVQN3hDdERZSTFfVS1wNlZQRXV2YWE0ZnktZDFIZ3d0NEZLQQ?oc=5",
+    "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxQREZqdkRabWx0ZnpoM2Z0dzdEWUItU0Fsd2QwSFQ2ZU05LURwMzRJWENUQUY5bFdlUmJCd1ZiOGFQUFpTY1FtRnlJUHZDZnpja1dESGtLTmMzVFB6Zm50UFFDUGF6WDByb2NndUgyejRkendFdlVidFE3bEFwbFBfaUs1QjY?oc=5",
     "tags": [
-      "singapore",
-      "office",
-      "government",
-      "mou"
+      "reimagining",
+      "independence",
+      "meta",
+      "models"
+    ]
+  },
+  {
+    "id": "cbmiowfbvv95cuxqzw9dthj3ls1caul2wknox0nktmpkqzbtdelnt2fmn1qysgt0rkrntlc0rtbhzvrj",
+    "lab": "Meta",
+    "title": "How Meta’s AI Models Are Powering the First Wave of Genesis Mission Projects",
+    "summary": "",
+    "date": "2026-07-21T07:00:00.000Z",
+    "category": "feature",
+    "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQZW9DTHJ3LS1CaUl2WkNOX0NkTmpKQzBtdElNT2FMN1QySGt0RkRnTlc0RTBHZVRjVnFxMHBKRFdoeWV2cEpobE5VVzVDVjk3SEUzR0ZydWVVRnRXaTByb3NIY09Fc29oYmFLWm9QRlpkUDl3MzNxWEV3eThEMlBMcE0yTVYxalpBSENhYVo4MTVMcEZCX2REOE9pejVralJvNEhr?oc=5",
+    "tags": [
+      "meta",
+      "models",
+      "powering",
+      "first"
+    ]
+  },
+  {
+    "id": "cbmicefvx3lxtfblov9wdnuwrw1wtvzjvm9uac1xetv6eefvv1hyotrrmvznv2lscwctc2nor3b5zwne",
+    "lab": "Meta",
+    "title": "Introducing Muse Image and Muse Video",
+    "summary": "",
+    "date": "2026-07-07T07:00:00.000Z",
+    "category": "feature",
+    "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTFBLOV9WdnUwRW1WTVZjVm9UaC1xeTV6eEFVV1hYOTRRMVZNV2lScWctc2NOR3B5ZWNEcmNaMmpNSkFTWHkwYlV1V1ZJejYyRFRqUjJmcW45VGItRXJ1bi1EVlc5R1Z3anFRNzBWM1ZzT2w?oc=5",
+    "tags": [
+      "muse",
+      "image",
+      "video"
+    ]
+  },
+  {
+    "id": "cbmiskfvx3lxtfbswlgytknsrgzfmgxibwvwx0nfswiwumpjueldbmsyvjzvwesxdmrpn0gxd1dqtmnt",
+    "lab": "xAI",
+    "title": "Introducing /goal",
+    "summary": "",
+    "date": "2026-06-22T07:00:00.000Z",
+    "category": "feature",
+    "url": "https://news.google.com/rss/articles/CBMiSkFVX3lxTFBsWlgyTkNsRGZFMGxibWVwX0NFSWIwUmpJUElDbmsyVjZvWEsxdmRPN0gxd1dqTmNtdlAwMmhxanR4SWh0S1pFekl3?oc=5",
+    "tags": [
+      "goal"
+    ]
+  },
+  {
+    "id": "cbmid0fvx3lxte9rd2pouu1cv2noemxulup1amqyru02nkvbumv1wnjflvrhv0myvffpwl9fmtg3tuhh",
+    "lab": "Meta",
+    "title": "Introducing TRIBE v2: A Predictive Foundation Model Trained to Understand How the Human Brain Processes Complex Stimuli",
+    "summary": "",
+    "date": "2026-03-26T07:00:00.000Z",
+    "category": "model",
+    "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE9Rd2pOUU1CV2NoemxULUp1amQyRU02NkVBUmV1WnJfLVRHV0MyVFFPWl9fMTg3TUhhNFRibG4wbUU0Z2txeWc4MGRkYkdLLUJuMGVUWXh4ZnRJOERieDhNamhpVUxvZktJTENLdkFBVExVR2lmNV9z?oc=5",
+    "tags": [
+      "tribe",
+      "predictive",
+      "foundation",
+      "model"
+    ]
+  },
+  {
+    "id": "cbmir0fvx3lxte1znjlibhbkvnnzzer5x1j3mwkxyl8znmm4stdsrxgta2tllxvtd0zyuefkwdnprfzu",
+    "lab": "Meta",
+    "title": "Introducing SAM 3D: Powerful 3D Reconstruction for Physical World Images",
+    "summary": "",
+    "date": "2025-11-19T08:00:00.000Z",
+    "category": "feature",
+    "url": "https://news.google.com/rss/articles/CBMiR0FVX3lxTE1ZNjlIbHBkVnNzZER5X1J3MWkxYl8zNmM4STdsRXgta2tLLXVtd0ZyUEFKWDNpRFZuRDBHTHd1UUNKaWROZnYw?oc=5",
+    "tags": [
+      "sam",
+      "powerful",
+      "reconstruction",
+      "physical"
+    ]
+  },
+  {
+    "id": "cbmidefvx3lxtfa1cnlnr0zlvhdevjljwklduezmele1vdfyb3p2qnbyegzpcurouwm2vg1tdvngznnp",
+    "lab": "Meta",
+    "title": "The Building Blocks of Agentic AI: From Kernels to Clusters",
+    "summary": "",
+    "date": "2025-10-24T07:00:00.000Z",
+    "category": "feature",
+    "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTFA1cnlnR0ZlVHdEVjljWklDUEZMelE1VDFYb3p2QnByeGZpcUROUWM2VG1TdVNGZnNPVUJGRWxWWE0wMDY2cGxzcThEQlJEZ0p2Snh1U1pMZHcyTlgwZklHZ29rcm5ha3N6Qnd1NjlEQ2RqN2Q2?oc=5",
+    "tags": [
+      "building",
+      "blocks",
+      "agentic",
+      "kernels"
+    ]
+  },
+  {
+    "id": "cbmibkfvx3lxtfazvwpkn2tfum1uvmjaugtqsxpmunpnsuo3vg1zwwvznxjmq2jovxfutvkxctblzxjw",
+    "lab": "Meta",
+    "title": "How Upwork helps freelancers win more work with Llama",
+    "summary": "",
+    "date": "2025-07-31T07:00:00.000Z",
+    "category": "feature",
+    "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTFAzVWpKN2tfUm1uVmJaUGtQSXpMUnpNSUo3VG1ZWWVzNXJMQ2JOVXFuTVkxcTBlZXJWM3RWZl9ER1d4MldVNEFHZFBXSnZRRWh0b1g5SGtHWlFkbXFMQ3dYc2Uxbjg1MjJTZGhKdzhR?oc=5",
+    "tags": [
+      "upwork",
+      "helps",
+      "freelancers",
+      "win"
+    ]
+  },
+  {
+    "id": "cbmibefvx3lxte1vlw5eweliv0fhevgxttrqzly2wvvlzl9ynu12zlhsnkhddklavtdxrexyx3ftdlhw",
+    "lab": "Meta",
+    "title": "Announcing the inaugural Llama Startup Program cohort",
+    "summary": "",
+    "date": "2025-06-17T07:00:00.000Z",
+    "category": "feature",
+    "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1vLW5EWEliV0FheVgxTTRQZlY2WVVlZl9yNU12ZlhsNkhDdklaVTdxRExyX3FTdlhWdlRsWFJpeDZacXhQMHZsRUpoTUd3enJ2bk1RLU9KR3RrTVl5UEhqOXJlRGNJYjZKNTRoNA?oc=5",
+    "tags": [
+      "inaugural",
+      "llama",
+      "startup",
+      "program"
+    ]
+  },
+  {
+    "id": "cbmipwfbvv95cuxqz3ktcu1veddfyvnibejqvxpyndzvew1wejv3q0pvwkpkq3pintjwsdlmvdzerld2",
+    "lab": "Meta",
+    "title": "Our open source Llama models are helping to spur economic growth in the US",
+    "summary": "",
+    "date": "2025-03-18T07:00:00.000Z",
+    "category": "feature",
+    "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQZ3ktcU1veDdFYVNIbEJQVXpyNDZveW1wejV3Q0pvWkpkQ3pINTJwSDlMVDZERld2aXJtcndzNC1TVmVPNnlPNTJUUklYOVdOSHk5YXlWT1Zaa1drd19paUJ1aWxRdHVweVVxWFBGNngwaTNnRHpVd2JxN0wtNk90dHU4RDhKOHNiZXFERjdxZmU1akoxbVdGV0NaWUVQTzNWLUp3QWp4WQ?oc=5",
+    "tags": [
+      "open",
+      "source",
+      "llama",
+      "models"
     ]
   }
 ]
