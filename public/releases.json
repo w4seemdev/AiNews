@@ -1,5 +1,96 @@
 [
   {
+    "id": "https-openai-com-index-introducing-gpt-6-3-astra",
+    "lab": "OpenAI",
+    "title": "Introducing GPT‑6.3 Astra",
+    "summary": "We’re introducing GPT‑6.3 Astra, our new flagship model for your hardest work.",
+    "date": "2026-12-11T19:00:00.000Z",
+    "category": "model",
+    "url": "https://openai.com/index/introducing-gpt-6-3-astra",
+    "tags": [
+      "gpt",
+      "astra",
+      "flagship",
+      "model"
+    ]
+  },
+  {
+    "id": "https-deepmind-google-blog-canos-pst-and-canos-switch-easing-power-grid-congesti",
+    "lab": "Google DeepMind",
+    "title": "Easing power grid congestion",
+    "summary": "CANOS-PST and CANOS-Switch help grid operators relieve power grid congestion in milliseconds.",
+    "date": "2026-12-11T14:59:34.000Z",
+    "category": "feature",
+    "url": "https://deepmind.google/blog/canos-pst-and-canos-switch-easing-power-grid-congestion/",
+    "image": "https://lh3.googleusercontent.com/l4xAyNdFqTvf7Gq0-vFFb9rOxZsT83EKtwMwrEHPJZ6lWW6tN64FrGiY75EouIScIGGzc34TLs6oUc65zE5BBb4uKSbocqsRCK16hE8mypUIeQlK2w=w528-h297-n-nu-rw-lo",
+    "tags": [
+      "grid",
+      "power",
+      "congestion",
+      "canos"
+    ]
+  },
+  {
+    "id": "cbmix0fvx3lxtfbodedszw1bsxl4bmx1udqzn3nluzjmndn0telxdkixuxriczfsm1dasmhkogw5u2jx",
+    "lab": "Anthropic",
+    "title": "Updating the alignment and AI R&D risk assessments from our August Risk Report",
+    "summary": "",
+    "date": "2026-12-11T07:22:11.000Z",
+    "category": "feature",
+    "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFBOdEdsZW1BSXl4bmx1UDQzN3NLUzJMNDN0TElXdkIxUXRIczFSM1daSmhKOGw5U2JxZEZJNW0tM2Vxb2xNd0hPbXAxWTdZLUYzS0VON1p3aUpVUWRHWE0w?oc=5",
+    "tags": [
+      "risk",
+      "updating",
+      "alignment",
+      "assessments"
+    ]
+  },
+  {
+    "id": "https-huggingface-co-blog-training-swarms-part-2",
+    "lab": "Hugging Face",
+    "title": "Swarms, Solos, Messageboards, and Artifactory: When does it help to let a swarm talk?",
+    "summary": "",
+    "date": "2026-12-11T00:00:00.000Z",
+    "category": "feature",
+    "url": "https://huggingface.co/blog/training-swarms-part-2",
+    "tags": [
+      "swarms",
+      "solos",
+      "messageboards",
+      "artifactory"
+    ]
+  },
+  {
+    "id": "https-huggingface-co-blog-hf-s3ream",
+    "lab": "Hugging Face",
+    "title": "Petabyte-scale streaming copy from Amazon S3 to Hugging Face Buckets",
+    "summary": "",
+    "date": "2026-12-11T00:00:00.000Z",
+    "category": "feature",
+    "url": "https://huggingface.co/blog/hf-s3ream",
+    "tags": [
+      "petabyte",
+      "scale",
+      "streaming",
+      "copy"
+    ]
+  },
+  {
+    "id": "https-openai-com-business-customer-stories-mozilla-firefox-security",
+    "lab": "OpenAI",
+    "title": "How Mozilla used GPT-6 Cyber to find 146 Firefox bugs",
+    "summary": "Mozilla reported finding 146 Firefox bugs in about three weeks of testing with GPT-6 Cyber. Its browser engineers assess the findings and review fixes before they reach users.",
+    "date": "2026-12-11T00:00:00.000Z",
+    "category": "model",
+    "url": "https://openai.com/business/customer-stories/mozilla-firefox-security",
+    "tags": [
+      "mozilla",
+      "gpt",
+      "cyber",
+      "firefox"
+    ]
+  },
+  {
     "id": "https-huggingface-co-blog-nvidia-open-data-behind-nemotron-models",
     "lab": "Hugging Face",
     "title": "The Open Data Behind Nemotron Models",
@@ -152,6 +243,21 @@
       "kinome",
       "mapping",
       "internal"
+    ]
+  },
+  {
+    "id": "cbmiw0fvx3lxte1nczhzzs0zn1ywdgjfsxkwvgz1bmvkwmd1c3fnouhpytnxvkpkvm1oy2hvaxdzdwx3",
+    "lab": "Mistral",
+    "title": "Mistral Crash Dynamics (Crashtral): physics foundation model",
+    "summary": "",
+    "date": "2026-12-10T12:11:15.000Z",
+    "category": "model",
+    "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1NczhzZS0zN1YwdGJfSXkwVGZ1bmVKWmd1c3FNOUhpYTNxVkpkVm1oY2hVaXdzdWx3TEJ1Z2NKc1Frb1RsM2xFXzdxT0VKTUdDRmVzazlVOGpVMHc?oc=5",
+    "tags": [
+      "mistral",
+      "crash",
+      "dynamics",
+      "crashtral"
     ]
   },
   {
@@ -337,21 +443,6 @@
     ]
   },
   {
-    "id": "cbmiw0fvx3lxte1nczhzzs0zn1ywdgjfsxkwvgz1bmvkwmd1c3fnouhpytnxvkpkvm1oy2hvaxdzdwx3",
-    "lab": "Mistral",
-    "title": "Mistral Crash Dynamics (Crashtral): physics foundation model",
-    "summary": "",
-    "date": "2026-12-09T15:54:28.000Z",
-    "category": "model",
-    "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1NczhzZS0zN1YwdGJfSXkwVGZ1bmVKWmd1c3FNOUhpYTNxVkpkVm1oY2hVaXdzdWx3TEJ1Z2NKc1Frb1RsM2xFXzdxT0VKTUdDRmVzazlVOGpVMHc?oc=5",
-    "tags": [
-      "mistral",
-      "crash",
-      "dynamics",
-      "crashtral"
-    ]
-  },
-  {
     "id": "https-openai-com-index-how-much-water-and-electricity-does-ai-use",
     "lab": "OpenAI",
     "title": "How much water and electricity does AI use?",
@@ -364,21 +455,6 @@
       "much",
       "electricity",
       "does"
-    ]
-  },
-  {
-    "id": "https-huggingface-co-blog-recall-eval",
-    "lab": "Hugging Face",
-    "title": "Can Your Agent's Memory Find the Answer? Introducing recall-eval",
-    "summary": "",
-    "date": "2026-12-09T00:00:00.000Z",
-    "category": "feature",
-    "url": "https://huggingface.co/blog/recall-eval",
-    "tags": [
-      "agent",
-      "memory",
-      "find",
-      "answer"
     ]
   },
   {
@@ -413,67 +489,6 @@
     ]
   },
   {
-    "id": "https-blog-google-products-marketingplatform-analytics-end-of-year-analytics",
-    "lab": "Google DeepMind",
-    "title": "See what worked in 2026 before you plan 2027, with Ask Advisor in Google Analytics.",
-    "summary": "Review your 2026 results with Ask Advisor in Google Analytics. Use conversational Gemini insights to diagnose performance. Get the details.",
-    "date": "2026-12-08T17:00:00.000Z",
-    "category": "feature",
-    "url": "https://blog.google/products/marketingplatform/analytics/end-of-year-analytics/",
-    "image": "https://storage.googleapis.com/gweb-uniblog-publish-prod/images/Trends_and_Holiday_Google_Analy.max-600x600.format-webp.webp",
-    "tags": [
-      "ask",
-      "advisor",
-      "google",
-      "analytics"
-    ]
-  },
-  {
-    "id": "https-openai-com-business-customer-stories-perplexity-builds-and-secures-codex",
-    "lab": "OpenAI",
-    "title": "Perplexity builds and secures AI search with Codex and Daybreak",
-    "summary": "See how Perplexity users complete complex tasks with GPT-6 Astra and GPT-6 Sol, while its engineers build software with Codex and Daybreak.",
-    "date": "2026-12-08T08:00:00.000Z",
-    "category": "model",
-    "url": "https://openai.com/business/customer-stories/perplexity-builds-and-secures-codex",
-    "tags": [
-      "perplexity",
-      "codex",
-      "daybreak",
-      "gpt"
-    ]
-  },
-  {
-    "id": "https-openai-com-index-millennium-expands-openai-access",
-    "lab": "OpenAI",
-    "title": "Millennium expands access to OpenAI models and expertise",
-    "summary": "Millennium is expanding access to ChatGPT and Codex under a multiyear agreement. OpenAI engineers will continue working with the investment firm’s teams.",
-    "date": "2026-12-08T05:00:00.000Z",
-    "category": "feature",
-    "url": "https://openai.com/index/millennium-expands-openai-access",
-    "tags": [
-      "millennium",
-      "access",
-      "openai",
-      "expands"
-    ]
-  },
-  {
-    "id": "https-huggingface-co-blog-ssh-post-quantum",
-    "lab": "Hugging Face",
-    "title": "Post-quantum SSH on the Hub",
-    "summary": "",
-    "date": "2026-12-08T00:00:00.000Z",
-    "category": "feature",
-    "url": "https://huggingface.co/blog/ssh-post-quantum",
-    "tags": [
-      "post",
-      "quantum",
-      "ssh",
-      "hub"
-    ]
-  },
-  {
     "id": "cbmia0fvx3lxte90x09tuxlqqnu2emdndxcyce5xwhvbtdv3awdtz1o2vwcxwtvgsk4ttnphu2lttvvb",
     "lab": "Anthropic",
     "title": "Joint statement from Anthropic and OpenAI on recent advances in cryptography",
@@ -486,21 +501,6 @@
       "statement",
       "anthropic",
       "openai"
-    ]
-  },
-  {
-    "id": "cbmiwefvx3lxte1ftflxa0ztuhatodruqzvscnu5tzlryvc1yk9gzfnnbur0zi04wtlzrhppuud1udzr",
-    "lab": "Mistral",
-    "title": "Content authenticity and detection tools for generative AI transparency",
-    "summary": "",
-    "date": "2026-12-02T14:39:41.000Z",
-    "category": "feature",
-    "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE1fTFlxa0ZTUHAtODRUQzVScnU5TzlrYVc1Yk9GZFNNbUR0Zi04WTlZRHppUUd1UDZRNjFaYkFfdjM4RTdNODZuVW8wMGJqZUVkOG5uUk5vZUE?oc=5",
-    "tags": [
-      "content",
-      "authenticity",
-      "detection",
-      "tools"
     ]
   },
   {
@@ -519,18 +519,18 @@
     ]
   },
   {
-    "id": "cbmiykfvx3lxte10swnarzjwn1zjefdwu2nmrepputdqnwy4uw9rvvrvnfjgcfrwdgqtohryag8zreww",
+    "id": "cbmiwefvx3lxte1ftflxa0ztuhatodruqzvscnu5tzlryvc1yk9gzfnnbur0zi04wtlzrhppuud1udzr",
     "lab": "Mistral",
-    "title": "Keyrings and TextOrca: a diversity-preserving, distortion-free watermark and a stronger detector, served under speculative decoding",
+    "title": "Content authenticity and detection tools for generative AI transparency",
     "summary": "",
     "date": "2026-12-02T08:00:00.000Z",
     "category": "feature",
-    "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE10SWNaRzJWN1ZJeFdwU2NmREpPUTdqNWY4UW9rVVRvNFJGcFRWdGQtOHRYaG8zREwwRlVNWUZpNmxnSDVtQy1oR0ExZFp3M01WVmRHSmRCZDV4XzFPczltMGd3?oc=5",
+    "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE1fTFlxa0ZTUHAtODRUQzVScnU5TzlrYVc1Yk9GZFNNbUR0Zi04WTlZRHppUUd1UDZRNjFaYkFfdjM4RTdNODZuVW8wMGJqZUVkOG5uUk5vZUE?oc=5",
     "tags": [
-      "keyrings",
-      "textorca",
-      "diversity",
-      "preserving"
+      "content",
+      "authenticity",
+      "detection",
+      "tools"
     ]
   },
   {
@@ -546,6 +546,21 @@
       "mistral",
       "cloud",
       "zero"
+    ]
+  },
+  {
+    "id": "cbmiykfvx3lxte10swnarzjwn1zjefdwu2nmrepputdqnwy4uw9rvvrvnfjgcfrwdgqtohryag8zreww",
+    "lab": "Mistral",
+    "title": "Keyrings and TextOrca: a diversity-preserving, distortion-free watermark and a stronger detector, served under speculative decoding",
+    "summary": "",
+    "date": "2026-12-02T08:00:00.000Z",
+    "category": "feature",
+    "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE10SWNaRzJWN1ZJeFdwU2NmREpPUTdqNWY4UW9rVVRvNFJGcFRWdGQtOHRYaG8zREwwRlVNWUZpNmxnSDVtQy1oR0ExZFp3M01WVmRHSmRCZDV4XzFPczltMGd3?oc=5",
+    "tags": [
+      "keyrings",
+      "textorca",
+      "diversity",
+      "preserving"
     ]
   },
   {
@@ -860,21 +875,6 @@
     "tags": [
       "preparing",
       "midterms"
-    ]
-  },
-  {
-    "id": "cbmiykfvx3lxtfbhwjfvmdhlchfwvkrudvf0nvlft3jvahbxtmplmuflzuhtm3u1zexnevrhvnlnndq2",
-    "lab": "Anthropic",
-    "title": "Strengthening our defenses against distillation attacks",
-    "summary": "",
-    "date": "2026-10-12T07:00:00.000Z",
-    "category": "feature",
-    "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTFBhWjFvMDhlcHFwVkRUdVF0NVlFT3JVaHBxTmpLMUFlZUhtM3U1ZExneVRhVnlnNDQ2a0dndjM5UWF5R1FaOWxHbkVfUHo5QmRBZGRFQ2xlTkpKRDJQOGIzbjRR?oc=5",
-    "tags": [
-      "strengthening",
-      "defenses",
-      "against",
-      "distillation"
     ]
   }
 ]
