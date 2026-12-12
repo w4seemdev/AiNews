@@ -519,21 +519,6 @@
     ]
   },
   {
-    "id": "cbmiwefvx3lxte1ftflxa0ztuhatodruqzvscnu5tzlryvc1yk9gzfnnbur0zi04wtlzrhppuud1udzr",
-    "lab": "Mistral",
-    "title": "Content authenticity and detection tools for generative AI transparency",
-    "summary": "",
-    "date": "2026-12-02T08:00:00.000Z",
-    "category": "feature",
-    "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE1fTFlxa0ZTUHAtODRUQzVScnU5TzlrYVc1Yk9GZFNNbUR0Zi04WTlZRHppUUd1UDZRNjFaYkFfdjM4RTdNODZuVW8wMGJqZUVkOG5uUk5vZUE?oc=5",
-    "tags": [
-      "content",
-      "authenticity",
-      "detection",
-      "tools"
-    ]
-  },
-  {
     "id": "cbmir0fvx3lxte5qdhk1tfbqnwwxv0lav2xjbjblvlnuwez5deiwmtfys2q2qvdpchhcwmled1v1nnrr",
     "lab": "Mistral",
     "title": "GLM-5.4 is now available on Mistral Cloud, on day zero.",
@@ -546,6 +531,21 @@
       "mistral",
       "cloud",
       "zero"
+    ]
+  },
+  {
+    "id": "cbmiwefvx3lxte1ftflxa0ztuhatodruqzvscnu5tzlryvc1yk9gzfnnbur0zi04wtlzrhppuud1udzr",
+    "lab": "Mistral",
+    "title": "Content authenticity and detection tools for generative AI transparency",
+    "summary": "",
+    "date": "2026-12-02T08:00:00.000Z",
+    "category": "feature",
+    "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE1fTFlxa0ZTUHAtODRUQzVScnU5TzlrYVc1Yk9GZFNNbUR0Zi04WTlZRHppUUd1UDZRNjFaYkFfdjM4RTdNODZuVW8wMGJqZUVkOG5uUk5vZUE?oc=5",
+    "tags": [
+      "content",
+      "authenticity",
+      "detection",
+      "tools"
     ]
   },
   {
@@ -808,6 +808,21 @@
     ]
   },
   {
+    "id": "cbmiiafbvv95cuxooezpcuwyanbjn3atn3hwdgdnes1obvzxc1c5c2lwz3zzuwfwm2m2shfknhb2z3zl",
+    "lab": "Anthropic",
+    "title": "Donating Agent Skills to the Agentic AI Foundation",
+    "summary": "",
+    "date": "2026-10-22T07:00:00.000Z",
+    "category": "feature",
+    "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxOOEZpcUwyanBJN3AtN3hwdGdNeS1obVZxc1c5c2lWZ3ZZUWFWM2M2SHFKNHB2Z3ZlQndXWUNMU3NGU3g1NElZeEw1M1pHaUJOZzZqeWsxSlFDSzUwcGFVUmxOUDhuZklpeDZ1ODVQc2dHNnZkUnVSTjE1dzU5R1ZVcjJURHl6RW1z?oc=5",
+    "tags": [
+      "donating",
+      "agent",
+      "skills",
+      "agentic"
+    ]
+  },
+  {
     "id": "cbmieefvx3lxte5erem1nkpawtg3mvnmoustwdzocjduuffxvulfczfvu3hsrgfrugdwsunltvdjsnr0",
     "lab": "Mistral",
     "title": "Mistral Advances AI for Engineering with NVIDIA",
@@ -862,19 +877,6 @@
       "office",
       "government",
       "mou"
-    ]
-  },
-  {
-    "id": "cbmiw0fvx3lxte40a2x1bxc2vhhzafl0slrhdghowjnqnhlkz3dgcwpzshnwufvhbuhwsky3zxvru3dx",
-    "lab": "Anthropic",
-    "title": "Preparing for the 2026 US midterms",
-    "summary": "",
-    "date": "2026-10-14T07:00:00.000Z",
-    "category": "feature",
-    "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE40a2x1bXc2VHhZaFl0SlRhdGhoWjNqNHlKZ3dGcWpzSHNWUFVHbUhwSkY3ZXVrU3dXVWJGSEh5cUlvMjUzMm5YQ2E3VHF2cUFBZ3NneDJGTnQyVUk?oc=5",
-    "tags": [
-      "preparing",
-      "midterms"
     ]
   }
 ]

@@ -5,7 +5,7 @@
     <link>https://ai-pulse.vercel.app</link>
     <description>Model, feature, API, and research drops from the top AI labs.</description>
     <language>en-us</language>
-    <lastBuildDate>Fri, 11 Dec 2026 22:48:29 GMT</lastBuildDate>
+    <lastBuildDate>Sat, 12 Dec 2026 21:29:46 GMT</lastBuildDate>
     <atom:link href="https://ai-pulse.vercel.app/feed.xml" rel="self" type="application/rss+xml"/>
     <item>
       <title>Introducing GPT‑6.3 Astra</title>
@@ -314,18 +314,18 @@
       <category>feature</category>
     </item>
     <item>
-      <title>Content authenticity and detection tools for generative AI transparency</title>
-      <link>https://news.google.com/rss/articles/CBMiWEFVX3lxTE1fTFlxa0ZTUHAtODRUQzVScnU5TzlrYVc1Yk9GZFNNbUR0Zi04WTlZRHppUUd1UDZRNjFaYkFfdjM4RTdNODZuVW8wMGJqZUVkOG5uUk5vZUE?oc=5</link>
-      <guid isPermaLink="false">cbmiwefvx3lxte1ftflxa0ztuhatodruqzvscnu5tzlryvc1yk9gzfnnbur0zi04wtlzrhppuud1udzr</guid>
+      <title>GLM-5.4 is now available on Mistral Cloud, on day zero.</title>
+      <link>https://news.google.com/rss/articles/CBMiR0FVX3lxTE5qdHk1TFBQNWwxV0laV2xjbjBLVlNuWEZ5dEIwMTFYS2Q2QVdpcHhCWmlEd1V1NnRrSU5UbERzb05jU0RYUHZn?oc=5</link>
+      <guid isPermaLink="false">cbmir0fvx3lxte5qdhk1tfbqnwwxv0lav2xjbjblvlnuwez5deiwmtfys2q2qvdpchhcwmled1v1nnrr</guid>
       <pubDate>Wed, 02 Dec 2026 08:00:00 GMT</pubDate>
       <description>Source: Mistral</description>
       <source url="https://ai-pulse.vercel.app">Mistral</source>
       <category>feature</category>
     </item>
     <item>
-      <title>GLM-5.4 is now available on Mistral Cloud, on day zero.</title>
-      <link>https://news.google.com/rss/articles/CBMiR0FVX3lxTE5qdHk1TFBQNWwxV0laV2xjbjBLVlNuWEZ5dEIwMTFYS2Q2QVdpcHhCWmlEd1V1NnRrSU5UbERzb05jU0RYUHZn?oc=5</link>
-      <guid isPermaLink="false">cbmir0fvx3lxte5qdhk1tfbqnwwxv0lav2xjbjblvlnuwez5deiwmtfys2q2qvdpchhcwmled1v1nnrr</guid>
+      <title>Content authenticity and detection tools for generative AI transparency</title>
+      <link>https://news.google.com/rss/articles/CBMiWEFVX3lxTE1fTFlxa0ZTUHAtODRUQzVScnU5TzlrYVc1Yk9GZFNNbUR0Zi04WTlZRHppUUd1UDZRNjFaYkFfdjM4RTdNODZuVW8wMGJqZUVkOG5uUk5vZUE?oc=5</link>
+      <guid isPermaLink="false">cbmiwefvx3lxte1ftflxa0ztuhatodruqzvscnu5tzlryvc1yk9gzfnnbur0zi04wtlzrhppuud1udzr</guid>
       <pubDate>Wed, 02 Dec 2026 08:00:00 GMT</pubDate>
       <description>Source: Mistral</description>
       <source url="https://ai-pulse.vercel.app">Mistral</source>
@@ -503,6 +503,15 @@
       <category>feature</category>
     </item>
     <item>
+      <title>Donating Agent Skills to the Agentic AI Foundation</title>
+      <link>https://news.google.com/rss/articles/CBMiiAFBVV95cUxOOEZpcUwyanBJN3AtN3hwdGdNeS1obVZxc1c5c2lWZ3ZZUWFWM2M2SHFKNHB2Z3ZlQndXWUNMU3NGU3g1NElZeEw1M1pHaUJOZzZqeWsxSlFDSzUwcGFVUmxOUDhuZklpeDZ1ODVQc2dHNnZkUnVSTjE1dzU5R1ZVcjJURHl6RW1z?oc=5</link>
+      <guid isPermaLink="false">cbmiiafbvv95cuxooezpcuwyanbjn3atn3hwdgdnes1obvzxc1c5c2lwz3zzuwfwm2m2shfknhb2z3zl</guid>
+      <pubDate>Thu, 22 Oct 2026 07:00:00 GMT</pubDate>
+      <description>Source: Anthropic</description>
+      <source url="https://ai-pulse.vercel.app">Anthropic</source>
+      <category>feature</category>
+    </item>
+    <item>
       <title>Mistral Advances AI for Engineering with NVIDIA</title>
       <link>https://news.google.com/rss/articles/CBMieEFVX3lxTE5EREM1NkpaWTg3MVNMOUstWDZOcjduUFFXVUlfczFVU3hSRGFRUGdwSUNLTVdJSnR0eWluOGJfeVJtbTM5TkgzdEZEdzhZZGxsbVdtSEVKSlAxNEFuTFNyZHRhbF81bEp2Z2h0WTQwNW5ncnJWMXhRag?oc=5</link>
       <guid isPermaLink="false">cbmieefvx3lxte5erem1nkpawtg3mvnmoustwdzocjduuffxvulfczfvu3hsrgfrugdwsunltvdjsnr0</guid>
@@ -533,15 +542,6 @@
       <title>Singapore office and government MOU</title>
       <link>https://news.google.com/rss/articles/CBMiZkFVX3lxTE5yTTM0YUphdFBiUjFDcnlZTy1lVklPbGp4ZTczUHJkZjgxSjBkckJSMDg2MHZwYUI5SkFGWlZlNHN4NFVQN3hDdERZSTFfVS1wNlZQRXV2YWE0ZnktZDFIZ3d0NEZLQQ?oc=5</link>
       <guid isPermaLink="false">cbmizkfvx3lxte5yttm0yuphdfbiujfdcnlzty1lvklpbgp4ztczuhjkzjgxsjbkckjsmdg2mhzwyui5</guid>
-      <pubDate>Wed, 14 Oct 2026 07:00:00 GMT</pubDate>
-      <description>Source: Anthropic</description>
-      <source url="https://ai-pulse.vercel.app">Anthropic</source>
-      <category>feature</category>
-    </item>
-    <item>
-      <title>Preparing for the 2026 US midterms</title>
-      <link>https://news.google.com/rss/articles/CBMiW0FVX3lxTE40a2x1bXc2VHhZaFl0SlRhdGhoWjNqNHlKZ3dGcWpzSHNWUFVHbUhwSkY3ZXVrU3dXVWJGSEh5cUlvMjUzMm5YQ2E3VHF2cUFBZ3NneDJGTnQyVUk?oc=5</link>
-      <guid isPermaLink="false">cbmiw0fvx3lxte40a2x1bxc2vhhzafl0slrhdghowjnqnhlkz3dgcwpzshnwufvhbuhwsky3zxvru3dx</guid>
       <pubDate>Wed, 14 Oct 2026 07:00:00 GMT</pubDate>
       <description>Source: Anthropic</description>
       <source url="https://ai-pulse.vercel.app">Anthropic</source>
