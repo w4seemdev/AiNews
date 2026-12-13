@@ -246,21 +246,6 @@
     ]
   },
   {
-    "id": "cbmiw0fvx3lxte1nczhzzs0zn1ywdgjfsxkwvgz1bmvkwmd1c3fnouhpytnxvkpkvm1oy2hvaxdzdwx3",
-    "lab": "Mistral",
-    "title": "Mistral Crash Dynamics (Crashtral): physics foundation model",
-    "summary": "",
-    "date": "2026-12-10T12:11:15.000Z",
-    "category": "model",
-    "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1NczhzZS0zN1YwdGJfSXkwVGZ1bmVKWmd1c3FNOUhpYTNxVkpkVm1oY2hVaXdzdWx3TEJ1Z2NKc1Frb1RsM2xFXzdxT0VKTUdDRmVzazlVOGpVMHc?oc=5",
-    "tags": [
-      "mistral",
-      "crash",
-      "dynamics",
-      "crashtral"
-    ]
-  },
-  {
     "id": "https-openai-com-policies-au-privacy-information",
     "lab": "OpenAI",
     "title": "Additional privacy information for Australian users",
@@ -493,7 +478,7 @@
     "lab": "Anthropic",
     "title": "Joint statement from Anthropic and OpenAI on recent advances in cryptography",
     "summary": "",
-    "date": "2026-12-05T17:26:01.000Z",
+    "date": "2026-12-05T08:00:00.000Z",
     "category": "feature",
     "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE90X09tUXlQQnU2emdNdXcycE5xWHVBTDV3aWdtZ1o2VWcxWTVGSk4tTnphU2ltTVVBZmZWbnlraGdSRTdyelNvTEd0M0ZhelpONmVRaHl3alkxUmpmS3p2WUNYQlB5VGZhVkFB?oc=5",
     "tags": [
@@ -501,6 +486,21 @@
       "statement",
       "anthropic",
       "openai"
+    ]
+  },
+  {
+    "id": "cbmiw0fvx3lxte1nczhzzs0zn1ywdgjfsxkwvgz1bmvkwmd1c3fnouhpytnxvkpkvm1oy2hvaxdzdwx3",
+    "lab": "Mistral",
+    "title": "Mistral Crash Dynamics (Crashtral): physics foundation model",
+    "summary": "",
+    "date": "2026-12-03T14:28:28.000Z",
+    "category": "model",
+    "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1NczhzZS0zN1YwdGJfSXkwVGZ1bmVKWmd1c3FNOUhpYTNxVkpkVm1oY2hVaXdzdWx3TEJ1Z2NKc1Frb1RsM2xFXzdxT0VKTUdDRmVzazlVOGpVMHc?oc=5",
+    "tags": [
+      "mistral",
+      "crash",
+      "dynamics",
+      "crashtral"
     ]
   },
   {
@@ -519,21 +519,6 @@
     ]
   },
   {
-    "id": "cbmir0fvx3lxte5qdhk1tfbqnwwxv0lav2xjbjblvlnuwez5deiwmtfys2q2qvdpchhcwmled1v1nnrr",
-    "lab": "Mistral",
-    "title": "GLM-5.4 is now available on Mistral Cloud, on day zero.",
-    "summary": "",
-    "date": "2026-12-02T08:00:00.000Z",
-    "category": "feature",
-    "url": "https://news.google.com/rss/articles/CBMiR0FVX3lxTE5qdHk1TFBQNWwxV0laV2xjbjBLVlNuWEZ5dEIwMTFYS2Q2QVdpcHhCWmlEd1V1NnRrSU5UbERzb05jU0RYUHZn?oc=5",
-    "tags": [
-      "glm",
-      "mistral",
-      "cloud",
-      "zero"
-    ]
-  },
-  {
     "id": "cbmiwefvx3lxte1ftflxa0ztuhatodruqzvscnu5tzlryvc1yk9gzfnnbur0zi04wtlzrhppuud1udzr",
     "lab": "Mistral",
     "title": "Content authenticity and detection tools for generative AI transparency",
@@ -546,6 +531,21 @@
       "authenticity",
       "detection",
       "tools"
+    ]
+  },
+  {
+    "id": "cbmir0fvx3lxte5qdhk1tfbqnwwxv0lav2xjbjblvlnuwez5deiwmtfys2q2qvdpchhcwmled1v1nnrr",
+    "lab": "Mistral",
+    "title": "GLM-5.4 is now available on Mistral Cloud, on day zero.",
+    "summary": "",
+    "date": "2026-12-02T08:00:00.000Z",
+    "category": "feature",
+    "url": "https://news.google.com/rss/articles/CBMiR0FVX3lxTE5qdHk1TFBQNWwxV0laV2xjbjBLVlNuWEZ5dEIwMTFYS2Q2QVdpcHhCWmlEd1V1NnRrSU5UbERzb05jU0RYUHZn?oc=5",
+    "tags": [
+      "glm",
+      "mistral",
+      "cloud",
+      "zero"
     ]
   },
   {
