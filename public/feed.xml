@@ -5,8 +5,98 @@
     <link>https://ai-pulse.vercel.app</link>
     <description>Model, feature, API, and research drops from the top AI labs.</description>
     <language>en-us</language>
-    <lastBuildDate>Sun, 13 Dec 2026 20:51:19 GMT</lastBuildDate>
+    <lastBuildDate>Tue, 15 Dec 2026 00:22:46 GMT</lastBuildDate>
     <atom:link href="https://ai-pulse.vercel.app/feed.xml" rel="self" type="application/rss+xml"/>
+    <item>
+      <title>Programmatic Inference: Compiling Requests into Self-Verifying Programs</title>
+      <link>https://huggingface.co/blog/ibm-research/programmatic-inference</link>
+      <guid isPermaLink="false">https-huggingface-co-blog-ibm-research-programmatic-inference</guid>
+      <pubDate>Mon, 14 Dec 2026 21:49:44 GMT</pubDate>
+      <description>Source: Hugging Face</description>
+      <source url="https://ai-pulse.vercel.app">Hugging Face</source>
+      <category>feature</category>
+    </item>
+    <item>
+      <title>OpenAI and NORAD bring more holiday magic to “NORAD Tracks Santa”</title>
+      <link>https://openai.com/index/norad-tracks-santa-2026</link>
+      <guid isPermaLink="false">https-openai-com-index-norad-tracks-santa-2026</guid>
+      <pubDate>Mon, 14 Dec 2026 20:00:00 GMT</pubDate>
+      <description>Explore three holiday activities from OpenAI and NORAD in the Holiday Workshop. Dress up an elf, design your own toy, or put your own spin on a classic holiday story. (Source: OpenAI)</description>
+      <source url="https://ai-pulse.vercel.app">OpenAI</source>
+      <category>feature</category>
+    </item>
+    <item>
+      <title>Meet Skydive</title>
+      <link>https://openai.com/index/meet-skydive</link>
+      <guid isPermaLink="false">https-openai-com-index-meet-skydive</guid>
+      <pubDate>Mon, 14 Dec 2026 18:00:00 GMT</pubDate>
+      <description>Skydive lets ChatGPT see and operate your Mac in real time. Give it typed or voice instructions and guide it while it works. (Source: OpenAI)</description>
+      <source url="https://ai-pulse.vercel.app">OpenAI</source>
+      <category>feature</category>
+    </item>
+    <item>
+      <title>Is insurance the answer?</title>
+      <link>https://openai.com/index/is-insurance-the-answer</link>
+      <guid isPermaLink="false">https-openai-com-index-is-insurance-the-answer</guid>
+      <pubDate>Mon, 14 Dec 2026 18:00:00 GMT</pubDate>
+      <description>Dean Ball explores how insurers could use independent assessments to price the risk of losing control of frontier AI agents inside research labs. (Source: OpenAI)</description>
+      <source url="https://ai-pulse.vercel.app">OpenAI</source>
+      <category>research</category>
+    </item>
+    <item>
+      <title>DeepSeek-V4.1-Flash-1214: More Autonomy, Less Effort</title>
+      <link>https://news.google.com/rss/articles/CBMiWkFVX3lxTE1PUWpEM1lEVHBaTWFtcm0yeUxESTUxUjR0VHltMWlVeWRlTTVaT2N3YkRkbDM4YWRSY3R6THdVT0k5d0s0eFlFTkJKVDRISmtLOUM3SHlpd3ZDdw?oc=5</link>
+      <guid isPermaLink="false">cbmiwkfvx3lxte1puwpem1levhbatwftcm0yeuxestuxujr0vhltmwlvewrlttvat2n3ykrkbdm4ywrs</guid>
+      <pubDate>Mon, 14 Dec 2026 17:00:34 GMT</pubDate>
+      <description>Source: DeepSeek</description>
+      <source url="https://ai-pulse.vercel.app">DeepSeek</source>
+      <category>model</category>
+    </item>
+    <item>
+      <title>Computer Use</title>
+      <link>https://news.google.com/rss/articles/CBMiX0FVX3lxTFB0VDloNW9Vbk8wTV94UmxmTkpCWWlyZzhUYUh2SjlCYlJraGFMcDFiUFlzZmx5NVI4dTRfaXF3eWdGNnVEeGU2MGJEQURtMkNMTk85aWlEcVlkMlNKNzU4?oc=5</link>
+      <guid isPermaLink="false">cbmix0fvx3lxtfb0vdlonw9vbk8wtv94umxmtkpcwwlyzzhuyuh2sjlcyljragfmcdfiuflzzmx5nvi4</guid>
+      <pubDate>Mon, 14 Dec 2026 12:11:27 GMT</pubDate>
+      <description>Source: DeepSeek</description>
+      <source url="https://ai-pulse.vercel.app">DeepSeek</source>
+      <category>feature</category>
+    </item>
+    <item>
+      <title>Preserving human understanding in the age of superintelligence</title>
+      <link>https://openai.com/index/preserving-human-understanding</link>
+      <guid isPermaLink="false">https-openai-com-index-preserving-human-understanding</guid>
+      <pubDate>Mon, 14 Dec 2026 12:00:00 GMT</pubDate>
+      <description>OpenAI outlines how it plans to keep AI research under human direction and why it will not pursue full recursive self-improvement. (Source: OpenAI)</description>
+      <source url="https://ai-pulse.vercel.app">OpenAI</source>
+      <category>research</category>
+    </item>
+    <item>
+      <title>How teams across MIXI build software with Codex</title>
+      <link>https://openai.com/business/customer-stories/mixi-codex</link>
+      <guid isPermaLink="false">https-openai-com-business-customer-stories-mixi-codex</guid>
+      <pubDate>Mon, 14 Dec 2026 00:00:00 GMT</pubDate>
+      <description>MIXI uses Codex to test mobile games and build tools across teams. One employee who had never coded connected a robot to a sensor for a trial in about a week. (Source: OpenAI)</description>
+      <source url="https://ai-pulse.vercel.app">OpenAI</source>
+      <category>feature</category>
+    </item>
+    <item>
+      <title>At CodeRabbit, a designer turns ideas into software with Codex</title>
+      <link>https://openai.com/business/customer-stories/coderabbit-design-production-codex</link>
+      <guid isPermaLink="false">https-openai-com-business-customer-stories-coderabbit-design-production-codex</guid>
+      <pubDate>Mon, 14 Dec 2026 00:00:00 GMT</pubDate>
+      <description>From her first pull request to an animation that customers love, Isabella Wang uses Codex to take her designs all the way to production. (Source: OpenAI)</description>
+      <source url="https://ai-pulse.vercel.app">OpenAI</source>
+      <category>feature</category>
+    </item>
+    <item>
+      <title>Mistral Crash Dynamics (Crashtral): physics foundation model</title>
+      <link>https://news.google.com/rss/articles/CBMiW0FVX3lxTE1NczhzZS0zN1YwdGJfSXkwVGZ1bmVKWmd1c3FNOUhpYTNxVkpkVm1oY2hVaXdzdWx3TEJ1Z2NKc1Frb1RsM2xFXzdxT0VKTUdDRmVzazlVOGpVMHc?oc=5</link>
+      <guid isPermaLink="false">cbmiw0fvx3lxte1nczhzzs0zn1ywdgjfsxkwvgz1bmvkwmd1c3fnouhpytnxvkpkvm1oy2hvaxdzdwx3</guid>
+      <pubDate>Sun, 13 Dec 2026 01:14:51 GMT</pubDate>
+      <description>Source: Mistral</description>
+      <source url="https://ai-pulse.vercel.app">Mistral</source>
+      <category>model</category>
+    </item>
     <item>
       <title>Introducing GPT‑6.3 Astra</title>
       <link>https://openai.com/index/introducing-gpt-6-3-astra</link>
@@ -152,15 +242,6 @@
       <category>feature</category>
     </item>
     <item>
-      <title>Additional privacy information for Australian users</title>
-      <link>https://openai.com/policies/au-privacy-information</link>
-      <guid isPermaLink="false">https-openai-com-policies-au-privacy-information</guid>
-      <pubDate>Thu, 10 Dec 2026 12:00:00 GMT</pubDate>
-      <description>Learn what personal information OpenAI’s computer programs may use to manage accounts and personalise services for Australian users. (Source: OpenAI)</description>
-      <source url="https://ai-pulse.vercel.app">OpenAI</source>
-      <category>feature</category>
-    </item>
-    <item>
       <title>QVAC TranscribePsy2: More Accurate Multilingual Speech Recognition, from Phone to GPU</title>
       <link>https://huggingface.co/blog/qvac/transcribepsy2</link>
       <guid isPermaLink="false">https-huggingface-co-blog-qvac-transcribepsy2</guid>
@@ -168,15 +249,6 @@
       <description>Source: Hugging Face</description>
       <source url="https://ai-pulse.vercel.app">Hugging Face</source>
       <category>feature</category>
-    </item>
-    <item>
-      <title>Reconstructing molecular structures with AI</title>
-      <link>https://openai.com/index/reconstructing-molecular-structures-with-ai</link>
-      <guid isPermaLink="false">https-openai-com-index-reconstructing-molecular-structures-with-ai</guid>
-      <pubDate>Thu, 10 Dec 2026 08:00:00 GMT</pubDate>
-      <description>OpenAI and Ligo Biosciences built CryoAnalysisBench to test AI on 100 cryo-EM tasks. GPT-6.2 Astra matched expert results on some simpler molecular structures. (Source: OpenAI)</description>
-      <source url="https://ai-pulse.vercel.app">OpenAI</source>
-      <category>model</category>
     </item>
     <item>
       <title>Phonon TTS now speaks 15 languages</title>
@@ -224,24 +296,6 @@
       <category>feature</category>
     </item>
     <item>
-      <title>OpenAI and Moonshot partner to introduce earlier interventions to help prevent violence-related harm</title>
-      <link>https://openai.com/index/violence-interventions-in-chatgpt</link>
-      <guid isPermaLink="false">https-openai-com-index-violence-interventions-in-chatgpt</guid>
-      <pubDate>Wed, 09 Dec 2026 18:00:00 GMT</pubDate>
-      <description>Learn how OpenAI and Moonshot are strengthening ChatGPT safeguards with in-chat warnings and temporary account pauses to help prevent violence-related harm. (Source: OpenAI)</description>
-      <source url="https://ai-pulse.vercel.app">OpenAI</source>
-      <category>feature</category>
-    </item>
-    <item>
-      <title>Agents That Wake Up: How CUGA Listens, Acts and Reports Back</title>
-      <link>https://huggingface.co/blog/ibm-research/cuga-agents-that-wake-up</link>
-      <guid isPermaLink="false">https-huggingface-co-blog-ibm-research-cuga-agents-that-wake-up</guid>
-      <pubDate>Wed, 09 Dec 2026 17:04:49 GMT</pubDate>
-      <description>Source: Hugging Face</description>
-      <source url="https://ai-pulse.vercel.app">Hugging Face</source>
-      <category>feature</category>
-    </item>
-    <item>
       <title>We’re co-designing an AI research assistant for policymakers.</title>
       <link>https://blog.google/innovation-and-ai/models-and-research/google-research/policy-compass-south-africa-ai-research/</link>
       <guid isPermaLink="false">https-blog-google-innovation-and-ai-models-and-research-google-research-policy-c</guid>
@@ -249,33 +303,6 @@
       <description>Google is co-designing Policy Compass, an AI assistant to help policymakers test draft policies in South Africa. Get the details. (Source: Google DeepMind)</description>
       <source url="https://ai-pulse.vercel.app">Google DeepMind</source>
       <category>research</category>
-    </item>
-    <item>
-      <title>How Mazda and OpenAI are rethinking automotive design with Astra</title>
-      <link>https://openai.com/index/mazda-openai-automotive-design-astra</link>
-      <guid isPermaLink="false">https-openai-com-index-mazda-openai-automotive-design-astra</guid>
-      <pubDate>Wed, 09 Dec 2026 16:00:00 GMT</pubDate>
-      <description>Mazda and OpenAI explore AI agents for automotive design, using simulations to test crash components, improve aerodynamics, and inform future research. (Source: OpenAI)</description>
-      <source url="https://ai-pulse.vercel.app">OpenAI</source>
-      <category>research</category>
-    </item>
-    <item>
-      <title>How much water and electricity does AI use?</title>
-      <link>https://openai.com/index/how-much-water-and-electricity-does-ai-use</link>
-      <guid isPermaLink="false">https-openai-com-index-how-much-water-and-electricity-does-ai-use</guid>
-      <pubDate>Wed, 09 Dec 2026 09:00:00 GMT</pubDate>
-      <description>New research estimates the energy, water and emissions used to answer ChatGPT and Codex queries. Explore the findings, methodology and limits. (Source: OpenAI)</description>
-      <source url="https://ai-pulse.vercel.app">OpenAI</source>
-      <category>research</category>
-    </item>
-    <item>
-      <title>Scaling a coordinated response to critical vulnerabilities</title>
-      <link>https://openai.com/index/vulnerability-response-with-ai</link>
-      <guid isPermaLink="false">https-openai-com-index-vulnerability-response-with-ai</guid>
-      <pubDate>Tue, 08 Dec 2026 18:00:00 GMT</pubDate>
-      <description>Learn how OpenAI uses Codex to coordinate vulnerability response, assess risks across software products, and test defenses before patches are available. (Source: OpenAI)</description>
-      <source url="https://ai-pulse.vercel.app">OpenAI</source>
-      <category>feature</category>
     </item>
     <item>
       <title>Create and edit images in Search with Nano Banana 3, our best image model yet.</title>
@@ -296,30 +323,12 @@
       <category>feature</category>
     </item>
     <item>
-      <title>Mistral Crash Dynamics (Crashtral): physics foundation model</title>
-      <link>https://news.google.com/rss/articles/CBMiW0FVX3lxTE1NczhzZS0zN1YwdGJfSXkwVGZ1bmVKWmd1c3FNOUhpYTNxVkpkVm1oY2hVaXdzdWx3TEJ1Z2NKc1Frb1RsM2xFXzdxT0VKTUdDRmVzazlVOGpVMHc?oc=5</link>
-      <guid isPermaLink="false">cbmiw0fvx3lxte1nczhzzs0zn1ywdgjfsxkwvgz1bmvkwmd1c3fnouhpytnxvkpkvm1oy2hvaxdzdwx3</guid>
-      <pubDate>Thu, 03 Dec 2026 14:28:28 GMT</pubDate>
-      <description>Source: Mistral</description>
-      <source url="https://ai-pulse.vercel.app">Mistral</source>
-      <category>model</category>
-    </item>
-    <item>
       <title>Joint statement on transition to post-quantum cryptography</title>
       <link>https://news.google.com/rss/articles/CBMifEFVX3lxTFBpVDM3YUpPdzNMNnQxZEFFZUh6TDN4X254UGZuQUYwLWFiZk9SRUgwTHkxczJKeTh6ZnpKRkhNNmNvWk9xTWdsb0UxTjFNNTVjVVNMcVZnempLR1JiN1JLRzY1M3JtR3VIOUVMZE1ScngwLUpJWEpFOHZuNEY?oc=5</link>
       <guid isPermaLink="false">cbmifefvx3lxtfbpvdm3yuppdznmnnqxzeffzuh6tdn4x254ugzuquywlwfizk9srugwthkxczjketh6</guid>
       <pubDate>Wed, 02 Dec 2026 08:00:00 GMT</pubDate>
       <description>Source: Anthropic</description>
       <source url="https://ai-pulse.vercel.app">Anthropic</source>
-      <category>feature</category>
-    </item>
-    <item>
-      <title>Content authenticity and detection tools for generative AI transparency</title>
-      <link>https://news.google.com/rss/articles/CBMiWEFVX3lxTE1fTFlxa0ZTUHAtODRUQzVScnU5TzlrYVc1Yk9GZFNNbUR0Zi04WTlZRHppUUd1UDZRNjFaYkFfdjM4RTdNODZuVW8wMGJqZUVkOG5uUk5vZUE?oc=5</link>
-      <guid isPermaLink="false">cbmiwefvx3lxte1ftflxa0ztuhatodruqzvscnu5tzlryvc1yk9gzfnnbur0zi04wtlzrhppuud1udzr</guid>
-      <pubDate>Wed, 02 Dec 2026 08:00:00 GMT</pubDate>
-      <description>Source: Mistral</description>
-      <source url="https://ai-pulse.vercel.app">Mistral</source>
       <category>feature</category>
     </item>
     <item>
@@ -335,6 +344,15 @@
       <title>Keyrings and TextOrca: a diversity-preserving, distortion-free watermark and a stronger detector, served under speculative decoding</title>
       <link>https://news.google.com/rss/articles/CBMiYkFVX3lxTE10SWNaRzJWN1ZJeFdwU2NmREpPUTdqNWY4UW9rVVRvNFJGcFRWdGQtOHRYaG8zREwwRlVNWUZpNmxnSDVtQy1oR0ExZFp3M01WVmRHSmRCZDV4XzFPczltMGd3?oc=5</link>
       <guid isPermaLink="false">cbmiykfvx3lxte10swnarzjwn1zjefdwu2nmrepputdqnwy4uw9rvvrvnfjgcfrwdgqtohryag8zreww</guid>
+      <pubDate>Wed, 02 Dec 2026 08:00:00 GMT</pubDate>
+      <description>Source: Mistral</description>
+      <source url="https://ai-pulse.vercel.app">Mistral</source>
+      <category>feature</category>
+    </item>
+    <item>
+      <title>Content authenticity and detection tools for generative AI transparency</title>
+      <link>https://news.google.com/rss/articles/CBMiWEFVX3lxTE1fTFlxa0ZTUHAtODRUQzVScnU5TzlrYVc1Yk9GZFNNbUR0Zi04WTlZRHppUUd1UDZRNjFaYkFfdjM4RTdNODZuVW8wMGJqZUVkOG5uUk5vZUE?oc=5</link>
+      <guid isPermaLink="false">cbmiwefvx3lxte1ftflxa0ztuhatodruqzvscnu5tzlryvc1yk9gzfnnbur0zi04wtlzrhppuud1udzr</guid>
       <pubDate>Wed, 02 Dec 2026 08:00:00 GMT</pubDate>
       <description>Source: Mistral</description>
       <source url="https://ai-pulse.vercel.app">Mistral</source>
@@ -453,24 +471,6 @@
       <link>https://news.google.com/rss/articles/CBMiU0FVX3lxTFBPRi1YZE9rTF95c09ldDdueFV6T05aMUk4dzVva0VTbFgyVFNwcWtLdjJESEFSQnB1YjkxVklEZERicDEtRmJXOUJIMmgzSFY0b0tZ?oc=5</link>
       <guid isPermaLink="false">cbmiu0fvx3lxtfbpri1yze9rtf95c09lddduefv6t05amuk4dzvva0vtbfgyvfnwcwtldjjesefsqnb1</guid>
       <pubDate>Fri, 13 Nov 2026 14:38:59 GMT</pubDate>
-      <description>Source: DeepSeek</description>
-      <source url="https://ai-pulse.vercel.app">DeepSeek</source>
-      <category>feature</category>
-    </item>
-    <item>
-      <title>Speech to Text</title>
-      <link>https://news.google.com/rss/articles/CBMiU0FVX3lxTE12Y0VjT3BtdVkzNnNsalV6Tmw3a290RVBrZm5EUWFKbU9zV21teVZBZzVRc29qamZjZHhReVFiYndTLUhLSGtpMG1LQm9FMUFEZUx3?oc=5</link>
-      <guid isPermaLink="false">cbmiu0fvx3lxte12y0vjt3btdvkznnnsalv6tmw3a290rvbrzm5euwfkbu9zv21tevzbzzvrc29qamzj</guid>
-      <pubDate>Fri, 13 Nov 2026 14:38:58 GMT</pubDate>
-      <description>Source: DeepSeek</description>
-      <source url="https://ai-pulse.vercel.app">DeepSeek</source>
-      <category>feature</category>
-    </item>
-    <item>
-      <title>Web Tools</title>
-      <link>https://news.google.com/rss/articles/CBMiW0FVX3lxTE5xVkJ6SVJORkF1bTNJVlJ0aXItUGV3SFdaQ016TTc2a01yZUgtUUZ5dzljMTU1T1h0bDBWelhydUFpWFpTZ3k4bzVZSFV0YlZKSDloOUlnMjhKMkE?oc=5</link>
-      <guid isPermaLink="false">cbmiw0fvx3lxte5xvkj6svjorkf1btnjvlj0axitugv3sfdaq016ttc2a01yzugtuuz5dzljmtu1t1h0</guid>
-      <pubDate>Fri, 13 Nov 2026 14:38:57 GMT</pubDate>
       <description>Source: DeepSeek</description>
       <source url="https://ai-pulse.vercel.app">DeepSeek</source>
       <category>feature</category>
