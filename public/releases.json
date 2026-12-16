@@ -1,17 +1,288 @@
 [
   {
-    "id": "https-huggingface-co-blog-ibm-research-programmatic-inference",
-    "lab": "Hugging Face",
-    "title": "Programmatic Inference: Compiling Requests into Self-Verifying Programs",
+    "id": "cbmid0fvx3lxte9ouvheeenqskexvfvnajbzvgfbshnebezwmzfpz2trsvrrotkztg5hbffyvfblcfy3",
+    "lab": "Anthropic",
+    "title": "Policy principles for embedding independent evaluators in frontier AI companies",
     "summary": "",
-    "date": "2026-12-14T21:49:44.000Z",
+    "date": "2026-12-15T21:42:11.000Z",
     "category": "feature",
-    "url": "https://huggingface.co/blog/ibm-research/programmatic-inference",
+    "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE9OUVhEeENQSkExVFVNajBZVGFBSHNEbEZwMzFpZ2trSVRrOTkzTG5hbFFyVFBLcFY3UEVGWDZ4RGVoMXpBNXktQmlqelVPVzJnQ0pTbGo5SzJlWVpwTWI1eEdZektMam8wLTJKeDZCSk1OMXdaQ2k4?oc=5",
     "tags": [
-      "programmatic",
-      "inference",
-      "compiling",
-      "requests"
+      "policy",
+      "principles",
+      "embedding",
+      "independent"
+    ]
+  },
+  {
+    "id": "https-deepmind-google-blog-lyria-4-evolving-music-generation-into-co-production",
+    "lab": "Google DeepMind",
+    "title": "Lyria 4: Evolving music generation into co-production",
+    "summary": "",
+    "date": "2026-12-15T18:01:30.000Z",
+    "category": "feature",
+    "url": "https://deepmind.google/blog/lyria-4-evolving-music-generation-into-co-production/",
+    "tags": [
+      "lyria",
+      "evolving",
+      "music",
+      "generation"
+    ]
+  },
+  {
+    "id": "https-huggingface-co-blog-nvidia-nvidia-kumo-labs-tabular-language-prediction-mo",
+    "lab": "Hugging Face",
+    "title": "NVIDIA Kumo-Labs Tabular Language Prediction Model Brings Tabular In-Context Learning to LLMs",
+    "summary": "",
+    "date": "2026-12-15T18:00:53.000Z",
+    "category": "feature",
+    "url": "https://huggingface.co/blog/nvidia/nvidia-kumo-labs-tabular-language-prediction-model",
+    "tags": [
+      "tabular",
+      "nvidia",
+      "kumo",
+      "labs"
+    ]
+  },
+  {
+    "id": "https-openai-com-index-the-judgement-bubble",
+    "lab": "OpenAI",
+    "title": "The judgement bubble",
+    "summary": "Hemanth Asirvatham and Elliott Mokski explore why the cost of taking advice leaves room for human judgement, even with superintelligent AI.",
+    "date": "2026-12-15T18:00:00.000Z",
+    "category": "feature",
+    "url": "https://openai.com/index/the-judgement-bubble",
+    "tags": [
+      "judgement",
+      "bubble",
+      "hemanth",
+      "asirvatham"
+    ]
+  },
+  {
+    "id": "https-openai-com-index-dynamic-weird-machine-programming",
+    "lab": "OpenAI",
+    "title": "Dynamic Weird Machine Programming",
+    "summary": "OpenAI used GPT-6 Cyber and dynamic weird machine programming to assess an NGINX HTTP/2 vulnerability. Some flaws may be more reliably exploitable than previously thought.",
+    "date": "2026-12-15T18:00:00.000Z",
+    "category": "model",
+    "url": "https://openai.com/index/dynamic-weird-machine-programming",
+    "tags": [
+      "dynamic",
+      "weird",
+      "machine",
+      "programming"
+    ]
+  },
+  {
+    "id": "https-blog-google-innovation-and-ai-models-and-research-google-labs-google-flow-",
+    "lab": "Google DeepMind",
+    "title": "A more helpful creative agent in Google Flow",
+    "summary": "Google Flow agent enters experimental preview for AI Ultra, helping turn briefs into finished multi-shot videos in one workspace.",
+    "date": "2026-12-15T18:00:00.000Z",
+    "category": "feature",
+    "url": "https://blog.google/innovation-and-ai/models-and-research/google-labs/google-flow-agent-preview/",
+    "image": "https://storage.googleapis.com/gweb-uniblog-publish-prod/images/GoogleFlowAgent_BlogHero_FINAL_.max-600x600.format-webp.webp",
+    "tags": [
+      "agent",
+      "google",
+      "flow",
+      "helpful"
+    ]
+  },
+  {
+    "id": "https-deepmind-google-blog-how-gemini-4-is-helping-scientists-accelerate-their-r",
+    "lab": "Google DeepMind",
+    "title": "How Gemini 4 is helping scientists accelerate their research",
+    "summary": "",
+    "date": "2026-12-15T17:53:30.000Z",
+    "category": "research",
+    "url": "https://deepmind.google/blog/how-gemini-4-is-helping-scientists-accelerate-their-research/",
+    "tags": [
+      "gemini",
+      "helping",
+      "scientists",
+      "accelerate"
+    ]
+  },
+  {
+    "id": "https-blog-google-innovation-and-ai-models-and-research-google-deepmind-gemini-4",
+    "lab": "Google DeepMind",
+    "title": "How Gemini 4 is helping scientists accelerate their research",
+    "summary": "See how Gemini 4 and Google Antigravity are accelerating discovery across quantum physics, protein biology, and scientific simulation.",
+    "date": "2026-12-15T17:30:00.000Z",
+    "category": "research",
+    "url": "https://blog.google/innovation-and-ai/models-and-research/google-deepmind/gemini-4-accelerating-science/",
+    "image": "https://storage.googleapis.com/gweb-uniblog-publish-prod/images/accelerating-science__header__1.max-600x600.format-webp.webp",
+    "tags": [
+      "gemini",
+      "helping",
+      "scientists",
+      "accelerate"
+    ]
+  },
+  {
+    "id": "cbmiekfvx3lxte1brdzhb0e4x2vly1lym0rirlzpymtjv1vfevjncnrzdhlzv3aywwrjwtfsewfnwdfh",
+    "lab": "Anthropic",
+    "title": "Disrupting a deceptive recruitment operation",
+    "summary": "",
+    "date": "2026-12-15T17:12:04.000Z",
+    "category": "feature",
+    "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE1BRDZHb0E4X2VLY1lYM0RIRlZpYmtJV1VFeVJNcnRZdHlZV3AyWWRjWTFSeWFnWDFHSFlnbENNbzFnZ2ZYTjNIUzF0am40U0hIMmJmby1JN19yb1p1b1J3aFNzYmNVLTc4T2UtLVprV0xLZ1lzQnBweVRn?oc=5",
+    "tags": [
+      "disrupting",
+      "deceptive",
+      "recruitment",
+      "operation"
+    ]
+  },
+  {
+    "id": "https-huggingface-co-blog-multiversecomputingcai-ash-on-a-real-robot-arm",
+    "lab": "Hugging Face",
+    "title": "Ash drives a real robot arm from an 8 GB Jetson, with skills learned in simulation",
+    "summary": "",
+    "date": "2026-12-15T15:47:52.000Z",
+    "category": "feature",
+    "url": "https://huggingface.co/blog/MultiverseComputingCAI/ash-on-a-real-robot-arm",
+    "tags": [
+      "ash",
+      "drives",
+      "real",
+      "robot"
+    ]
+  },
+  {
+    "id": "https-huggingface-co-blog-ibm-research-rad-tfm",
+    "lab": "Hugging Face",
+    "title": "Building Robust and Domain-Adapted Tabular Foundation Models",
+    "summary": "",
+    "date": "2026-12-15T15:13:08.000Z",
+    "category": "feature",
+    "url": "https://huggingface.co/blog/ibm-research/rad-tfm",
+    "tags": [
+      "building",
+      "robust",
+      "domain",
+      "adapted"
+    ]
+  },
+  {
+    "id": "https-blog-google-innovation-and-ai-technology-ai-ai-science-research-december-2",
+    "lab": "Google DeepMind",
+    "title": "How scientists really use AI, according to new data",
+    "summary": "New Google, Google DeepMind, and MIT FutureTech research shows how scientists use AI to save time and answer new questions.",
+    "date": "2026-12-15T15:00:00.000Z",
+    "category": "research",
+    "url": "https://blog.google/innovation-and-ai/technology/ai/ai-science-research-december-2026/",
+    "image": "https://storage.googleapis.com/gweb-uniblog-publish-prod/images/Blog_Hero-ais-dark.max-600x600.format-webp.webp",
+    "tags": [
+      "scientists",
+      "google",
+      "really",
+      "according"
+    ]
+  },
+  {
+    "id": "https-blog-google-innovation-and-ai-technology-ai-ai-economy-atlas-december-2026",
+    "lab": "Google DeepMind",
+    "title": "3 things we learned from 60 million AI interactions",
+    "summary": "AI now touches nearly 4 in 5 occupations, but 9 in 10 conversations happen outside of work. Here’s what else our latest ATLAS data shows.",
+    "date": "2026-12-15T14:00:00.000Z",
+    "category": "feature",
+    "url": "https://blog.google/innovation-and-ai/technology/ai/ai-economy-atlas-december-2026/",
+    "image": "https://storage.googleapis.com/gweb-uniblog-publish-prod/images/Blog_Hero-atlas-2.0-dark.max-600x600.format-webp.webp",
+    "tags": [
+      "things",
+      "learned",
+      "million",
+      "interactions"
+    ]
+  },
+  {
+    "id": "https-deepmind-google-blog-gemini-decision-2-a-frontier-decision-model",
+    "lab": "Google DeepMind",
+    "title": "Gemini Decision 2: A frontier decision model",
+    "summary": "",
+    "date": "2026-12-15T09:55:26.000Z",
+    "category": "feature",
+    "url": "https://deepmind.google/blog/gemini-decision-2-a-frontier-decision-model/",
+    "tags": [
+      "decision",
+      "gemini",
+      "frontier",
+      "model"
+    ]
+  },
+  {
+    "id": "https-openai-com-business-customer-stories-meesho-code-review-codex",
+    "lab": "OpenAI",
+    "title": "How Meesho lets AI clear low-risk pull requests",
+    "summary": "Built with GPT‑6.1 Sol and the Codex SDK, Meesho’s code review system checks for proven bugs and flags higher-risk changes for human review.",
+    "date": "2026-12-15T08:00:00.000Z",
+    "category": "api",
+    "url": "https://openai.com/business/customer-stories/meesho-code-review-codex",
+    "tags": [
+      "meesho",
+      "risk",
+      "review",
+      "lets"
+    ]
+  },
+  {
+    "id": "https-openai-com-index-enterprise-ai-in-2027",
+    "lab": "OpenAI",
+    "title": "AI use is accelerating. So is the gap between companies.",
+    "summary": "Enterprise AI use more than doubled in 2026, and agents spread across industries. See how frontier firms work with AI and how to prepare for agentic enterprises in 2027.",
+    "date": "2026-12-15T06:00:00.000Z",
+    "category": "feature",
+    "url": "https://openai.com/index/enterprise-ai-in-2027",
+    "tags": [
+      "accelerating",
+      "gap",
+      "between",
+      "companies"
+    ]
+  },
+  {
+    "id": "cbmivefvx3lxte15u0nyr2lks3bkmtyxadj0mc15tnh3z3r5r2zszuzkzwm3v1vzrkvyavj4vm1wutr6",
+    "lab": "Anthropic",
+    "title": "Physical AI",
+    "summary": "",
+    "date": "2026-12-15T02:16:33.000Z",
+    "category": "feature",
+    "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE15U0NyR2lKS3BkMTYxaDJ0MC15Tnh3Z3R5R2ZsZUZkZWM3V1VzRkVYaVJ4Vm1WUTR6VzJYOE1rZ3o0Q2FmSW1vTXl3dHlad1hobURWdw?oc=5",
+    "tags": [
+      "physical"
+    ]
+  },
+  {
+    "id": "https-huggingface-co-blog-diffusersjs",
+    "lab": "Hugging Face",
+    "title": "Introducing Diffusers.js: local image, video and music generation in your browser",
+    "summary": "",
+    "date": "2026-12-15T00:00:00.000Z",
+    "category": "feature",
+    "url": "https://huggingface.co/blog/diffusersjs",
+    "tags": [
+      "diffusers",
+      "local",
+      "image",
+      "video"
+    ]
+  },
+  {
+    "id": "https-huggingface-co-blog-phonon-small",
+    "lab": "Hugging Face",
+    "title": "Phonon gets smaller: open-sourcing three Text-to-Speech models from 12 MB to 22 MB",
+    "summary": "",
+    "date": "2026-12-15T00:00:00.000Z",
+    "category": "feature",
+    "url": "https://huggingface.co/blog/phonon-small",
+    "tags": [
+      "phonon",
+      "gets",
+      "smaller",
+      "open"
     ]
   },
   {
@@ -102,18 +373,18 @@
     ]
   },
   {
-    "id": "https-openai-com-business-customer-stories-mixi-codex",
+    "id": "https-openai-com-business-customer-stories-ollive-ai-decisions-api",
     "lab": "OpenAI",
-    "title": "How teams across MIXI build software with Codex",
-    "summary": "MIXI uses Codex to test mobile games and build tools across teams. One employee who had never coded connected a robot to a sensor for a trial in about a week.",
+    "title": "Ollive AI keeps agents in check with the Decisions API and Codex",
+    "summary": "Ollive AI is building an insurance layer for AI liability using the Decisions API to flag potential violations and Codex to test fixes.",
     "date": "2026-12-14T00:00:00.000Z",
-    "category": "feature",
-    "url": "https://openai.com/business/customer-stories/mixi-codex",
+    "category": "api",
+    "url": "https://openai.com/business/customer-stories/ollive-ai-decisions-api",
     "tags": [
-      "teams",
-      "across",
-      "mixi",
-      "build"
+      "ollive",
+      "decisions",
+      "api",
+      "codex"
     ]
   },
   {
@@ -129,36 +400,6 @@
       "her",
       "coderabbit",
       "designer"
-    ]
-  },
-  {
-    "id": "cbmiw0fvx3lxte1nczhzzs0zn1ywdgjfsxkwvgz1bmvkwmd1c3fnouhpytnxvkpkvm1oy2hvaxdzdwx3",
-    "lab": "Mistral",
-    "title": "Mistral Crash Dynamics (Crashtral): physics foundation model",
-    "summary": "",
-    "date": "2026-12-13T01:14:51.000Z",
-    "category": "model",
-    "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1NczhzZS0zN1YwdGJfSXkwVGZ1bmVKWmd1c3FNOUhpYTNxVkpkVm1oY2hVaXdzdWx3TEJ1Z2NKc1Frb1RsM2xFXzdxT0VKTUdDRmVzazlVOGpVMHc?oc=5",
-    "tags": [
-      "mistral",
-      "crash",
-      "dynamics",
-      "crashtral"
-    ]
-  },
-  {
-    "id": "https-openai-com-index-introducing-gpt-6-3-astra",
-    "lab": "OpenAI",
-    "title": "Introducing GPT‑6.3 Astra",
-    "summary": "We’re introducing GPT‑6.3 Astra, our new flagship model for your hardest work.",
-    "date": "2026-12-11T19:00:00.000Z",
-    "category": "model",
-    "url": "https://openai.com/index/introducing-gpt-6-3-astra",
-    "tags": [
-      "gpt",
-      "astra",
-      "flagship",
-      "model"
     ]
   },
   {
@@ -223,36 +464,6 @@
     ]
   },
   {
-    "id": "https-openai-com-business-customer-stories-mozilla-firefox-security",
-    "lab": "OpenAI",
-    "title": "How Mozilla used GPT-6 Cyber to find 146 Firefox bugs",
-    "summary": "Mozilla reported finding 146 Firefox bugs in about three weeks of testing with GPT-6 Cyber. Its browser engineers assess the findings and review fixes before they reach users.",
-    "date": "2026-12-11T00:00:00.000Z",
-    "category": "model",
-    "url": "https://openai.com/business/customer-stories/mozilla-firefox-security",
-    "tags": [
-      "mozilla",
-      "gpt",
-      "cyber",
-      "firefox"
-    ]
-  },
-  {
-    "id": "https-huggingface-co-blog-nvidia-open-data-behind-nemotron-models",
-    "lab": "Hugging Face",
-    "title": "The Open Data Behind Nemotron Models",
-    "summary": "",
-    "date": "2026-12-10T19:15:09.000Z",
-    "category": "feature",
-    "url": "https://huggingface.co/blog/nvidia/open-data-behind-nemotron-models",
-    "tags": [
-      "open",
-      "data",
-      "behind",
-      "nemotron"
-    ]
-  },
-  {
     "id": "https-deepmind-google-blog-accurate-robust-transcription-for-real-world-audio",
     "lab": "Google DeepMind",
     "title": "Accurate, robust transcription for real-world audio",
@@ -284,54 +495,6 @@
     ]
   },
   {
-    "id": "https-blog-google-innovation-and-ai-technology-ai-playground-expansion",
-    "lab": "Google DeepMind",
-    "title": "Playground is expanding to more countries and languages around the world.",
-    "summary": "Google Playground expands to 30+ new countries and 40+ languages. Build and share browser games without writing code. See what's new.",
-    "date": "2026-12-10T17:00:00.000Z",
-    "category": "feature",
-    "url": "https://blog.google/innovation-and-ai/technology/ai/playground-expansion/",
-    "image": "https://storage.googleapis.com/gweb-uniblog-publish-prod/images/playgroundbanner.max-600x600.format-webp.webp",
-    "tags": [
-      "playground",
-      "countries",
-      "languages",
-      "expanding"
-    ]
-  },
-  {
-    "id": "https-blog-google-products-and-platforms-products-search-search-live-visual-resp",
-    "lab": "Google DeepMind",
-    "title": "Search Live adds new visual responses for your voice conversations.",
-    "summary": "Google Search Live now delivers visual responses to support voice conversations. Get the details.",
-    "date": "2026-12-10T17:00:00.000Z",
-    "category": "feature",
-    "url": "https://blog.google/products-and-platforms/products/search/search-live-visual-responses-gemini-4-live/",
-    "image": "https://storage.googleapis.com/gweb-uniblog-publish-prod/images/SearchLive_socialshare.max-600x600.format-webp.webp",
-    "tags": [
-      "search",
-      "live",
-      "visual",
-      "responses"
-    ]
-  },
-  {
-    "id": "https-blog-google-innovation-and-ai-infrastructure-and-cloud-global-network-amer",
-    "lab": "Google DeepMind",
-    "title": "Our work with the Farm Bureau to support U.S. farmers",
-    "summary": "We’re working with the American Farm Bureau Federation to back rural startups, offer no-cost training, and hear directly from farmers.",
-    "date": "2026-12-10T16:00:00.000Z",
-    "category": "feature",
-    "url": "https://blog.google/innovation-and-ai/infrastructure-and-cloud/global-network/american-farm-bureau-federation-partnership/",
-    "image": "https://storage.googleapis.com/gweb-uniblog-publish-prod/images/Indiana_Geo.max-600x600.format-webp.webp",
-    "tags": [
-      "farm",
-      "bureau",
-      "farmers",
-      "work"
-    ]
-  },
-  {
     "id": "https-huggingface-co-blog-allenai-google-cloud-neurips",
     "lab": "Hugging Face",
     "title": "Training the next Olmo with Google Cloud TPUs",
@@ -344,52 +507,6 @@
       "next",
       "olmo",
       "google"
-    ]
-  },
-  {
-    "id": "https-openai-com-index-investing-in-san-francisco-housing",
-    "lab": "OpenAI",
-    "title": "Investing in San Francisco",
-    "summary": "OpenAI is committing up to $100 million in loans to the Housing Accelerator Fund. The goal is to help stalled housing projects in San Francisco break ground.",
-    "date": "2026-12-10T15:00:00.000Z",
-    "category": "feature",
-    "url": "https://openai.com/index/investing-in-san-francisco-housing",
-    "tags": [
-      "san",
-      "francisco",
-      "housing",
-      "investing"
-    ]
-  },
-  {
-    "id": "https-openai-com-index-honoring-human-rights-defenders",
-    "lab": "OpenAI",
-    "title": "Honoring human rights defenders",
-    "summary": "On Human Rights Day, OpenAI shares resources for human rights defenders who use AI. Learn how to secure your account, manage data, and report concerns.",
-    "date": "2026-12-10T14:00:00.000Z",
-    "category": "feature",
-    "url": "https://openai.com/index/honoring-human-rights-defenders",
-    "tags": [
-      "human",
-      "rights",
-      "defenders",
-      "honoring"
-    ]
-  },
-  {
-    "id": "https-deepmind-google-blog-alphafold-kinome-mapping-the-internal-wiring-of-the-c",
-    "lab": "Google DeepMind",
-    "title": "AlphaFold Kinome: Mapping the internal wiring of the cell",
-    "summary": "AlphaFold Kinome uses 3D protein structure to map how cells send signals across six species.",
-    "date": "2026-12-10T13:59:25.000Z",
-    "category": "feature",
-    "url": "https://deepmind.google/blog/alphafold-kinome-mapping-the-internal-wiring-of-the-cell/",
-    "image": "https://lh3.googleusercontent.com/LRLxiEEuPLUDi2M9RN3Q4FlHLiiT5Fkopb62MESMICuaWPtGDEUdUjohML21wO36hzHdNdfTA8vxArYGFdCyhapMLVnrc-hiOB4Eu9Xzs0WsHeIdOaE=w528-h297-n-nu-rw-lo",
-    "tags": [
-      "alphafold",
-      "kinome",
-      "mapping",
-      "internal"
     ]
   },
   {
@@ -423,99 +540,6 @@
     ]
   },
   {
-    "id": "https-huggingface-co-blog-color-speech",
-    "lab": "Hugging Face",
-    "title": "Accelerating Color’s beta development with open models",
-    "summary": "",
-    "date": "2026-12-10T00:00:00.000Z",
-    "category": "feature",
-    "url": "https://huggingface.co/blog/color-speech",
-    "tags": [
-      "accelerating",
-      "color",
-      "beta",
-      "development"
-    ]
-  },
-  {
-    "id": "https-huggingface-co-blog-evaleval-eu-ai-office",
-    "lab": "Hugging Face",
-    "title": "Open, Standardized Reporting for the EU AI Office’s Harmful Manipulation Evaluations",
-    "summary": "",
-    "date": "2026-12-10T00:00:00.000Z",
-    "category": "feature",
-    "url": "https://huggingface.co/blog/evaleval-eu-ai-office",
-    "tags": [
-      "open",
-      "standardized",
-      "reporting",
-      "office"
-    ]
-  },
-  {
-    "id": "https-blog-google-innovation-and-ai-technology-developers-tools-google-ai-ultra-",
-    "lab": "Google DeepMind",
-    "title": "Try your Google AI Ultra plan in eligible coding agents",
-    "summary": "Use your Google AI Ultra plan with Gemini 4 in Amp, fx from Vercel, Hermes Agent, omp, OpenClaw, OpenCode, and Pi.",
-    "date": "2026-12-09T22:30:00.000Z",
-    "category": "model",
-    "url": "https://blog.google/innovation-and-ai/technology/developers-tools/google-ai-ultra-eligible-coding-agents/",
-    "image": "https://storage.googleapis.com/gweb-uniblog-publish-prod/images/google-ai-ultra-3p-hero-2784x15.max-600x600.format-webp_EbHudC1.webp",
-    "tags": [
-      "google",
-      "ultra",
-      "plan",
-      "try"
-    ]
-  },
-  {
-    "id": "https-huggingface-co-blog-dharma-ai-lenovo-nvidia-hackathon-thinkstation-pgx",
-    "lab": "Hugging Face",
-    "title": "What You Can Build in 24 Hours with Small Language Models on a Lenovo ThinkStation PGX (NVIDIA GB10)",
-    "summary": "",
-    "date": "2026-12-09T19:14:53.000Z",
-    "category": "feature",
-    "url": "https://huggingface.co/blog/Dharma-AI/lenovo-nvidia-hackathon-thinkstation-pgx",
-    "tags": [
-      "build",
-      "hours",
-      "small",
-      "language"
-    ]
-  },
-  {
-    "id": "https-blog-google-innovation-and-ai-models-and-research-google-research-policy-c",
-    "lab": "Google DeepMind",
-    "title": "We’re co-designing an AI research assistant for policymakers.",
-    "summary": "Google is co-designing Policy Compass, an AI assistant to help policymakers test draft policies in South Africa. Get the details.",
-    "date": "2026-12-09T17:00:00.000Z",
-    "category": "research",
-    "url": "https://blog.google/innovation-and-ai/models-and-research/google-research/policy-compass-south-africa-ai-research/",
-    "image": "https://storage.googleapis.com/gweb-uniblog-publish-prod/images/01_Body_Photo_-_Policy_Compass_.max-600x600.format-webp.webp",
-    "tags": [
-      "designing",
-      "assistant",
-      "policymakers",
-      "research"
-    ]
-  },
-  {
-    "id": "https-blog-google-products-and-platforms-products-search-nano-banana-3-search",
-    "lab": "Google DeepMind",
-    "title": "Create and edit images in Search with Nano Banana 3, our best image model yet.",
-    "summary": "Create and edit images in Google Search with Nano Banana 3. Enjoy precise step-by-step editing and transparent backgrounds. See what's new.",
-    "date": "2026-12-08T17:00:00.000Z",
-    "category": "feature",
-    "url": "https://blog.google/products-and-platforms/products/search/nano-banana-3-search/",
-    "image": "https://storage.googleapis.com/gweb-uniblog-publish-prod/images/1920x1080_Holiday_Sweaters.max-600x600.format-webp.webp",
-    "tags": [
-      "create",
-      "edit",
-      "images",
-      "search"
-    ]
-  },
-  {
     "id": "cbmia0fvx3lxte90x09tuxlqqnu2emdndxcyce5xwhvbtdv3awdtz1o2vwcxwtvgsk4ttnphu2lttvvb",
     "lab": "Anthropic",
     "title": "Joint statement from Anthropic and OpenAI on recent advances in cryptography",
@@ -528,6 +552,21 @@
       "statement",
       "anthropic",
       "openai"
+    ]
+  },
+  {
+    "id": "cbmiw0fvx3lxte1nczhzzs0zn1ywdgjfsxkwvgz1bmvkwmd1c3fnouhpytnxvkpkvm1oy2hvaxdzdwx3",
+    "lab": "Mistral",
+    "title": "Mistral Crash Dynamics (Crashtral): physics foundation model",
+    "summary": "",
+    "date": "2026-12-03T14:28:28.000Z",
+    "category": "model",
+    "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1NczhzZS0zN1YwdGJfSXkwVGZ1bmVKWmd1c3FNOUhpYTNxVkpkVm1oY2hVaXdzdWx3TEJ1Z2NKc1Frb1RsM2xFXzdxT0VKTUdDRmVzazlVOGpVMHc?oc=5",
+    "tags": [
+      "mistral",
+      "crash",
+      "dynamics",
+      "crashtral"
     ]
   },
   {
@@ -809,21 +848,6 @@
     ]
   },
   {
-    "id": "cbmiiafbvv95cuxooezpcuwyanbjn3atn3hwdgdnes1obvzxc1c5c2lwz3zzuwfwm2m2shfknhb2z3zl",
-    "lab": "Anthropic",
-    "title": "Donating Agent Skills to the Agentic AI Foundation",
-    "summary": "",
-    "date": "2026-10-22T07:00:00.000Z",
-    "category": "feature",
-    "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxOOEZpcUwyanBJN3AtN3hwdGdNeS1obVZxc1c5c2lWZ3ZZUWFWM2M2SHFKNHB2Z3ZlQndXWUNMU3NGU3g1NElZeEw1M1pHaUJOZzZqeWsxSlFDSzUwcGFVUmxOUDhuZklpeDZ1ODVQc2dHNnZkUnVSTjE1dzU5R1ZVcjJURHl6RW1z?oc=5",
-    "tags": [
-      "donating",
-      "agent",
-      "skills",
-      "agentic"
-    ]
-  },
-  {
     "id": "cbmieefvx3lxte5erem1nkpawtg3mvnmoustwdzocjduuffxvulfczfvu3hsrgfrugdwsunltvdjsnr0",
     "lab": "Mistral",
     "title": "Mistral Advances AI for Engineering with NVIDIA",
@@ -839,18 +863,6 @@
     ]
   },
   {
-    "id": "cbmiu0fvx3lxtfbnslvnajjpukhdotzetth2mmrxmhhidu1jqul4zmuwu0d4quvtohptu3rfngftr05l",
-    "lab": "Anthropic",
-    "title": "Safeguards",
-    "summary": "",
-    "date": "2026-10-20T19:09:05.000Z",
-    "category": "feature",
-    "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTFBnSlVNajJPUkhDOTZETTh2MmRxMHhidU1jQUl4ZmUwU0d4QUVtOHptU3RFNGFtR05LUXA1bERWQUdYTVIzbmpsdkJfeHhLVHVzQmhr?oc=5",
-    "tags": [
-      "safeguards"
-    ]
-  },
-  {
     "id": "cbmiskfvx3lxtfb3sgxrsdawanvjtmvga3homjbmzhy3yzvkwdnaqm5uqwxjb2nlni12yu1ry28tt0fp",
     "lab": "Mistral",
     "title": "Voxtral 3: Speech-to-Text, TTS & Voice Agents",
@@ -863,21 +875,6 @@
       "speech",
       "text",
       "tts"
-    ]
-  },
-  {
-    "id": "cbmizkfvx3lxte5yttm0yuphdfbiujfdcnlzty1lvklpbgp4ztczuhjkzjgxsjbkckjsmdg2mhzwyui5",
-    "lab": "Anthropic",
-    "title": "Singapore office and government MOU",
-    "summary": "",
-    "date": "2026-10-14T07:00:00.000Z",
-    "category": "feature",
-    "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE5yTTM0YUphdFBiUjFDcnlZTy1lVklPbGp4ZTczUHJkZjgxSjBkckJSMDg2MHZwYUI5SkFGWlZlNHN4NFVQN3hDdERZSTFfVS1wNlZQRXV2YWE0ZnktZDFIZ3d0NEZLQQ?oc=5",
-    "tags": [
-      "singapore",
-      "office",
-      "government",
-      "mou"
     ]
   }
 ]
