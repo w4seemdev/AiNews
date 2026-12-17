@@ -1,5 +1,35 @@
 [
   {
+    "id": "https-openai-com-business-customer-stories-perfectted",
+    "lab": "OpenAI",
+    "title": "PerfectTed is making AI everyone’s advantage",
+    "summary": "Discover how PerfectTed uses ChatGPT, Codex and the OpenAI API to unlock creativity, automate workflows and empower its team to scale a global matcha brand.",
+    "date": "2026-12-17T00:00:00.000Z",
+    "category": "api",
+    "url": "https://openai.com/business/customer-stories/perfectted",
+    "tags": [
+      "perfectted",
+      "making",
+      "everyone",
+      "advantage"
+    ]
+  },
+  {
+    "id": "https-deepmind-google-blog-introducing-gemini-live-duplex-1-and-gemini-live-1",
+    "lab": "Google DeepMind",
+    "title": "Pushing the frontier of natural conversations with Gemini Live 1 and Gemini Live Duplex 1",
+    "summary": "",
+    "date": "2026-12-16T20:03:38.000Z",
+    "category": "feature",
+    "url": "https://deepmind.google/blog/introducing-gemini-live-duplex-1-and-gemini-live-1/",
+    "tags": [
+      "gemini",
+      "live",
+      "pushing",
+      "frontier"
+    ]
+  },
+  {
     "id": "https-deepmind-google-blog-advancing-frontier-cyber-defense-with-gemini-titanium",
     "lab": "Google DeepMind",
     "title": "Advancing frontier cyber defense with Gemini Titanium",
@@ -106,6 +136,21 @@
     ]
   },
   {
+    "id": "https-openai-com-business-customer-stories-brex-daybreak-security-reviews",
+    "lab": "OpenAI",
+    "title": "How Brex is testing Daybreak to speed up security reviews",
+    "summary": "Brex is testing Daybreak in application security. Its Head of Trust shares what engineers learned about prioritizing alerts during early reviews.",
+    "date": "2026-12-16T00:00:00.000Z",
+    "category": "feature",
+    "url": "https://openai.com/business/customer-stories/brex-daybreak-security-reviews",
+    "tags": [
+      "brex",
+      "testing",
+      "daybreak",
+      "security"
+    ]
+  },
+  {
     "id": "https-deepmind-google-blog-lyria-4-evolving-music-generation-into-co-production",
     "lab": "Google DeepMind",
     "title": "Lyria 4: Evolving music generation into co-production",
@@ -136,21 +181,6 @@
     ]
   },
   {
-    "id": "https-openai-com-index-dynamic-weird-machine-programming",
-    "lab": "OpenAI",
-    "title": "Dynamic Weird Machine Programming",
-    "summary": "OpenAI used GPT-6 Cyber and dynamic weird machine programming to assess an NGINX HTTP/2 vulnerability. Some flaws may be more reliably exploitable than previously thought.",
-    "date": "2026-12-15T18:00:00.000Z",
-    "category": "model",
-    "url": "https://openai.com/index/dynamic-weird-machine-programming",
-    "tags": [
-      "dynamic",
-      "weird",
-      "machine",
-      "programming"
-    ]
-  },
-  {
     "id": "https-openai-com-index-the-judgement-bubble",
     "lab": "OpenAI",
     "title": "The judgement bubble",
@@ -163,6 +193,21 @@
       "bubble",
       "hemanth",
       "asirvatham"
+    ]
+  },
+  {
+    "id": "https-openai-com-index-dynamic-weird-machine-programming",
+    "lab": "OpenAI",
+    "title": "Dynamic Weird Machine Programming",
+    "summary": "OpenAI used GPT-6 Cyber and dynamic weird machine programming to assess an NGINX HTTP/2 vulnerability. Some flaws may be more reliably exploitable than previously thought.",
+    "date": "2026-12-15T18:00:00.000Z",
+    "category": "model",
+    "url": "https://openai.com/index/dynamic-weird-machine-programming",
+    "tags": [
+      "dynamic",
+      "weird",
+      "machine",
+      "programming"
     ]
   },
   {
@@ -446,52 +491,6 @@
     "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFB0VDloNW9Vbk8wTV94UmxmTkpCWWlyZzhUYUh2SjlCYlJraGFMcDFiUFlzZmx5NVI4dTRfaXF3eWdGNnVEeGU2MGJEQURtMkNMTk85aWlEcVlkMlNKNzU4?oc=5",
     "tags": [
       "computer"
-    ]
-  },
-  {
-    "id": "https-openai-com-index-preserving-human-understanding",
-    "lab": "OpenAI",
-    "title": "Preserving human understanding in the age of superintelligence",
-    "summary": "OpenAI outlines how it plans to keep AI research under human direction and why it will not pursue full recursive self-improvement.",
-    "date": "2026-12-14T12:00:00.000Z",
-    "category": "research",
-    "url": "https://openai.com/index/preserving-human-understanding",
-    "tags": [
-      "human",
-      "preserving",
-      "understanding",
-      "age"
-    ]
-  },
-  {
-    "id": "https-openai-com-business-customer-stories-mixi-codex",
-    "lab": "OpenAI",
-    "title": "How teams across MIXI build software with Codex",
-    "summary": "MIXI uses Codex to test mobile games and build tools across teams. One employee who had never coded connected a robot to a sensor for a trial in about a week.",
-    "date": "2026-12-14T00:00:00.000Z",
-    "category": "feature",
-    "url": "https://openai.com/business/customer-stories/mixi-codex",
-    "tags": [
-      "teams",
-      "across",
-      "mixi",
-      "build"
-    ]
-  },
-  {
-    "id": "https-deepmind-google-blog-canos-pst-and-canos-switch-easing-power-grid-congesti",
-    "lab": "Google DeepMind",
-    "title": "Easing power grid congestion",
-    "summary": "CANOS-PST and CANOS-Switch help grid operators relieve power grid congestion in milliseconds.",
-    "date": "2026-12-11T14:59:34.000Z",
-    "category": "feature",
-    "url": "https://deepmind.google/blog/canos-pst-and-canos-switch-easing-power-grid-congestion/",
-    "image": "https://lh3.googleusercontent.com/l4xAyNdFqTvf7Gq0-vFFb9rOxZsT83EKtwMwrEHPJZ6lWW6tN64FrGiY75EouIScIGGzc34TLs6oUc65zE5BBb4uKSbocqsRCK16hE8mypUIeQlK2w=w528-h297-n-nu-rw-lo",
-    "tags": [
-      "grid",
-      "power",
-      "congestion",
-      "canos"
     ]
   },
   {
