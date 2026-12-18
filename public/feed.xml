@@ -5,8 +5,98 @@
     <link>https://ai-pulse.vercel.app</link>
     <description>Model, feature, API, and research drops from the top AI labs.</description>
     <language>en-us</language>
-    <lastBuildDate>Thu, 17 Dec 2026 12:18:09 GMT</lastBuildDate>
+    <lastBuildDate>Fri, 18 Dec 2026 11:56:01 GMT</lastBuildDate>
     <atom:link href="https://ai-pulse.vercel.app/feed.xml" rel="self" type="application/rss+xml"/>
+    <item>
+      <title>Arabic ASR with NVIDIA Nemotron 3.5 Transcribe: Why the Prompt Language Matters</title>
+      <link>https://huggingface.co/blog/nvidia/nemotron-transcribe-arabic-prompts</link>
+      <guid isPermaLink="false">https-huggingface-co-blog-nvidia-nemotron-transcribe-arabic-prompts</guid>
+      <pubDate>Fri, 18 Dec 2026 05:00:13 GMT</pubDate>
+      <description>Source: Hugging Face</description>
+      <source url="https://ai-pulse.vercel.app">Hugging Face</source>
+      <category>feature</category>
+    </item>
+    <item>
+      <title>Adding segmentation and text-free pointing to vLLM for Molmo 3</title>
+      <link>https://huggingface.co/blog/allenai/molmo3-vllm</link>
+      <guid isPermaLink="false">https-huggingface-co-blog-allenai-molmo3-vllm</guid>
+      <pubDate>Thu, 17 Dec 2026 19:24:18 GMT</pubDate>
+      <description>Source: Hugging Face</description>
+      <source url="https://ai-pulse.vercel.app">Hugging Face</source>
+      <category>feature</category>
+    </item>
+    <item>
+      <title>Mistral 5. Nano and Flash</title>
+      <link>https://news.google.com/rss/articles/CBMiSkFVX3lxTE1YWDhqNkZNZzBMMUJmMWNER25Ma2lZXzVnUzB1TnpIV0FZNENwNjNHdEJPYUQzcDRWS3RxRXdfWHZHVktLcjI1THZ3?oc=5</link>
+      <guid isPermaLink="false">cbmiskfvx3lxte1ywdhqnkznzzbmmujmmwner25ma2lzxzvnuzb1tnpiv0fznenwnjnhdejpyuqzcdrw</guid>
+      <pubDate>Thu, 17 Dec 2026 18:27:54 GMT</pubDate>
+      <description>Source: Mistral</description>
+      <source url="https://ai-pulse.vercel.app">Mistral</source>
+      <category>model</category>
+    </item>
+    <item>
+      <title>Granite Switch 4.1.2: Augmenting Frontier Models with Granite Switch</title>
+      <link>https://huggingface.co/blog/ibm-granite/granite-switch-4-1-2</link>
+      <guid isPermaLink="false">https-huggingface-co-blog-ibm-granite-granite-switch-4-1-2</guid>
+      <pubDate>Thu, 17 Dec 2026 17:52:43 GMT</pubDate>
+      <description>Source: Hugging Face</description>
+      <source url="https://ai-pulse.vercel.app">Hugging Face</source>
+      <category>feature</category>
+    </item>
+    <item>
+      <title>Global post-election report</title>
+      <link>https://openai.com/index/global-post-election-report</link>
+      <guid isPermaLink="false">https-openai-com-index-global-post-election-report</guid>
+      <pubDate>Thu, 17 Dec 2026 17:00:00 GMT</pubDate>
+      <description>OpenAI reviews how ChatGPT helped voters find reliable information in 2026. The report covers efforts to curb AI misuse and protect election systems. (Source: OpenAI)</description>
+      <source url="https://ai-pulse.vercel.app">OpenAI</source>
+      <category>feature</category>
+    </item>
+    <item>
+      <title>Introducing EmbeddingGemma for Biomedicine</title>
+      <link>https://blog.google/innovation-and-ai/technology/health/embeddinggemma-biomed/</link>
+      <guid isPermaLink="false">https-blog-google-innovation-and-ai-technology-health-embeddinggemma-biomed</guid>
+      <pubDate>Thu, 17 Dec 2026 17:00:00 GMT</pubDate>
+      <description>Build private, multimodal search and classification across text, images, and single-cell data with EmbeddingGemma for biomedicine. (Source: Google DeepMind)</description>
+      <source url="https://ai-pulse.vercel.app">Google DeepMind</source>
+      <category>feature</category>
+    </item>
+    <item>
+      <title>Try the new Google Finance app on iOS for real-time market data and instant insights.</title>
+      <link>https://blog.google/products-and-platforms/products/search/google-finance-ios-app/</link>
+      <guid isPermaLink="false">https-blog-google-products-and-platforms-products-search-google-finance-ios-app</guid>
+      <pubDate>Thu, 17 Dec 2026 17:00:00 GMT</pubDate>
+      <description>The new Google Finance app is now on iOS. Track portfolios with real-time data and get instant AI insights. Download the app today. (Source: Google DeepMind)</description>
+      <source url="https://ai-pulse.vercel.app">Google DeepMind</source>
+      <category>feature</category>
+    </item>
+    <item>
+      <title>What artists taught us about creative tools in 2026</title>
+      <link>https://blog.google/innovation-and-ai/technology/ai/ai-creativity-artists-lessons-2026/</link>
+      <guid isPermaLink="false">https-blog-google-innovation-and-ai-technology-ai-ai-creativity-artists-lessons-</guid>
+      <pubDate>Thu, 17 Dec 2026 14:00:00 GMT</pubDate>
+      <description>Filmmakers, musicians, designers, and curators showed us what they need from creative tools. Here are 4 takeaways from 2026. (Source: Google DeepMind)</description>
+      <source url="https://ai-pulse.vercel.app">Google DeepMind</source>
+      <category>feature</category>
+    </item>
+    <item>
+      <title>Mapping the AI Evaluation Ecosystem: Expertise, Access and Openness</title>
+      <link>https://huggingface.co/blog/mapping-evaluation-ecosystem</link>
+      <guid isPermaLink="false">https-huggingface-co-blog-mapping-evaluation-ecosystem</guid>
+      <pubDate>Thu, 17 Dec 2026 00:00:00 GMT</pubDate>
+      <description>Source: Hugging Face</description>
+      <source url="https://ai-pulse.vercel.app">Hugging Face</source>
+      <category>feature</category>
+    </item>
+    <item>
+      <title>SmolSwarm: learning to collaborate through self-distillation</title>
+      <link>https://huggingface.co/blog/smolswarm</link>
+      <guid isPermaLink="false">https-huggingface-co-blog-smolswarm</guid>
+      <pubDate>Thu, 17 Dec 2026 00:00:00 GMT</pubDate>
+      <description>Source: Hugging Face</description>
+      <source url="https://ai-pulse.vercel.app">Hugging Face</source>
+      <category>feature</category>
+    </item>
     <item>
       <title>PerfectTed is making AI everyone’s advantage</title>
       <link>https://openai.com/business/customer-stories/perfectted</link>
@@ -47,7 +137,7 @@
       <title>Advancing the Model Hardware Standard with Arm</title>
       <link>https://news.google.com/rss/articles/CBMiakFVX3lxTE5oc3pzQ3E5OFBwaUl2bXZPUGVmY0szMVc0Zk41c3ZxOWFULWoxY0FuZTJPZ1JINGVxYnh4c0lrOWd1LVdib0JPdEdSaHMyelR1dGhia0psYy1aRmJBY0FvSksycS1zUlBUUUE?oc=5</link>
       <guid isPermaLink="false">cbmiakfvx3lxte5oc3pzq3e5ofbwaul2bxzpugvmy0szmvc0zk41c3zxowfulwoxy0fuztjpz1jingvx</guid>
-      <pubDate>Wed, 16 Dec 2026 15:58:11 GMT</pubDate>
+      <pubDate>Wed, 16 Dec 2026 15:58:28 GMT</pubDate>
       <description>Source: Anthropic</description>
       <source url="https://ai-pulse.vercel.app">Anthropic</source>
       <category>feature</category>
@@ -107,15 +197,6 @@
       <category>feature</category>
     </item>
     <item>
-      <title>NVIDIA Kumo-Labs Tabular Language Prediction Model Brings Tabular In-Context Learning to LLMs</title>
-      <link>https://huggingface.co/blog/nvidia/nvidia-kumo-labs-tabular-language-prediction-model</link>
-      <guid isPermaLink="false">https-huggingface-co-blog-nvidia-nvidia-kumo-labs-tabular-language-prediction-mo</guid>
-      <pubDate>Tue, 15 Dec 2026 18:00:53 GMT</pubDate>
-      <description>Source: Hugging Face</description>
-      <source url="https://ai-pulse.vercel.app">Hugging Face</source>
-      <category>feature</category>
-    </item>
-    <item>
       <title>The judgement bubble</title>
       <link>https://openai.com/index/the-judgement-bubble</link>
       <guid isPermaLink="false">https-openai-com-index-the-judgement-bubble</guid>
@@ -164,7 +245,7 @@
       <title>Disrupting a deceptive recruitment operation</title>
       <link>https://news.google.com/rss/articles/CBMiekFVX3lxTE1BRDZHb0E4X2VLY1lYM0RIRlZpYmtJV1VFeVJNcnRZdHlZV3AyWWRjWTFSeWFnWDFHSFlnbENNbzFnZ2ZYTjNIUzF0am40U0hIMmJmby1JN19yb1p1b1J3aFNzYmNVLTc4T2UtLVprV0xLZ1lzQnBweVRn?oc=5</link>
       <guid isPermaLink="false">cbmiekfvx3lxte1brdzhb0e4x2vly1lym0rirlzpymtjv1vfevjncnrzdhlzv3aywwrjwtfsewfnwdfh</guid>
-      <pubDate>Tue, 15 Dec 2026 17:12:04 GMT</pubDate>
+      <pubDate>Tue, 15 Dec 2026 17:12:12 GMT</pubDate>
       <description>Source: Anthropic</description>
       <source url="https://ai-pulse.vercel.app">Anthropic</source>
       <category>feature</category>
@@ -185,33 +266,6 @@
       <pubDate>Tue, 15 Dec 2026 15:13:08 GMT</pubDate>
       <description>Source: Hugging Face</description>
       <source url="https://ai-pulse.vercel.app">Hugging Face</source>
-      <category>feature</category>
-    </item>
-    <item>
-      <title>How scientists really use AI, according to new data</title>
-      <link>https://blog.google/innovation-and-ai/technology/ai/ai-science-research-december-2026/</link>
-      <guid isPermaLink="false">https-blog-google-innovation-and-ai-technology-ai-ai-science-research-december-2</guid>
-      <pubDate>Tue, 15 Dec 2026 15:00:00 GMT</pubDate>
-      <description>New Google, Google DeepMind, and MIT FutureTech research shows how scientists use AI to save time and answer new questions. (Source: Google DeepMind)</description>
-      <source url="https://ai-pulse.vercel.app">Google DeepMind</source>
-      <category>research</category>
-    </item>
-    <item>
-      <title>3 things we learned from 60 million AI interactions</title>
-      <link>https://blog.google/innovation-and-ai/technology/ai/ai-economy-atlas-december-2026/</link>
-      <guid isPermaLink="false">https-blog-google-innovation-and-ai-technology-ai-ai-economy-atlas-december-2026</guid>
-      <pubDate>Tue, 15 Dec 2026 14:00:00 GMT</pubDate>
-      <description>AI now touches nearly 4 in 5 occupations, but 9 in 10 conversations happen outside of work. Here’s what else our latest ATLAS data shows. (Source: Google DeepMind)</description>
-      <source url="https://ai-pulse.vercel.app">Google DeepMind</source>
-      <category>feature</category>
-    </item>
-    <item>
-      <title>Gemini Decision 2: A frontier decision model</title>
-      <link>https://deepmind.google/blog/gemini-decision-2-a-frontier-decision-model/</link>
-      <guid isPermaLink="false">https-deepmind-google-blog-gemini-decision-2-a-frontier-decision-model</guid>
-      <pubDate>Tue, 15 Dec 2026 09:55:26 GMT</pubDate>
-      <description>Source: Google DeepMind</description>
-      <source url="https://ai-pulse.vercel.app">Google DeepMind</source>
       <category>feature</category>
     </item>
     <item>
@@ -251,15 +305,6 @@
       <category>feature</category>
     </item>
     <item>
-      <title>Phonon gets smaller: open-sourcing three Text-to-Speech models from 12 MB to 22 MB</title>
-      <link>https://huggingface.co/blog/phonon-small</link>
-      <guid isPermaLink="false">https-huggingface-co-blog-phonon-small</guid>
-      <pubDate>Tue, 15 Dec 2026 00:00:00 GMT</pubDate>
-      <description>Source: Hugging Face</description>
-      <source url="https://ai-pulse.vercel.app">Hugging Face</source>
-      <category>feature</category>
-    </item>
-    <item>
       <title>OpenAI and NORAD bring more holiday magic to “NORAD Tracks Santa”</title>
       <link>https://openai.com/index/norad-tracks-santa-2026</link>
       <guid isPermaLink="false">https-openai-com-index-norad-tracks-santa-2026</guid>
@@ -276,15 +321,6 @@
       <description>Skydive lets ChatGPT see and operate your Mac in real time. Give it typed or voice instructions and guide it while it works. (Source: OpenAI)</description>
       <source url="https://ai-pulse.vercel.app">OpenAI</source>
       <category>feature</category>
-    </item>
-    <item>
-      <title>Is insurance the answer?</title>
-      <link>https://openai.com/index/is-insurance-the-answer</link>
-      <guid isPermaLink="false">https-openai-com-index-is-insurance-the-answer</guid>
-      <pubDate>Mon, 14 Dec 2026 18:00:00 GMT</pubDate>
-      <description>Dean Ball explores how insurers could use independent assessments to price the risk of losing control of frontier AI agents inside research labs. (Source: OpenAI)</description>
-      <source url="https://ai-pulse.vercel.app">OpenAI</source>
-      <category>research</category>
     </item>
     <item>
       <title>DeepSeek-V4.1-Flash-1214: More Autonomy, Less Effort</title>
@@ -308,36 +344,9 @@
       <title>Updating the alignment and AI R&amp;D risk assessments from our August Risk Report</title>
       <link>https://news.google.com/rss/articles/CBMiX0FVX3lxTFBOdEdsZW1BSXl4bmx1UDQzN3NLUzJMNDN0TElXdkIxUXRIczFSM1daSmhKOGw5U2JxZEZJNW0tM2Vxb2xNd0hPbXAxWTdZLUYzS0VON1p3aUpVUWRHWE0w?oc=5</link>
       <guid isPermaLink="false">cbmix0fvx3lxtfbodedszw1bsxl4bmx1udqzn3nluzjmndn0telxdkixuxriczfsm1dasmhkogw5u2jx</guid>
-      <pubDate>Fri, 11 Dec 2026 07:22:11 GMT</pubDate>
+      <pubDate>Thu, 10 Dec 2026 08:00:00 GMT</pubDate>
       <description>Source: Anthropic</description>
       <source url="https://ai-pulse.vercel.app">Anthropic</source>
-      <category>feature</category>
-    </item>
-    <item>
-      <title>Swarms, Solos, Messageboards, and Artifactory: When does it help to let a swarm talk?</title>
-      <link>https://huggingface.co/blog/training-swarms-part-2</link>
-      <guid isPermaLink="false">https-huggingface-co-blog-training-swarms-part-2</guid>
-      <pubDate>Fri, 11 Dec 2026 00:00:00 GMT</pubDate>
-      <description>Source: Hugging Face</description>
-      <source url="https://ai-pulse.vercel.app">Hugging Face</source>
-      <category>feature</category>
-    </item>
-    <item>
-      <title>Petabyte-scale streaming copy from Amazon S3 to Hugging Face Buckets</title>
-      <link>https://huggingface.co/blog/hf-s3ream</link>
-      <guid isPermaLink="false">https-huggingface-co-blog-hf-s3ream</guid>
-      <pubDate>Fri, 11 Dec 2026 00:00:00 GMT</pubDate>
-      <description>Source: Hugging Face</description>
-      <source url="https://ai-pulse.vercel.app">Hugging Face</source>
-      <category>feature</category>
-    </item>
-    <item>
-      <title>Training the next Olmo with Google Cloud TPUs</title>
-      <link>https://huggingface.co/blog/allenai/google-cloud-neurips</link>
-      <guid isPermaLink="false">https-huggingface-co-blog-allenai-google-cloud-neurips</guid>
-      <pubDate>Thu, 10 Dec 2026 15:05:52 GMT</pubDate>
-      <description>Source: Hugging Face</description>
-      <source url="https://ai-pulse.vercel.app">Hugging Face</source>
       <category>feature</category>
     </item>
     <item>
@@ -534,15 +543,6 @@
       <link>https://news.google.com/rss/articles/CBMieEFVX3lxTE5EREM1NkpaWTg3MVNMOUstWDZOcjduUFFXVUlfczFVU3hSRGFRUGdwSUNLTVdJSnR0eWluOGJfeVJtbTM5TkgzdEZEdzhZZGxsbVdtSEVKSlAxNEFuTFNyZHRhbF81bEp2Z2h0WTQwNW5ncnJWMXhRag?oc=5</link>
       <guid isPermaLink="false">cbmieefvx3lxte5erem1nkpawtg3mvnmoustwdzocjduuffxvulfczfvu3hsrgfrugdwsunltvdjsnr0</guid>
       <pubDate>Wed, 21 Oct 2026 07:00:00 GMT</pubDate>
-      <description>Source: Mistral</description>
-      <source url="https://ai-pulse.vercel.app">Mistral</source>
-      <category>feature</category>
-    </item>
-    <item>
-      <title>Voxtral 3: Speech-to-Text, TTS &amp; Voice Agents</title>
-      <link>https://news.google.com/rss/articles/CBMiSkFVX3lxTFB3SGxRSDAwanVjTmVGa3hoMjBMZHY3YzVkWDNaQm5uQWxJb2NLNi12YU1RY28tT0FpLXdKRHV0X2ctS0tWNXNUNFpR?oc=5</link>
-      <guid isPermaLink="false">cbmiskfvx3lxtfb3sgxrsdawanvjtmvga3homjbmzhy3yzvkwdnaqm5uqwxjb2nlni12yu1ry28tt0fp</guid>
-      <pubDate>Tue, 20 Oct 2026 16:01:45 GMT</pubDate>
       <description>Source: Mistral</description>
       <source url="https://ai-pulse.vercel.app">Mistral</source>
       <category>feature</category>
