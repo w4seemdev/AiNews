@@ -1,5 +1,80 @@
 [
   {
+    "id": "cbmicefvx3lxtfbrdxf0n3dozhpky3rzwujxauvtdvltvxzxmtq2smt4ulvaz0vkexq3lvzzefvvthzr",
+    "lab": "Anthropic",
+    "title": "Expanding our safeguards on AI research",
+    "summary": "",
+    "date": "2026-12-19T01:45:19.000Z",
+    "category": "research",
+    "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTFBRdXF0N3dOZHpkY3RzWUJxaUVTdVlTVXZXMTQ2Smt4UlVaZ0VkeXQ3LVZZeFVVTHZRRXk4OGNKM2xKSDk1MUxEQ1hCU1ZWVkZHR1ZkcUo0ZW55QWUyU0VfbUN1OXdVT09MXzVXUi1NREc?oc=5",
+    "tags": [
+      "expanding",
+      "safeguards",
+      "research"
+    ]
+  },
+  {
+    "id": "https-blog-google-innovation-and-ai-technology-ai-2026-google-year-in-review",
+    "lab": "Google DeepMind",
+    "title": "Google’s 2026 year in review: Research breakthroughs for the agentic era",
+    "summary": "Look back on a year of progress at Google that transformed how people work, create, and solve problems.",
+    "date": "2026-12-18T16:00:00.000Z",
+    "category": "research",
+    "url": "https://blog.google/innovation-and-ai/technology/ai/2026-google-year-in-review/",
+    "image": "https://storage.googleapis.com/gweb-uniblog-publish-prod/images/EOY_Wrap_up_hero.max-600x600.format-webp.webp",
+    "tags": [
+      "google",
+      "review",
+      "research",
+      "breakthroughs"
+    ]
+  },
+  {
+    "id": "https-openai-com-index-human-oversight-of-ai-research",
+    "lab": "OpenAI",
+    "title": "Staying in the loop: Measuring human oversight of agent-mediated AI research",
+    "summary": "OpenAI measures human oversight in AI research, tracking the decisions Codex makes when designing experiments and how often researchers can identify them.",
+    "date": "2026-12-18T11:30:00.000Z",
+    "category": "research",
+    "url": "https://openai.com/index/human-oversight-of-ai-research",
+    "tags": [
+      "human",
+      "oversight",
+      "research",
+      "staying"
+    ]
+  },
+  {
+    "id": "https-openai-com-index-how-we-built-intelligent-ui",
+    "lab": "OpenAI",
+    "title": "How we built Intelligent UI in ChatGPT",
+    "summary": "Learn how OpenAI built Intelligent UI in ChatGPT using a new response format, server-side compiler, client runtime, and platform-native renderers.",
+    "date": "2026-12-18T08:00:00.000Z",
+    "category": "feature",
+    "url": "https://openai.com/index/how-we-built-intelligent-ui",
+    "tags": [
+      "built",
+      "intelligent",
+      "chatgpt",
+      "learn"
+    ]
+  },
+  {
+    "id": "https-openai-com-index-introducing-gpt-live-1-2",
+    "lab": "OpenAI",
+    "title": "Introducing GPT-Live-1.2 with full-duplex video",
+    "summary": "GPT-Live-1.2 brings full-duplex video to ChatGPT and the OpenAI API. It can see what you share while listening and responding to you in real time.",
+    "date": "2026-12-18T08:00:00.000Z",
+    "category": "api",
+    "url": "https://openai.com/index/introducing-gpt-live-1-2",
+    "tags": [
+      "gpt",
+      "live",
+      "full",
+      "duplex"
+    ]
+  },
+  {
     "id": "https-huggingface-co-blog-nvidia-nemotron-transcribe-arabic-prompts",
     "lab": "Hugging Face",
     "title": "Arabic ASR with NVIDIA Nemotron 3.5 Transcribe: Why the Prompt Language Matters",
@@ -12,6 +87,81 @@
       "asr",
       "nvidia",
       "nemotron"
+    ]
+  },
+  {
+    "id": "https-huggingface-co-blog-qwen4-harness-adapters",
+    "lab": "Hugging Face",
+    "title": "The finest Qwen4 harness adapters: a single LoRA adapter for efficient agentic coding at every reasoning level",
+    "summary": "",
+    "date": "2026-12-18T00:00:00.000Z",
+    "category": "model",
+    "url": "https://huggingface.co/blog/qwen4-harness-adapters",
+    "tags": [
+      "finest",
+      "qwen4",
+      "harness",
+      "adapters"
+    ]
+  },
+  {
+    "id": "https-openai-com-business-customer-stories-abundance-wealth-counselors",
+    "lab": "OpenAI",
+    "title": "How a small wealth firm puts ChatGPT, Codex, and dots to work",
+    "summary": "Abundance Wealth Counselors leverages AI to automate paperwork, build custom tools, and catch issues before they become problems.",
+    "date": "2026-12-18T00:00:00.000Z",
+    "category": "research",
+    "url": "https://openai.com/business/customer-stories/abundance-wealth-counselors",
+    "tags": [
+      "wealth",
+      "small",
+      "firm",
+      "puts"
+    ]
+  },
+  {
+    "id": "https-openai-com-business-customer-stories-qodo",
+    "lab": "OpenAI",
+    "title": "Qodo reviews code 1.5x as fast with 50% fewer tokens",
+    "summary": "GPT-5.6 speeds up reviews and cuts token use compared with GPT-5.5, while GPT-6 raises the share of bug findings users act on by 20%.",
+    "date": "2026-12-18T00:00:00.000Z",
+    "category": "model",
+    "url": "https://openai.com/business/customer-stories/qodo",
+    "tags": [
+      "gpt",
+      "reviews",
+      "qodo",
+      "code"
+    ]
+  },
+  {
+    "id": "https-openai-com-index-market-beyond-your-means",
+    "lab": "OpenAI",
+    "title": "Market beyond your means",
+    "summary": "Use ChatGPT for Marketing to turn customer research into campaign briefs, on-brand emails, ads, and videos with the new Marketing plugin.",
+    "date": "2026-12-18T00:00:00.000Z",
+    "category": "research",
+    "url": "https://openai.com/index/market-beyond-your-means",
+    "tags": [
+      "marketing",
+      "market",
+      "beyond",
+      "means"
+    ]
+  },
+  {
+    "id": "https-openai-com-index-faster-inference-with-etched",
+    "lab": "OpenAI",
+    "title": "From better models to faster inference with Etched",
+    "summary": "OpenAI models sped up inference on Etched chips. In 28 hours, they built and optimized a Kimi-K3 kernel to reach 97% of its estimated performance ceiling.",
+    "date": "2026-12-18T00:00:00.000Z",
+    "category": "feature",
+    "url": "https://openai.com/index/faster-inference-with-etched",
+    "tags": [
+      "models",
+      "inference",
+      "etched",
+      "better"
     ]
   },
   {
@@ -288,21 +438,6 @@
     ]
   },
   {
-    "id": "https-openai-com-business-customer-stories-brex-daybreak-security-reviews",
-    "lab": "OpenAI",
-    "title": "How Brex is testing Daybreak to speed up security reviews",
-    "summary": "Brex is testing Daybreak in application security. Its Head of Trust shares what engineers learned about prioritizing alerts during early reviews.",
-    "date": "2026-12-16T00:00:00.000Z",
-    "category": "feature",
-    "url": "https://openai.com/business/customer-stories/brex-daybreak-security-reviews",
-    "tags": [
-      "brex",
-      "testing",
-      "daybreak",
-      "security"
-    ]
-  },
-  {
     "id": "https-deepmind-google-blog-lyria-4-evolving-music-generation-into-co-production",
     "lab": "Google DeepMind",
     "title": "Lyria 4: Evolving music generation into co-production",
@@ -315,36 +450,6 @@
       "evolving",
       "music",
       "generation"
-    ]
-  },
-  {
-    "id": "https-openai-com-index-the-judgement-bubble",
-    "lab": "OpenAI",
-    "title": "The judgement bubble",
-    "summary": "Hemanth Asirvatham and Elliott Mokski explore why the cost of taking advice leaves room for human judgement, even with superintelligent AI.",
-    "date": "2026-12-15T18:00:00.000Z",
-    "category": "feature",
-    "url": "https://openai.com/index/the-judgement-bubble",
-    "tags": [
-      "judgement",
-      "bubble",
-      "hemanth",
-      "asirvatham"
-    ]
-  },
-  {
-    "id": "https-openai-com-index-dynamic-weird-machine-programming",
-    "lab": "OpenAI",
-    "title": "Dynamic Weird Machine Programming",
-    "summary": "OpenAI used GPT-6 Cyber and dynamic weird machine programming to assess an NGINX HTTP/2 vulnerability. Some flaws may be more reliably exploitable than previously thought.",
-    "date": "2026-12-15T18:00:00.000Z",
-    "category": "model",
-    "url": "https://openai.com/index/dynamic-weird-machine-programming",
-    "tags": [
-      "dynamic",
-      "weird",
-      "machine",
-      "programming"
     ]
   },
   {
@@ -371,22 +476,6 @@
     "date": "2026-12-15T17:53:30.000Z",
     "category": "research",
     "url": "https://deepmind.google/blog/how-gemini-4-is-helping-scientists-accelerate-their-research/",
-    "tags": [
-      "gemini",
-      "helping",
-      "scientists",
-      "accelerate"
-    ]
-  },
-  {
-    "id": "https-blog-google-innovation-and-ai-models-and-research-google-deepmind-gemini-4",
-    "lab": "Google DeepMind",
-    "title": "How Gemini 4 is helping scientists accelerate their research",
-    "summary": "See how Gemini 4 and Google Antigravity are accelerating discovery across quantum physics, protein biology, and scientific simulation.",
-    "date": "2026-12-15T17:30:00.000Z",
-    "category": "research",
-    "url": "https://blog.google/innovation-and-ai/models-and-research/google-deepmind/gemini-4-accelerating-science/",
-    "image": "https://storage.googleapis.com/gweb-uniblog-publish-prod/images/accelerating-science__header__1.max-600x600.format-webp.webp",
     "tags": [
       "gemini",
       "helping",
@@ -440,36 +529,6 @@
     ]
   },
   {
-    "id": "https-openai-com-business-customer-stories-meesho-code-review-codex",
-    "lab": "OpenAI",
-    "title": "How Meesho lets AI clear low-risk pull requests",
-    "summary": "Built with GPT‑6.1 Sol and the Codex SDK, Meesho’s code review system checks for proven bugs and flags higher-risk changes for human review.",
-    "date": "2026-12-15T08:00:00.000Z",
-    "category": "api",
-    "url": "https://openai.com/business/customer-stories/meesho-code-review-codex",
-    "tags": [
-      "meesho",
-      "risk",
-      "review",
-      "lets"
-    ]
-  },
-  {
-    "id": "https-openai-com-index-enterprise-ai-in-2027",
-    "lab": "OpenAI",
-    "title": "AI use is accelerating. So is the gap between companies.",
-    "summary": "Enterprise AI use more than doubled in 2026, and agents spread across industries. See how frontier firms work with AI and how to prepare for agentic enterprises in 2027.",
-    "date": "2026-12-15T06:00:00.000Z",
-    "category": "feature",
-    "url": "https://openai.com/index/enterprise-ai-in-2027",
-    "tags": [
-      "accelerating",
-      "gap",
-      "between",
-      "companies"
-    ]
-  },
-  {
     "id": "cbmivefvx3lxte15u0nyr2lks3bkmtyxadj0mc15tnh3z3r5r2zszuzkzwm3v1vzrkvyavj4vm1wutr6",
     "lab": "Anthropic",
     "title": "Physical AI",
@@ -479,51 +538,6 @@
     "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE15U0NyR2lKS3BkMTYxaDJ0MC15Tnh3Z3R5R2ZsZUZkZWM3V1VzRkVYaVJ4Vm1WUTR6VzJYOE1rZ3o0Q2FmSW1vTXl3dHlad1hobURWdw?oc=5",
     "tags": [
       "physical"
-    ]
-  },
-  {
-    "id": "https-huggingface-co-blog-diffusersjs",
-    "lab": "Hugging Face",
-    "title": "Introducing Diffusers.js: local image, video and music generation in your browser",
-    "summary": "",
-    "date": "2026-12-15T00:00:00.000Z",
-    "category": "feature",
-    "url": "https://huggingface.co/blog/diffusersjs",
-    "tags": [
-      "diffusers",
-      "local",
-      "image",
-      "video"
-    ]
-  },
-  {
-    "id": "https-openai-com-index-norad-tracks-santa-2026",
-    "lab": "OpenAI",
-    "title": "OpenAI and NORAD bring more holiday magic to “NORAD Tracks Santa”",
-    "summary": "Explore three holiday activities from OpenAI and NORAD in the Holiday Workshop. Dress up an elf, design your own toy, or put your own spin on a classic holiday story.",
-    "date": "2026-12-14T20:00:00.000Z",
-    "category": "feature",
-    "url": "https://openai.com/index/norad-tracks-santa-2026",
-    "tags": [
-      "holiday",
-      "norad",
-      "openai",
-      "own"
-    ]
-  },
-  {
-    "id": "https-openai-com-index-meet-skydive",
-    "lab": "OpenAI",
-    "title": "Meet Skydive",
-    "summary": "Skydive lets ChatGPT see and operate your Mac in real time. Give it typed or voice instructions and guide it while it works.",
-    "date": "2026-12-14T18:00:00.000Z",
-    "category": "feature",
-    "url": "https://openai.com/index/meet-skydive",
-    "tags": [
-      "skydive",
-      "meet",
-      "lets",
-      "chatgpt"
     ]
   },
   {
@@ -711,21 +725,6 @@
     "date": "2026-11-19T18:08:01.000Z",
     "category": "feature",
     "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE81Wi1wa1dpMXA4ckNWXzlvQkNSUjhGdElMSTlyMzE0RU9iZGJwR3lUMjFSXy1DWldHaWhMZWsxQ2l3RzYzY001NENMalA4WS1xeVc0bUIzOTBlVG9UamNselBqT2ZSdzh1QnZUc2RJNFRTQQ?oc=5"
-  },
-  {
-    "id": "cbmie0fvx3lxte0wb1jnwepudjjcr014znpedkq1mufxotzsrv9su2wxclptymrmvjy3d2r3bwj2u2zx",
-    "lab": "Anthropic",
-    "title": "Anthropic prices initial public offering",
-    "summary": "",
-    "date": "2026-11-18T08:00:00.000Z",
-    "category": "feature",
-    "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE0wb1JNWEpudjJCR014ZnpEdkQ1MUFXOTZsRV9sU2wxclptYmRMVjY3d2R3bWJ2U2ZXdlktS1lNVE45b2NrVkY4aERJOXRJVkpRdy1kd2tRek52UG8wcXUwUEQwaUlEM0p1aE9YRlRvbnkyZVJUSmFLcWhFOA?oc=5",
-    "tags": [
-      "anthropic",
-      "prices",
-      "initial",
-      "public"
-    ]
   },
   {
     "id": "cbmiz0fvx3lxtfbwnzaxcffrmxrotdduswv2zwm1nwzzuxpqvlbsoe9wnxv6yzvxuwk5emnwntlkruli",

@@ -5,8 +5,53 @@
     <link>https://ai-pulse.vercel.app</link>
     <description>Model, feature, API, and research drops from the top AI labs.</description>
     <language>en-us</language>
-    <lastBuildDate>Fri, 18 Dec 2026 11:56:01 GMT</lastBuildDate>
+    <lastBuildDate>Sat, 19 Dec 2026 11:26:36 GMT</lastBuildDate>
     <atom:link href="https://ai-pulse.vercel.app/feed.xml" rel="self" type="application/rss+xml"/>
+    <item>
+      <title>Expanding our safeguards on AI research</title>
+      <link>https://news.google.com/rss/articles/CBMicEFVX3lxTFBRdXF0N3dOZHpkY3RzWUJxaUVTdVlTVXZXMTQ2Smt4UlVaZ0VkeXQ3LVZZeFVVTHZRRXk4OGNKM2xKSDk1MUxEQ1hCU1ZWVkZHR1ZkcUo0ZW55QWUyU0VfbUN1OXdVT09MXzVXUi1NREc?oc=5</link>
+      <guid isPermaLink="false">cbmicefvx3lxtfbrdxf0n3dozhpky3rzwujxauvtdvltvxzxmtq2smt4ulvaz0vkexq3lvzzefvvthzr</guid>
+      <pubDate>Sat, 19 Dec 2026 01:45:19 GMT</pubDate>
+      <description>Source: Anthropic</description>
+      <source url="https://ai-pulse.vercel.app">Anthropic</source>
+      <category>research</category>
+    </item>
+    <item>
+      <title>Google’s 2026 year in review: Research breakthroughs for the agentic era</title>
+      <link>https://blog.google/innovation-and-ai/technology/ai/2026-google-year-in-review/</link>
+      <guid isPermaLink="false">https-blog-google-innovation-and-ai-technology-ai-2026-google-year-in-review</guid>
+      <pubDate>Fri, 18 Dec 2026 16:00:00 GMT</pubDate>
+      <description>Look back on a year of progress at Google that transformed how people work, create, and solve problems. (Source: Google DeepMind)</description>
+      <source url="https://ai-pulse.vercel.app">Google DeepMind</source>
+      <category>research</category>
+    </item>
+    <item>
+      <title>Staying in the loop: Measuring human oversight of agent-mediated AI research</title>
+      <link>https://openai.com/index/human-oversight-of-ai-research</link>
+      <guid isPermaLink="false">https-openai-com-index-human-oversight-of-ai-research</guid>
+      <pubDate>Fri, 18 Dec 2026 11:30:00 GMT</pubDate>
+      <description>OpenAI measures human oversight in AI research, tracking the decisions Codex makes when designing experiments and how often researchers can identify them. (Source: OpenAI)</description>
+      <source url="https://ai-pulse.vercel.app">OpenAI</source>
+      <category>research</category>
+    </item>
+    <item>
+      <title>How we built Intelligent UI in ChatGPT</title>
+      <link>https://openai.com/index/how-we-built-intelligent-ui</link>
+      <guid isPermaLink="false">https-openai-com-index-how-we-built-intelligent-ui</guid>
+      <pubDate>Fri, 18 Dec 2026 08:00:00 GMT</pubDate>
+      <description>Learn how OpenAI built Intelligent UI in ChatGPT using a new response format, server-side compiler, client runtime, and platform-native renderers. (Source: OpenAI)</description>
+      <source url="https://ai-pulse.vercel.app">OpenAI</source>
+      <category>feature</category>
+    </item>
+    <item>
+      <title>Introducing GPT-Live-1.2 with full-duplex video</title>
+      <link>https://openai.com/index/introducing-gpt-live-1-2</link>
+      <guid isPermaLink="false">https-openai-com-index-introducing-gpt-live-1-2</guid>
+      <pubDate>Fri, 18 Dec 2026 08:00:00 GMT</pubDate>
+      <description>GPT-Live-1.2 brings full-duplex video to ChatGPT and the OpenAI API. It can see what you share while listening and responding to you in real time. (Source: OpenAI)</description>
+      <source url="https://ai-pulse.vercel.app">OpenAI</source>
+      <category>api</category>
+    </item>
     <item>
       <title>Arabic ASR with NVIDIA Nemotron 3.5 Transcribe: Why the Prompt Language Matters</title>
       <link>https://huggingface.co/blog/nvidia/nemotron-transcribe-arabic-prompts</link>
@@ -14,6 +59,51 @@
       <pubDate>Fri, 18 Dec 2026 05:00:13 GMT</pubDate>
       <description>Source: Hugging Face</description>
       <source url="https://ai-pulse.vercel.app">Hugging Face</source>
+      <category>feature</category>
+    </item>
+    <item>
+      <title>The finest Qwen4 harness adapters: a single LoRA adapter for efficient agentic coding at every reasoning level</title>
+      <link>https://huggingface.co/blog/qwen4-harness-adapters</link>
+      <guid isPermaLink="false">https-huggingface-co-blog-qwen4-harness-adapters</guid>
+      <pubDate>Fri, 18 Dec 2026 00:00:00 GMT</pubDate>
+      <description>Source: Hugging Face</description>
+      <source url="https://ai-pulse.vercel.app">Hugging Face</source>
+      <category>model</category>
+    </item>
+    <item>
+      <title>How a small wealth firm puts ChatGPT, Codex, and dots to work</title>
+      <link>https://openai.com/business/customer-stories/abundance-wealth-counselors</link>
+      <guid isPermaLink="false">https-openai-com-business-customer-stories-abundance-wealth-counselors</guid>
+      <pubDate>Fri, 18 Dec 2026 00:00:00 GMT</pubDate>
+      <description>Abundance Wealth Counselors leverages AI to automate paperwork, build custom tools, and catch issues before they become problems. (Source: OpenAI)</description>
+      <source url="https://ai-pulse.vercel.app">OpenAI</source>
+      <category>research</category>
+    </item>
+    <item>
+      <title>Qodo reviews code 1.5x as fast with 50% fewer tokens</title>
+      <link>https://openai.com/business/customer-stories/qodo</link>
+      <guid isPermaLink="false">https-openai-com-business-customer-stories-qodo</guid>
+      <pubDate>Fri, 18 Dec 2026 00:00:00 GMT</pubDate>
+      <description>GPT-5.6 speeds up reviews and cuts token use compared with GPT-5.5, while GPT-6 raises the share of bug findings users act on by 20%. (Source: OpenAI)</description>
+      <source url="https://ai-pulse.vercel.app">OpenAI</source>
+      <category>model</category>
+    </item>
+    <item>
+      <title>Market beyond your means</title>
+      <link>https://openai.com/index/market-beyond-your-means</link>
+      <guid isPermaLink="false">https-openai-com-index-market-beyond-your-means</guid>
+      <pubDate>Fri, 18 Dec 2026 00:00:00 GMT</pubDate>
+      <description>Use ChatGPT for Marketing to turn customer research into campaign briefs, on-brand emails, ads, and videos with the new Marketing plugin. (Source: OpenAI)</description>
+      <source url="https://ai-pulse.vercel.app">OpenAI</source>
+      <category>research</category>
+    </item>
+    <item>
+      <title>From better models to faster inference with Etched</title>
+      <link>https://openai.com/index/faster-inference-with-etched</link>
+      <guid isPermaLink="false">https-openai-com-index-faster-inference-with-etched</guid>
+      <pubDate>Fri, 18 Dec 2026 00:00:00 GMT</pubDate>
+      <description>OpenAI models sped up inference on Etched chips. In 28 hours, they built and optimized a Kimi-K3 kernel to reach 97% of its estimated performance ceiling. (Source: OpenAI)</description>
+      <source url="https://ai-pulse.vercel.app">OpenAI</source>
       <category>feature</category>
     </item>
     <item>
@@ -179,15 +269,6 @@
       <category>feature</category>
     </item>
     <item>
-      <title>How Brex is testing Daybreak to speed up security reviews</title>
-      <link>https://openai.com/business/customer-stories/brex-daybreak-security-reviews</link>
-      <guid isPermaLink="false">https-openai-com-business-customer-stories-brex-daybreak-security-reviews</guid>
-      <pubDate>Wed, 16 Dec 2026 00:00:00 GMT</pubDate>
-      <description>Brex is testing Daybreak in application security. Its Head of Trust shares what engineers learned about prioritizing alerts during early reviews. (Source: OpenAI)</description>
-      <source url="https://ai-pulse.vercel.app">OpenAI</source>
-      <category>feature</category>
-    </item>
-    <item>
       <title>Lyria 4: Evolving music generation into co-production</title>
       <link>https://deepmind.google/blog/lyria-4-evolving-music-generation-into-co-production/</link>
       <guid isPermaLink="false">https-deepmind-google-blog-lyria-4-evolving-music-generation-into-co-production</guid>
@@ -195,24 +276,6 @@
       <description>Source: Google DeepMind</description>
       <source url="https://ai-pulse.vercel.app">Google DeepMind</source>
       <category>feature</category>
-    </item>
-    <item>
-      <title>The judgement bubble</title>
-      <link>https://openai.com/index/the-judgement-bubble</link>
-      <guid isPermaLink="false">https-openai-com-index-the-judgement-bubble</guid>
-      <pubDate>Tue, 15 Dec 2026 18:00:00 GMT</pubDate>
-      <description>Hemanth Asirvatham and Elliott Mokski explore why the cost of taking advice leaves room for human judgement, even with superintelligent AI. (Source: OpenAI)</description>
-      <source url="https://ai-pulse.vercel.app">OpenAI</source>
-      <category>feature</category>
-    </item>
-    <item>
-      <title>Dynamic Weird Machine Programming</title>
-      <link>https://openai.com/index/dynamic-weird-machine-programming</link>
-      <guid isPermaLink="false">https-openai-com-index-dynamic-weird-machine-programming</guid>
-      <pubDate>Tue, 15 Dec 2026 18:00:00 GMT</pubDate>
-      <description>OpenAI used GPT-6 Cyber and dynamic weird machine programming to assess an NGINX HTTP/2 vulnerability. Some flaws may be more reliably exploitable than previously thought. (Source: OpenAI)</description>
-      <source url="https://ai-pulse.vercel.app">OpenAI</source>
-      <category>model</category>
     </item>
     <item>
       <title>A more helpful creative agent in Google Flow</title>
@@ -229,15 +292,6 @@
       <guid isPermaLink="false">https-deepmind-google-blog-how-gemini-4-is-helping-scientists-accelerate-their-r</guid>
       <pubDate>Tue, 15 Dec 2026 17:53:30 GMT</pubDate>
       <description>Source: Google DeepMind</description>
-      <source url="https://ai-pulse.vercel.app">Google DeepMind</source>
-      <category>research</category>
-    </item>
-    <item>
-      <title>How Gemini 4 is helping scientists accelerate their research</title>
-      <link>https://blog.google/innovation-and-ai/models-and-research/google-deepmind/gemini-4-accelerating-science/</link>
-      <guid isPermaLink="false">https-blog-google-innovation-and-ai-models-and-research-google-deepmind-gemini-4</guid>
-      <pubDate>Tue, 15 Dec 2026 17:30:00 GMT</pubDate>
-      <description>See how Gemini 4 and Google Antigravity are accelerating discovery across quantum physics, protein biology, and scientific simulation. (Source: Google DeepMind)</description>
       <source url="https://ai-pulse.vercel.app">Google DeepMind</source>
       <category>research</category>
     </item>
@@ -269,57 +323,12 @@
       <category>feature</category>
     </item>
     <item>
-      <title>How Meesho lets AI clear low-risk pull requests</title>
-      <link>https://openai.com/business/customer-stories/meesho-code-review-codex</link>
-      <guid isPermaLink="false">https-openai-com-business-customer-stories-meesho-code-review-codex</guid>
-      <pubDate>Tue, 15 Dec 2026 08:00:00 GMT</pubDate>
-      <description>Built with GPT‑6.1 Sol and the Codex SDK, Meesho’s code review system checks for proven bugs and flags higher-risk changes for human review. (Source: OpenAI)</description>
-      <source url="https://ai-pulse.vercel.app">OpenAI</source>
-      <category>api</category>
-    </item>
-    <item>
-      <title>AI use is accelerating. So is the gap between companies.</title>
-      <link>https://openai.com/index/enterprise-ai-in-2027</link>
-      <guid isPermaLink="false">https-openai-com-index-enterprise-ai-in-2027</guid>
-      <pubDate>Tue, 15 Dec 2026 06:00:00 GMT</pubDate>
-      <description>Enterprise AI use more than doubled in 2026, and agents spread across industries. See how frontier firms work with AI and how to prepare for agentic enterprises in 2027. (Source: OpenAI)</description>
-      <source url="https://ai-pulse.vercel.app">OpenAI</source>
-      <category>feature</category>
-    </item>
-    <item>
       <title>Physical AI</title>
       <link>https://news.google.com/rss/articles/CBMiVEFVX3lxTE15U0NyR2lKS3BkMTYxaDJ0MC15Tnh3Z3R5R2ZsZUZkZWM3V1VzRkVYaVJ4Vm1WUTR6VzJYOE1rZ3o0Q2FmSW1vTXl3dHlad1hobURWdw?oc=5</link>
       <guid isPermaLink="false">cbmivefvx3lxte15u0nyr2lks3bkmtyxadj0mc15tnh3z3r5r2zszuzkzwm3v1vzrkvyavj4vm1wutr6</guid>
       <pubDate>Tue, 15 Dec 2026 02:16:33 GMT</pubDate>
       <description>Source: Anthropic</description>
       <source url="https://ai-pulse.vercel.app">Anthropic</source>
-      <category>feature</category>
-    </item>
-    <item>
-      <title>Introducing Diffusers.js: local image, video and music generation in your browser</title>
-      <link>https://huggingface.co/blog/diffusersjs</link>
-      <guid isPermaLink="false">https-huggingface-co-blog-diffusersjs</guid>
-      <pubDate>Tue, 15 Dec 2026 00:00:00 GMT</pubDate>
-      <description>Source: Hugging Face</description>
-      <source url="https://ai-pulse.vercel.app">Hugging Face</source>
-      <category>feature</category>
-    </item>
-    <item>
-      <title>OpenAI and NORAD bring more holiday magic to “NORAD Tracks Santa”</title>
-      <link>https://openai.com/index/norad-tracks-santa-2026</link>
-      <guid isPermaLink="false">https-openai-com-index-norad-tracks-santa-2026</guid>
-      <pubDate>Mon, 14 Dec 2026 20:00:00 GMT</pubDate>
-      <description>Explore three holiday activities from OpenAI and NORAD in the Holiday Workshop. Dress up an elf, design your own toy, or put your own spin on a classic holiday story. (Source: OpenAI)</description>
-      <source url="https://ai-pulse.vercel.app">OpenAI</source>
-      <category>feature</category>
-    </item>
-    <item>
-      <title>Meet Skydive</title>
-      <link>https://openai.com/index/meet-skydive</link>
-      <guid isPermaLink="false">https-openai-com-index-meet-skydive</guid>
-      <pubDate>Mon, 14 Dec 2026 18:00:00 GMT</pubDate>
-      <description>Skydive lets ChatGPT see and operate your Mac in real time. Give it typed or voice instructions and guide it while it works. (Source: OpenAI)</description>
-      <source url="https://ai-pulse.vercel.app">OpenAI</source>
       <category>feature</category>
     </item>
     <item>
@@ -435,15 +444,6 @@
       <link>https://news.google.com/rss/articles/CBMickFVX3lxTE81Wi1wa1dpMXA4ckNWXzlvQkNSUjhGdElMSTlyMzE0RU9iZGJwR3lUMjFSXy1DWldHaWhMZWsxQ2l3RzYzY001NENMalA4WS1xeVc0bUIzOTBlVG9UamNselBqT2ZSdzh1QnZUc2RJNFRTQQ?oc=5</link>
       <guid isPermaLink="false">cbmickfvx3lxte81wi1wa1dpmxa4cknwxzlvqknsujhgdelmstlymze0ru9izgjwr3lumjfsxy1dwldh</guid>
       <pubDate>Thu, 19 Nov 2026 18:08:01 GMT</pubDate>
-      <description>Source: Anthropic</description>
-      <source url="https://ai-pulse.vercel.app">Anthropic</source>
-      <category>feature</category>
-    </item>
-    <item>
-      <title>Anthropic prices initial public offering</title>
-      <link>https://news.google.com/rss/articles/CBMie0FVX3lxTE0wb1JNWEpudjJCR014ZnpEdkQ1MUFXOTZsRV9sU2wxclptYmRMVjY3d2R3bWJ2U2ZXdlktS1lNVE45b2NrVkY4aERJOXRJVkpRdy1kd2tRek52UG8wcXUwUEQwaUlEM0p1aE9YRlRvbnkyZVJUSmFLcWhFOA?oc=5</link>
-      <guid isPermaLink="false">cbmie0fvx3lxte0wb1jnwepudjjcr014znpedkq1mufxotzsrv9su2wxclptymrmvjy3d2r3bwj2u2zx</guid>
-      <pubDate>Wed, 18 Nov 2026 08:00:00 GMT</pubDate>
       <description>Source: Anthropic</description>
       <source url="https://ai-pulse.vercel.app">Anthropic</source>
       <category>feature</category>

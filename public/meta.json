@@ -1,11 +1,11 @@
 {
-  "generatedAt": "2026-12-18T11:56:01.976Z",
+  "generatedAt": "2026-12-19T11:26:36.190Z",
   "labs": {
+    "Anthropic": 10,
+    "Google DeepMind": 10,
+    "OpenAI": 10,
     "Hugging Face": 10,
     "Mistral": 10,
-    "OpenAI": 10,
-    "Google DeepMind": 10,
-    "Anthropic": 10,
     "DeepSeek": 10
   }
 }
