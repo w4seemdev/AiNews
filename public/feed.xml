@@ -5,8 +5,35 @@
     <link>https://ai-pulse.vercel.app</link>
     <description>Model, feature, API, and research drops from the top AI labs.</description>
     <language>en-us</language>
-    <lastBuildDate>Sun, 20 Dec 2026 11:34:49 GMT</lastBuildDate>
+    <lastBuildDate>Mon, 21 Dec 2026 14:07:32 GMT</lastBuildDate>
     <atom:link href="https://ai-pulse.vercel.app/feed.xml" rel="self" type="application/rss+xml"/>
+    <item>
+      <title>Introducing OpenAI Voyager</title>
+      <link>https://openai.com/index/voyager</link>
+      <guid isPermaLink="false">https-openai-com-index-voyager</guid>
+      <pubDate>Mon, 21 Dec 2026 14:00:00 GMT</pubDate>
+      <description>OpenAI Voyager is a new program giving companies and researchers access to the next major leaps in AI capabilities to solve longstanding problems and achieve previously impossible results. (Source: OpenAI)</description>
+      <source url="https://ai-pulse.vercel.app">OpenAI</source>
+      <category>research</category>
+    </item>
+    <item>
+      <title>GPT-Ada helps physicists make progress on decades-old problems</title>
+      <link>https://openai.com/index/gpt-ada-physics</link>
+      <guid isPermaLink="false">https-openai-com-index-gpt-ada-physics</guid>
+      <pubDate>Mon, 21 Dec 2026 06:00:00 GMT</pubDate>
+      <description>In two preprints, physicists describe how GPT-Ada helped them model an accelerating universe and move closer to simulating the Standard Model in real time. (Source: OpenAI)</description>
+      <source url="https://ai-pulse.vercel.app">OpenAI</source>
+      <category>feature</category>
+    </item>
+    <item>
+      <title>The next generation of game development</title>
+      <link>https://openai.com/index/next-generation-game-development</link>
+      <guid isPermaLink="false">https-openai-com-index-next-generation-game-development</guid>
+      <pubDate>Mon, 21 Dec 2026 05:44:00 GMT</pubDate>
+      <description>OpenAI used GPT-Ada to build two games in two weeks. We adapted CRITTERZ with the filmmakers and built Bite Size Town from scratch. (Source: OpenAI)</description>
+      <source url="https://ai-pulse.vercel.app">OpenAI</source>
+      <category>feature</category>
+    </item>
     <item>
       <title>Expanding our safeguards on AI research</title>
       <link>https://news.google.com/rss/articles/CBMicEFVX3lxTFBRdXF0N3dOZHpkY3RzWUJxaUVTdVlTVXZXMTQ2Smt4UlVaZ0VkeXQ3LVZZeFVVTHZRRXk4OGNKM2xKSDk1MUxEQ1hCU1ZWVkZHR1ZkcUo0ZW55QWUyU0VfbUN1OXdVT09MXzVXUi1NREc?oc=5</link>
@@ -71,15 +98,6 @@
       <category>model</category>
     </item>
     <item>
-      <title>How a small wealth firm puts ChatGPT, Codex, and dots to work</title>
-      <link>https://openai.com/business/customer-stories/abundance-wealth-counselors</link>
-      <guid isPermaLink="false">https-openai-com-business-customer-stories-abundance-wealth-counselors</guid>
-      <pubDate>Fri, 18 Dec 2026 00:00:00 GMT</pubDate>
-      <description>Abundance Wealth Counselors leverages AI to automate paperwork, build custom tools, and catch issues before they become problems. (Source: OpenAI)</description>
-      <source url="https://ai-pulse.vercel.app">OpenAI</source>
-      <category>research</category>
-    </item>
-    <item>
       <title>Qodo reviews code 1.5x as fast with 50% fewer tokens</title>
       <link>https://openai.com/business/customer-stories/qodo</link>
       <guid isPermaLink="false">https-openai-com-business-customer-stories-qodo</guid>
@@ -89,11 +107,11 @@
       <category>model</category>
     </item>
     <item>
-      <title>Market beyond your means</title>
-      <link>https://openai.com/index/market-beyond-your-means</link>
-      <guid isPermaLink="false">https-openai-com-index-market-beyond-your-means</guid>
+      <title>How a small wealth firm puts ChatGPT, Codex, and dots to work</title>
+      <link>https://openai.com/business/customer-stories/abundance-wealth-counselors</link>
+      <guid isPermaLink="false">https-openai-com-business-customer-stories-abundance-wealth-counselors</guid>
       <pubDate>Fri, 18 Dec 2026 00:00:00 GMT</pubDate>
-      <description>Use ChatGPT for Marketing to turn customer research into campaign briefs, on-brand emails, ads, and videos with the new Marketing plugin. (Source: OpenAI)</description>
+      <description>Abundance Wealth Counselors leverages AI to automate paperwork, build custom tools, and catch issues before they become problems. (Source: OpenAI)</description>
       <source url="https://ai-pulse.vercel.app">OpenAI</source>
       <category>research</category>
     </item>
@@ -105,6 +123,15 @@
       <description>OpenAI models sped up inference on Etched chips. In 28 hours, they built and optimized a Kimi-K3 kernel to reach 97% of its estimated performance ceiling. (Source: OpenAI)</description>
       <source url="https://ai-pulse.vercel.app">OpenAI</source>
       <category>feature</category>
+    </item>
+    <item>
+      <title>Market beyond your means</title>
+      <link>https://openai.com/index/market-beyond-your-means</link>
+      <guid isPermaLink="false">https-openai-com-index-market-beyond-your-means</guid>
+      <pubDate>Fri, 18 Dec 2026 00:00:00 GMT</pubDate>
+      <description>Use ChatGPT for Marketing to turn customer research into campaign briefs, on-brand emails, ads, and videos with the new Marketing plugin. (Source: OpenAI)</description>
+      <source url="https://ai-pulse.vercel.app">OpenAI</source>
+      <category>research</category>
     </item>
     <item>
       <title>Adding segmentation and text-free pointing to vLLM for Molmo 3</title>
@@ -131,15 +158,6 @@
       <pubDate>Thu, 17 Dec 2026 17:52:43 GMT</pubDate>
       <description>Source: Hugging Face</description>
       <source url="https://ai-pulse.vercel.app">Hugging Face</source>
-      <category>feature</category>
-    </item>
-    <item>
-      <title>Global post-election report</title>
-      <link>https://openai.com/index/global-post-election-report</link>
-      <guid isPermaLink="false">https-openai-com-index-global-post-election-report</guid>
-      <pubDate>Thu, 17 Dec 2026 17:00:00 GMT</pubDate>
-      <description>OpenAI reviews how ChatGPT helped voters find reliable information in 2026. The report covers efforts to curb AI misuse and protect election systems. (Source: OpenAI)</description>
-      <source url="https://ai-pulse.vercel.app">OpenAI</source>
       <category>feature</category>
     </item>
     <item>
@@ -186,15 +204,6 @@
       <description>Source: Hugging Face</description>
       <source url="https://ai-pulse.vercel.app">Hugging Face</source>
       <category>feature</category>
-    </item>
-    <item>
-      <title>PerfectTed is making AI everyone’s advantage</title>
-      <link>https://openai.com/business/customer-stories/perfectted</link>
-      <guid isPermaLink="false">https-openai-com-business-customer-stories-perfectted</guid>
-      <pubDate>Thu, 17 Dec 2026 00:00:00 GMT</pubDate>
-      <description>Discover how PerfectTed uses ChatGPT, Codex and the OpenAI API to unlock creativity, automate workflows and empower its team to scale a global matcha brand. (Source: OpenAI)</description>
-      <source url="https://ai-pulse.vercel.app">OpenAI</source>
-      <category>api</category>
     </item>
     <item>
       <title>Pushing the frontier of natural conversations with Gemini Live 1 and Gemini Live Duplex 1</title>
@@ -258,15 +267,6 @@
       <description>Source: Hugging Face</description>
       <source url="https://ai-pulse.vercel.app">Hugging Face</source>
       <category>model</category>
-    </item>
-    <item>
-      <title>How Deutsche Telekom turns conversation into connection</title>
-      <link>https://openai.com/business/customer-stories/deutsche-telekom-iaw</link>
-      <guid isPermaLink="false">https-openai-com-business-customer-stories-deutsche-telekom-iaw</guid>
-      <pubDate>Wed, 16 Dec 2026 00:00:00 GMT</pubDate>
-      <description>Discover how Deutsche Telekom uses OpenAI models and Codex to build real-time AI translation into phone calls, breaking language barriers and accelerating innovation. (Source: OpenAI)</description>
-      <source url="https://ai-pulse.vercel.app">OpenAI</source>
-      <category>feature</category>
     </item>
     <item>
       <title>Lyria 4: Evolving music generation into co-production</title>

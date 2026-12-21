@@ -1,5 +1,50 @@
 [
   {
+    "id": "https-openai-com-index-voyager",
+    "lab": "OpenAI",
+    "title": "Introducing OpenAI Voyager",
+    "summary": "OpenAI Voyager is a new program giving companies and researchers access to the next major leaps in AI capabilities to solve longstanding problems and achieve previously impossible results.",
+    "date": "2026-12-21T14:00:00.000Z",
+    "category": "research",
+    "url": "https://openai.com/index/voyager",
+    "tags": [
+      "openai",
+      "voyager",
+      "program",
+      "giving"
+    ]
+  },
+  {
+    "id": "https-openai-com-index-gpt-ada-physics",
+    "lab": "OpenAI",
+    "title": "GPT-Ada helps physicists make progress on decades-old problems",
+    "summary": "In two preprints, physicists describe how GPT-Ada helped them model an accelerating universe and move closer to simulating the Standard Model in real time.",
+    "date": "2026-12-21T06:00:00.000Z",
+    "category": "feature",
+    "url": "https://openai.com/index/gpt-ada-physics",
+    "tags": [
+      "gpt",
+      "ada",
+      "physicists",
+      "model"
+    ]
+  },
+  {
+    "id": "https-openai-com-index-next-generation-game-development",
+    "lab": "OpenAI",
+    "title": "The next generation of game development",
+    "summary": "OpenAI used GPT-Ada to build two games in two weeks. We adapted CRITTERZ with the filmmakers and built Bite Size Town from scratch.",
+    "date": "2026-12-21T05:44:00.000Z",
+    "category": "feature",
+    "url": "https://openai.com/index/next-generation-game-development",
+    "tags": [
+      "two",
+      "next",
+      "generation",
+      "game"
+    ]
+  },
+  {
     "id": "cbmicefvx3lxtfbrdxf0n3dozhpky3rzwujxauvtdvltvxzxmtq2smt4ulvaz0vkexq3lvzzefvvthzr",
     "lab": "Anthropic",
     "title": "Expanding our safeguards on AI research",
@@ -105,21 +150,6 @@
     ]
   },
   {
-    "id": "https-openai-com-business-customer-stories-abundance-wealth-counselors",
-    "lab": "OpenAI",
-    "title": "How a small wealth firm puts ChatGPT, Codex, and dots to work",
-    "summary": "Abundance Wealth Counselors leverages AI to automate paperwork, build custom tools, and catch issues before they become problems.",
-    "date": "2026-12-18T00:00:00.000Z",
-    "category": "research",
-    "url": "https://openai.com/business/customer-stories/abundance-wealth-counselors",
-    "tags": [
-      "wealth",
-      "small",
-      "firm",
-      "puts"
-    ]
-  },
-  {
     "id": "https-openai-com-business-customer-stories-qodo",
     "lab": "OpenAI",
     "title": "Qodo reviews code 1.5x as fast with 50% fewer tokens",
@@ -135,18 +165,18 @@
     ]
   },
   {
-    "id": "https-openai-com-index-market-beyond-your-means",
+    "id": "https-openai-com-business-customer-stories-abundance-wealth-counselors",
     "lab": "OpenAI",
-    "title": "Market beyond your means",
-    "summary": "Use ChatGPT for Marketing to turn customer research into campaign briefs, on-brand emails, ads, and videos with the new Marketing plugin.",
+    "title": "How a small wealth firm puts ChatGPT, Codex, and dots to work",
+    "summary": "Abundance Wealth Counselors leverages AI to automate paperwork, build custom tools, and catch issues before they become problems.",
     "date": "2026-12-18T00:00:00.000Z",
     "category": "research",
-    "url": "https://openai.com/index/market-beyond-your-means",
+    "url": "https://openai.com/business/customer-stories/abundance-wealth-counselors",
     "tags": [
-      "marketing",
-      "market",
-      "beyond",
-      "means"
+      "wealth",
+      "small",
+      "firm",
+      "puts"
     ]
   },
   {
@@ -162,6 +192,21 @@
       "inference",
       "etched",
       "better"
+    ]
+  },
+  {
+    "id": "https-openai-com-index-market-beyond-your-means",
+    "lab": "OpenAI",
+    "title": "Market beyond your means",
+    "summary": "Use ChatGPT for Marketing to turn customer research into campaign briefs, on-brand emails, ads, and videos with the new Marketing plugin.",
+    "date": "2026-12-18T00:00:00.000Z",
+    "category": "research",
+    "url": "https://openai.com/index/market-beyond-your-means",
+    "tags": [
+      "marketing",
+      "market",
+      "beyond",
+      "means"
     ]
   },
   {
@@ -206,21 +251,6 @@
       "switch",
       "augmenting",
       "frontier"
-    ]
-  },
-  {
-    "id": "https-openai-com-index-global-post-election-report",
-    "lab": "OpenAI",
-    "title": "Global post-election report",
-    "summary": "OpenAI reviews how ChatGPT helped voters find reliable information in 2026. The report covers efforts to curb AI misuse and protect election systems.",
-    "date": "2026-12-17T17:00:00.000Z",
-    "category": "feature",
-    "url": "https://openai.com/index/global-post-election-report",
-    "tags": [
-      "election",
-      "report",
-      "global",
-      "post"
     ]
   },
   {
@@ -299,21 +329,6 @@
       "learning",
       "collaborate",
       "through"
-    ]
-  },
-  {
-    "id": "https-openai-com-business-customer-stories-perfectted",
-    "lab": "OpenAI",
-    "title": "PerfectTed is making AI everyone’s advantage",
-    "summary": "Discover how PerfectTed uses ChatGPT, Codex and the OpenAI API to unlock creativity, automate workflows and empower its team to scale a global matcha brand.",
-    "date": "2026-12-17T00:00:00.000Z",
-    "category": "api",
-    "url": "https://openai.com/business/customer-stories/perfectted",
-    "tags": [
-      "perfectted",
-      "making",
-      "everyone",
-      "advantage"
     ]
   },
   {
@@ -420,21 +435,6 @@
       "faster",
       "correct",
       "everywhere"
-    ]
-  },
-  {
-    "id": "https-openai-com-business-customer-stories-deutsche-telekom-iaw",
-    "lab": "OpenAI",
-    "title": "How Deutsche Telekom turns conversation into connection",
-    "summary": "Discover how Deutsche Telekom uses OpenAI models and Codex to build real-time AI translation into phone calls, breaking language barriers and accelerating innovation.",
-    "date": "2026-12-16T00:00:00.000Z",
-    "category": "feature",
-    "url": "https://openai.com/business/customer-stories/deutsche-telekom-iaw",
-    "tags": [
-      "deutsche",
-      "telekom",
-      "turns",
-      "conversation"
     ]
   },
   {
