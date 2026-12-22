@@ -1,5 +1,80 @@
 [
   {
+    "id": "cbmibefvx3lxte9quvhfcelrsmdmzkk2y05ptdvczvywt2rls3lzelpibjvrvwhiuuo5szlzmgctr3hb",
+    "lab": "Anthropic",
+    "title": "Updating Claude’s constitution",
+    "summary": "",
+    "date": "2026-12-22T01:52:35.000Z",
+    "category": "feature",
+    "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9QUVhfcElRSmdMZkk2Y05pTDVCZVYwT2RlS3lzelpIbjVrVWhIUUo5SzlzMGctR3hBMDh5T0Y1dzFDcHNPMjdsek1XNk5IcW1GVkVSSWdNTGt0U010b1I0Skw3LWFHM2tkVXN2Nw?oc=5",
+    "tags": [
+      "updating",
+      "claude",
+      "constitution"
+    ]
+  },
+  {
+    "id": "cbmiy0fvx3lxte1snw1vuetsbmtvr2fpuk5kzupxofrvsnbinmnprhf3nmhsu2xqsxluu1k0lwtvwtva",
+    "lab": "Anthropic",
+    "title": "Piloting a speed limit on AI self-improvement",
+    "summary": "",
+    "date": "2026-12-21T23:57:16.000Z",
+    "category": "feature",
+    "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE1SNW1VUEtSbmtvR2FpUk5KZUpXOFRvSnBINmNPRHF3NmhSU2xQSXlUU1k0LWtvWTVaTnRYZ0NPUThWeHRiczRqbm5BeFl3eGNBWWpPZ3FpVmhwN2k3UFNkY281bw?oc=5",
+    "tags": [
+      "piloting",
+      "speed",
+      "limit",
+      "self"
+    ]
+  },
+  {
+    "id": "https-huggingface-co-blog-liquidai-lfm3-dflash2",
+    "lab": "Hugging Face",
+    "title": "Up to 4.5x faster LFM3 on laptops and phones with DFlash2 drafters",
+    "summary": "",
+    "date": "2026-12-21T18:12:39.000Z",
+    "category": "feature",
+    "url": "https://huggingface.co/blog/LiquidAI/lfm3-dflash2",
+    "tags": [
+      "faster",
+      "lfm3",
+      "laptops",
+      "phones"
+    ]
+  },
+  {
+    "id": "https-huggingface-co-blog-nvidia-from-prompt-to-action-agentic-control-of-microd",
+    "lab": "Hugging Face",
+    "title": "From Prompt to Action: Agentic Control of Microduck in Isaac Sim and Jetson Orin Nano",
+    "summary": "",
+    "date": "2026-12-21T17:08:49.000Z",
+    "category": "feature",
+    "url": "https://huggingface.co/blog/nvidia/from-prompt-to-action-agentic-control-of-microduck",
+    "tags": [
+      "prompt",
+      "action",
+      "agentic",
+      "control"
+    ]
+  },
+  {
+    "id": "https-blog-google-innovation-and-ai-technology-ai-google-ai-tips-2026",
+    "lab": "Google DeepMind",
+    "title": "70 of our most helpful tips and prompts of 2026",
+    "summary": "Here are 70 of Google's most helpful AI tips and prompts from 2026 for Gemini, Gemini Notebook, AI Mode in Search, Google Photos, and more.",
+    "date": "2026-12-21T16:00:00.000Z",
+    "category": "feature",
+    "url": "https://blog.google/innovation-and-ai/technology/ai/google-ai-tips-2026/",
+    "image": "https://storage.googleapis.com/gweb-uniblog-publish-prod/images/tips-2026-social-share-helpful-.max-600x600.format-webp.webp",
+    "tags": [
+      "helpful",
+      "tips",
+      "prompts",
+      "google"
+    ]
+  },
+  {
     "id": "https-openai-com-index-voyager",
     "lab": "OpenAI",
     "title": "Introducing OpenAI Voyager",
@@ -42,6 +117,36 @@
       "next",
       "generation",
       "game"
+    ]
+  },
+  {
+    "id": "https-openai-com-business-customer-stories-hebbia-gpt-6-3-astra",
+    "lab": "OpenAI",
+    "title": "Hebbia gets the right answer in 40% fewer steps with GPT-6.3",
+    "summary": "With GPT-6.3 Astra, Hebbia helps deal teams spend less time piecing together numbers and more time weighing what they mean.",
+    "date": "2026-12-21T00:00:00.000Z",
+    "category": "model",
+    "url": "https://openai.com/business/customer-stories/hebbia-gpt-6-3-astra",
+    "tags": [
+      "hebbia",
+      "gpt",
+      "time",
+      "gets"
+    ]
+  },
+  {
+    "id": "https-openai-com-index-introducing-gpt-6-2-cyber",
+    "lab": "OpenAI",
+    "title": "Introducing GPT‑6.2 Cyber and cyber-critical models in Daybreak",
+    "summary": "Meet GPT-6.2 Cyber, OpenAI’s newest cybersecurity model for vulnerability research and binary reverse engineering, with early access through Daybreak Red.",
+    "date": "2026-12-21T00:00:00.000Z",
+    "category": "research",
+    "url": "https://openai.com/index/introducing-gpt-6-2-cyber",
+    "tags": [
+      "cyber",
+      "gpt",
+      "daybreak",
+      "critical"
     ]
   },
   {
@@ -120,21 +225,6 @@
     ]
   },
   {
-    "id": "https-huggingface-co-blog-nvidia-nemotron-transcribe-arabic-prompts",
-    "lab": "Hugging Face",
-    "title": "Arabic ASR with NVIDIA Nemotron 3.5 Transcribe: Why the Prompt Language Matters",
-    "summary": "",
-    "date": "2026-12-18T05:00:13.000Z",
-    "category": "feature",
-    "url": "https://huggingface.co/blog/nvidia/nemotron-transcribe-arabic-prompts",
-    "tags": [
-      "arabic",
-      "asr",
-      "nvidia",
-      "nemotron"
-    ]
-  },
-  {
     "id": "https-huggingface-co-blog-qwen4-harness-adapters",
     "lab": "Hugging Face",
     "title": "The finest Qwen4 harness adapters: a single LoRA adapter for efficient agentic coding at every reasoning level",
@@ -147,36 +237,6 @@
       "qwen4",
       "harness",
       "adapters"
-    ]
-  },
-  {
-    "id": "https-openai-com-business-customer-stories-qodo",
-    "lab": "OpenAI",
-    "title": "Qodo reviews code 1.5x as fast with 50% fewer tokens",
-    "summary": "GPT-5.6 speeds up reviews and cuts token use compared with GPT-5.5, while GPT-6 raises the share of bug findings users act on by 20%.",
-    "date": "2026-12-18T00:00:00.000Z",
-    "category": "model",
-    "url": "https://openai.com/business/customer-stories/qodo",
-    "tags": [
-      "gpt",
-      "reviews",
-      "qodo",
-      "code"
-    ]
-  },
-  {
-    "id": "https-openai-com-business-customer-stories-abundance-wealth-counselors",
-    "lab": "OpenAI",
-    "title": "How a small wealth firm puts ChatGPT, Codex, and dots to work",
-    "summary": "Abundance Wealth Counselors leverages AI to automate paperwork, build custom tools, and catch issues before they become problems.",
-    "date": "2026-12-18T00:00:00.000Z",
-    "category": "research",
-    "url": "https://openai.com/business/customer-stories/abundance-wealth-counselors",
-    "tags": [
-      "wealth",
-      "small",
-      "firm",
-      "puts"
     ]
   },
   {
@@ -195,18 +255,18 @@
     ]
   },
   {
-    "id": "https-openai-com-index-market-beyond-your-means",
+    "id": "https-openai-com-business-customer-stories-qodo",
     "lab": "OpenAI",
-    "title": "Market beyond your means",
-    "summary": "Use ChatGPT for Marketing to turn customer research into campaign briefs, on-brand emails, ads, and videos with the new Marketing plugin.",
+    "title": "Qodo reviews code 1.5x as fast with 50% fewer tokens",
+    "summary": "GPT-5.6 speeds up reviews and cuts token use compared with GPT-5.5, while GPT-6 raises the share of bug findings users act on by 20%.",
     "date": "2026-12-18T00:00:00.000Z",
-    "category": "research",
-    "url": "https://openai.com/index/market-beyond-your-means",
+    "category": "model",
+    "url": "https://openai.com/business/customer-stories/qodo",
     "tags": [
-      "marketing",
-      "market",
-      "beyond",
-      "means"
+      "gpt",
+      "reviews",
+      "qodo",
+      "code"
     ]
   },
   {
@@ -469,21 +529,6 @@
     ]
   },
   {
-    "id": "https-deepmind-google-blog-how-gemini-4-is-helping-scientists-accelerate-their-r",
-    "lab": "Google DeepMind",
-    "title": "How Gemini 4 is helping scientists accelerate their research",
-    "summary": "",
-    "date": "2026-12-15T17:53:30.000Z",
-    "category": "research",
-    "url": "https://deepmind.google/blog/how-gemini-4-is-helping-scientists-accelerate-their-research/",
-    "tags": [
-      "gemini",
-      "helping",
-      "scientists",
-      "accelerate"
-    ]
-  },
-  {
     "id": "cbmiekfvx3lxte1brdzhb0e4x2vly1lym0rirlzpymtjv1vfevjncnrzdhlzv3aywwrjwtfsewfnwdfh",
     "lab": "Anthropic",
     "title": "Disrupting a deceptive recruitment operation",
@@ -514,21 +559,6 @@
     ]
   },
   {
-    "id": "https-huggingface-co-blog-ibm-research-rad-tfm",
-    "lab": "Hugging Face",
-    "title": "Building Robust and Domain-Adapted Tabular Foundation Models",
-    "summary": "",
-    "date": "2026-12-15T15:13:08.000Z",
-    "category": "feature",
-    "url": "https://huggingface.co/blog/ibm-research/rad-tfm",
-    "tags": [
-      "building",
-      "robust",
-      "domain",
-      "adapted"
-    ]
-  },
-  {
     "id": "cbmivefvx3lxte15u0nyr2lks3bkmtyxadj0mc15tnh3z3r5r2zszuzkzwm3v1vzrkvyavj4vm1wutr6",
     "lab": "Anthropic",
     "title": "Physical AI",
@@ -541,21 +571,6 @@
     ]
   },
   {
-    "id": "cbmiwkfvx3lxte1puwpem1levhbatwftcm0yeuxestuxujr0vhltmwlvewrlttvat2n3ykrkbdm4ywrs",
-    "lab": "DeepSeek",
-    "title": "DeepSeek-V4.1-Flash-1214: More Autonomy, Less Effort",
-    "summary": "",
-    "date": "2026-12-14T17:00:34.000Z",
-    "category": "model",
-    "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1PUWpEM1lEVHBaTWFtcm0yeUxESTUxUjR0VHltMWlVeWRlTTVaT2N3YkRkbDM4YWRSY3R6THdVT0k5d0s0eFlFTkJKVDRISmtLOUM3SHlpd3ZDdw?oc=5",
-    "tags": [
-      "deepseek",
-      "flash",
-      "autonomy",
-      "less"
-    ]
-  },
-  {
     "id": "cbmix0fvx3lxtfb0vdlonw9vbk8wtv94umxmtkpcwwlyzzhuyuh2sjlcyljragfmcdfiuflzzmx5nvi4",
     "lab": "DeepSeek",
     "title": "Computer Use",
@@ -565,6 +580,21 @@
     "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFB0VDloNW9Vbk8wTV94UmxmTkpCWWlyZzhUYUh2SjlCYlJraGFMcDFiUFlzZmx5NVI4dTRfaXF3eWdGNnVEeGU2MGJEQURtMkNMTk85aWlEcVlkMlNKNzU4?oc=5",
     "tags": [
       "computer"
+    ]
+  },
+  {
+    "id": "cbmiwkfvx3lxte1puwpem1levhbatwftcm0yeuxestuxujr0vhltmwlvewrlttvat2n3ykrkbdm4ywrs",
+    "lab": "DeepSeek",
+    "title": "DeepSeek-V4.1-Flash-1214: More Autonomy, Less Effort",
+    "summary": "",
+    "date": "2026-12-14T08:00:00.000Z",
+    "category": "model",
+    "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1PUWpEM1lEVHBaTWFtcm0yeUxESTUxUjR0VHltMWlVeWRlTTVaT2N3YkRkbDM4YWRSY3R6THdVT0k5d0s0eFlFTkJKVDRISmtLOUM3SHlpd3ZDdw?oc=5",
+    "tags": [
+      "deepseek",
+      "flash",
+      "autonomy",
+      "less"
     ]
   },
   {
@@ -628,21 +658,6 @@
     ]
   },
   {
-    "id": "cbmiykfvx3lxte10swnarzjwn1zjefdwu2nmrepputdqnwy4uw9rvvrvnfjgcfrwdgqtohryag8zreww",
-    "lab": "Mistral",
-    "title": "Keyrings and TextOrca: a diversity-preserving, distortion-free watermark and a stronger detector, served under speculative decoding",
-    "summary": "",
-    "date": "2026-12-02T08:00:00.000Z",
-    "category": "feature",
-    "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE10SWNaRzJWN1ZJeFdwU2NmREpPUTdqNWY4UW9rVVRvNFJGcFRWdGQtOHRYaG8zREwwRlVNWUZpNmxnSDVtQy1oR0ExZFp3M01WVmRHSmRCZDV4XzFPczltMGd3?oc=5",
-    "tags": [
-      "keyrings",
-      "textorca",
-      "diversity",
-      "preserving"
-    ]
-  },
-  {
     "id": "cbmiwefvx3lxte1ftflxa0ztuhatodruqzvscnu5tzlryvc1yk9gzfnnbur0zi04wtlzrhppuud1udzr",
     "lab": "Mistral",
     "title": "Content authenticity and detection tools for generative AI transparency",
@@ -670,6 +685,21 @@
       "mistral",
       "cloud",
       "zero"
+    ]
+  },
+  {
+    "id": "cbmiykfvx3lxte10swnarzjwn1zjefdwu2nmrepputdqnwy4uw9rvvrvnfjgcfrwdgqtohryag8zreww",
+    "lab": "Mistral",
+    "title": "Keyrings and TextOrca: a diversity-preserving, distortion-free watermark and a stronger detector, served under speculative decoding",
+    "summary": "",
+    "date": "2026-12-02T08:00:00.000Z",
+    "category": "feature",
+    "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE10SWNaRzJWN1ZJeFdwU2NmREpPUTdqNWY4UW9rVVRvNFJGcFRWdGQtOHRYaG8zREwwRlVNWUZpNmxnSDVtQy1oR0ExZFp3M01WVmRHSmRCZDV4XzFPczltMGd3?oc=5",
+    "tags": [
+      "keyrings",
+      "textorca",
+      "diversity",
+      "preserving"
     ]
   },
   {
@@ -701,30 +731,6 @@
       "embed",
       "aka"
     ]
-  },
-  {
-    "id": "cbmiukfvx3lxte1pmhrici1urtbsyvnznnj5uvfis1gtrjdjnwjznupdv0jxdzjvwhvuveh5dxhvcvby",
-    "lab": "Anthropic",
-    "title": "Anthropic announces closing of initial public offering",
-    "summary": "",
-    "date": "2026-11-20T08:00:00.000Z",
-    "category": "feature",
-    "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE1pMHRici1uRTBSYVNzNnJ5UVFiS1gtRjdJNWJZNUpDV0JxdzJVWHVUVEh5dXhVcVBYWXpSQWs2N1dnclY1aXJFaDhzM21OamVwQ1E?oc=5",
-    "tags": [
-      "anthropic",
-      "closing",
-      "initial",
-      "public"
-    ]
-  },
-  {
-    "id": "cbmickfvx3lxte81wi1wa1dpmxa4cknwxzlvqknsujhgdelmstlymze0ru9izgjwr3lumjfsxy1dwldh",
-    "lab": "Anthropic",
-    "title": "News",
-    "summary": "",
-    "date": "2026-11-19T18:08:01.000Z",
-    "category": "feature",
-    "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE81Wi1wa1dpMXA4ckNWXzlvQkNSUjhGdElMSTlyMzE0RU9iZGJwR3lUMjFSXy1DWldHaWhMZWsxQ2l3RzYzY001NENMalA4WS1xeVc0bUIzOTBlVG9UamNselBqT2ZSdzh1QnZUc2RJNFRTQQ?oc=5"
   },
   {
     "id": "cbmiz0fvx3lxtfbwnzaxcffrmxrotdduswv2zwm1nwzzuxpqvlbsoe9wnxv6yzvxuwk5emnwntlkruli",

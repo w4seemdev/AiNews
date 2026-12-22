@@ -5,8 +5,53 @@
     <link>https://ai-pulse.vercel.app</link>
     <description>Model, feature, API, and research drops from the top AI labs.</description>
     <language>en-us</language>
-    <lastBuildDate>Mon, 21 Dec 2026 14:07:32 GMT</lastBuildDate>
+    <lastBuildDate>Tue, 22 Dec 2026 13:25:38 GMT</lastBuildDate>
     <atom:link href="https://ai-pulse.vercel.app/feed.xml" rel="self" type="application/rss+xml"/>
+    <item>
+      <title>Updating Claude’s constitution</title>
+      <link>https://news.google.com/rss/articles/CBMibEFVX3lxTE9QUVhfcElRSmdMZkk2Y05pTDVCZVYwT2RlS3lzelpIbjVrVWhIUUo5SzlzMGctR3hBMDh5T0Y1dzFDcHNPMjdsek1XNk5IcW1GVkVSSWdNTGt0U010b1I0Skw3LWFHM2tkVXN2Nw?oc=5</link>
+      <guid isPermaLink="false">cbmibefvx3lxte9quvhfcelrsmdmzkk2y05ptdvczvywt2rls3lzelpibjvrvwhiuuo5szlzmgctr3hb</guid>
+      <pubDate>Tue, 22 Dec 2026 01:52:35 GMT</pubDate>
+      <description>Source: Anthropic</description>
+      <source url="https://ai-pulse.vercel.app">Anthropic</source>
+      <category>feature</category>
+    </item>
+    <item>
+      <title>Piloting a speed limit on AI self-improvement</title>
+      <link>https://news.google.com/rss/articles/CBMiY0FVX3lxTE1SNW1VUEtSbmtvR2FpUk5KZUpXOFRvSnBINmNPRHF3NmhSU2xQSXlUU1k0LWtvWTVaTnRYZ0NPUThWeHRiczRqbm5BeFl3eGNBWWpPZ3FpVmhwN2k3UFNkY281bw?oc=5</link>
+      <guid isPermaLink="false">cbmiy0fvx3lxte1snw1vuetsbmtvr2fpuk5kzupxofrvsnbinmnprhf3nmhsu2xqsxluu1k0lwtvwtva</guid>
+      <pubDate>Mon, 21 Dec 2026 23:57:16 GMT</pubDate>
+      <description>Source: Anthropic</description>
+      <source url="https://ai-pulse.vercel.app">Anthropic</source>
+      <category>feature</category>
+    </item>
+    <item>
+      <title>Up to 4.5x faster LFM3 on laptops and phones with DFlash2 drafters</title>
+      <link>https://huggingface.co/blog/LiquidAI/lfm3-dflash2</link>
+      <guid isPermaLink="false">https-huggingface-co-blog-liquidai-lfm3-dflash2</guid>
+      <pubDate>Mon, 21 Dec 2026 18:12:39 GMT</pubDate>
+      <description>Source: Hugging Face</description>
+      <source url="https://ai-pulse.vercel.app">Hugging Face</source>
+      <category>feature</category>
+    </item>
+    <item>
+      <title>From Prompt to Action: Agentic Control of Microduck in Isaac Sim and Jetson Orin Nano</title>
+      <link>https://huggingface.co/blog/nvidia/from-prompt-to-action-agentic-control-of-microduck</link>
+      <guid isPermaLink="false">https-huggingface-co-blog-nvidia-from-prompt-to-action-agentic-control-of-microd</guid>
+      <pubDate>Mon, 21 Dec 2026 17:08:49 GMT</pubDate>
+      <description>Source: Hugging Face</description>
+      <source url="https://ai-pulse.vercel.app">Hugging Face</source>
+      <category>feature</category>
+    </item>
+    <item>
+      <title>70 of our most helpful tips and prompts of 2026</title>
+      <link>https://blog.google/innovation-and-ai/technology/ai/google-ai-tips-2026/</link>
+      <guid isPermaLink="false">https-blog-google-innovation-and-ai-technology-ai-google-ai-tips-2026</guid>
+      <pubDate>Mon, 21 Dec 2026 16:00:00 GMT</pubDate>
+      <description>Here are 70 of Google&apos;s most helpful AI tips and prompts from 2026 for Gemini, Gemini Notebook, AI Mode in Search, Google Photos, and more. (Source: Google DeepMind)</description>
+      <source url="https://ai-pulse.vercel.app">Google DeepMind</source>
+      <category>feature</category>
+    </item>
     <item>
       <title>Introducing OpenAI Voyager</title>
       <link>https://openai.com/index/voyager</link>
@@ -33,6 +78,24 @@
       <description>OpenAI used GPT-Ada to build two games in two weeks. We adapted CRITTERZ with the filmmakers and built Bite Size Town from scratch. (Source: OpenAI)</description>
       <source url="https://ai-pulse.vercel.app">OpenAI</source>
       <category>feature</category>
+    </item>
+    <item>
+      <title>Hebbia gets the right answer in 40% fewer steps with GPT-6.3</title>
+      <link>https://openai.com/business/customer-stories/hebbia-gpt-6-3-astra</link>
+      <guid isPermaLink="false">https-openai-com-business-customer-stories-hebbia-gpt-6-3-astra</guid>
+      <pubDate>Mon, 21 Dec 2026 00:00:00 GMT</pubDate>
+      <description>With GPT-6.3 Astra, Hebbia helps deal teams spend less time piecing together numbers and more time weighing what they mean. (Source: OpenAI)</description>
+      <source url="https://ai-pulse.vercel.app">OpenAI</source>
+      <category>model</category>
+    </item>
+    <item>
+      <title>Introducing GPT‑6.2 Cyber and cyber-critical models in Daybreak</title>
+      <link>https://openai.com/index/introducing-gpt-6-2-cyber</link>
+      <guid isPermaLink="false">https-openai-com-index-introducing-gpt-6-2-cyber</guid>
+      <pubDate>Mon, 21 Dec 2026 00:00:00 GMT</pubDate>
+      <description>Meet GPT-6.2 Cyber, OpenAI’s newest cybersecurity model for vulnerability research and binary reverse engineering, with early access through Daybreak Red. (Source: OpenAI)</description>
+      <source url="https://ai-pulse.vercel.app">OpenAI</source>
+      <category>research</category>
     </item>
     <item>
       <title>Expanding our safeguards on AI research</title>
@@ -80,15 +143,6 @@
       <category>api</category>
     </item>
     <item>
-      <title>Arabic ASR with NVIDIA Nemotron 3.5 Transcribe: Why the Prompt Language Matters</title>
-      <link>https://huggingface.co/blog/nvidia/nemotron-transcribe-arabic-prompts</link>
-      <guid isPermaLink="false">https-huggingface-co-blog-nvidia-nemotron-transcribe-arabic-prompts</guid>
-      <pubDate>Fri, 18 Dec 2026 05:00:13 GMT</pubDate>
-      <description>Source: Hugging Face</description>
-      <source url="https://ai-pulse.vercel.app">Hugging Face</source>
-      <category>feature</category>
-    </item>
-    <item>
       <title>The finest Qwen4 harness adapters: a single LoRA adapter for efficient agentic coding at every reasoning level</title>
       <link>https://huggingface.co/blog/qwen4-harness-adapters</link>
       <guid isPermaLink="false">https-huggingface-co-blog-qwen4-harness-adapters</guid>
@@ -96,24 +150,6 @@
       <description>Source: Hugging Face</description>
       <source url="https://ai-pulse.vercel.app">Hugging Face</source>
       <category>model</category>
-    </item>
-    <item>
-      <title>Qodo reviews code 1.5x as fast with 50% fewer tokens</title>
-      <link>https://openai.com/business/customer-stories/qodo</link>
-      <guid isPermaLink="false">https-openai-com-business-customer-stories-qodo</guid>
-      <pubDate>Fri, 18 Dec 2026 00:00:00 GMT</pubDate>
-      <description>GPT-5.6 speeds up reviews and cuts token use compared with GPT-5.5, while GPT-6 raises the share of bug findings users act on by 20%. (Source: OpenAI)</description>
-      <source url="https://ai-pulse.vercel.app">OpenAI</source>
-      <category>model</category>
-    </item>
-    <item>
-      <title>How a small wealth firm puts ChatGPT, Codex, and dots to work</title>
-      <link>https://openai.com/business/customer-stories/abundance-wealth-counselors</link>
-      <guid isPermaLink="false">https-openai-com-business-customer-stories-abundance-wealth-counselors</guid>
-      <pubDate>Fri, 18 Dec 2026 00:00:00 GMT</pubDate>
-      <description>Abundance Wealth Counselors leverages AI to automate paperwork, build custom tools, and catch issues before they become problems. (Source: OpenAI)</description>
-      <source url="https://ai-pulse.vercel.app">OpenAI</source>
-      <category>research</category>
     </item>
     <item>
       <title>From better models to faster inference with Etched</title>
@@ -125,13 +161,13 @@
       <category>feature</category>
     </item>
     <item>
-      <title>Market beyond your means</title>
-      <link>https://openai.com/index/market-beyond-your-means</link>
-      <guid isPermaLink="false">https-openai-com-index-market-beyond-your-means</guid>
+      <title>Qodo reviews code 1.5x as fast with 50% fewer tokens</title>
+      <link>https://openai.com/business/customer-stories/qodo</link>
+      <guid isPermaLink="false">https-openai-com-business-customer-stories-qodo</guid>
       <pubDate>Fri, 18 Dec 2026 00:00:00 GMT</pubDate>
-      <description>Use ChatGPT for Marketing to turn customer research into campaign briefs, on-brand emails, ads, and videos with the new Marketing plugin. (Source: OpenAI)</description>
+      <description>GPT-5.6 speeds up reviews and cuts token use compared with GPT-5.5, while GPT-6 raises the share of bug findings users act on by 20%. (Source: OpenAI)</description>
       <source url="https://ai-pulse.vercel.app">OpenAI</source>
-      <category>research</category>
+      <category>model</category>
     </item>
     <item>
       <title>Adding segmentation and text-free pointing to vLLM for Molmo 3</title>
@@ -287,15 +323,6 @@
       <category>feature</category>
     </item>
     <item>
-      <title>How Gemini 4 is helping scientists accelerate their research</title>
-      <link>https://deepmind.google/blog/how-gemini-4-is-helping-scientists-accelerate-their-research/</link>
-      <guid isPermaLink="false">https-deepmind-google-blog-how-gemini-4-is-helping-scientists-accelerate-their-r</guid>
-      <pubDate>Tue, 15 Dec 2026 17:53:30 GMT</pubDate>
-      <description>Source: Google DeepMind</description>
-      <source url="https://ai-pulse.vercel.app">Google DeepMind</source>
-      <category>research</category>
-    </item>
-    <item>
       <title>Disrupting a deceptive recruitment operation</title>
       <link>https://news.google.com/rss/articles/CBMiekFVX3lxTE1BRDZHb0E4X2VLY1lYM0RIRlZpYmtJV1VFeVJNcnRZdHlZV3AyWWRjWTFSeWFnWDFHSFlnbENNbzFnZ2ZYTjNIUzF0am40U0hIMmJmby1JN19yb1p1b1J3aFNzYmNVLTc4T2UtLVprV0xLZ1lzQnBweVRn?oc=5</link>
       <guid isPermaLink="false">cbmiekfvx3lxte1brdzhb0e4x2vly1lym0rirlzpymtjv1vfevjncnrzdhlzv3aywwrjwtfsewfnwdfh</guid>
@@ -314,15 +341,6 @@
       <category>feature</category>
     </item>
     <item>
-      <title>Building Robust and Domain-Adapted Tabular Foundation Models</title>
-      <link>https://huggingface.co/blog/ibm-research/rad-tfm</link>
-      <guid isPermaLink="false">https-huggingface-co-blog-ibm-research-rad-tfm</guid>
-      <pubDate>Tue, 15 Dec 2026 15:13:08 GMT</pubDate>
-      <description>Source: Hugging Face</description>
-      <source url="https://ai-pulse.vercel.app">Hugging Face</source>
-      <category>feature</category>
-    </item>
-    <item>
       <title>Physical AI</title>
       <link>https://news.google.com/rss/articles/CBMiVEFVX3lxTE15U0NyR2lKS3BkMTYxaDJ0MC15Tnh3Z3R5R2ZsZUZkZWM3V1VzRkVYaVJ4Vm1WUTR6VzJYOE1rZ3o0Q2FmSW1vTXl3dHlad1hobURWdw?oc=5</link>
       <guid isPermaLink="false">cbmivefvx3lxte15u0nyr2lks3bkmtyxadj0mc15tnh3z3r5r2zszuzkzwm3v1vzrkvyavj4vm1wutr6</guid>
@@ -332,15 +350,6 @@
       <category>feature</category>
     </item>
     <item>
-      <title>DeepSeek-V4.1-Flash-1214: More Autonomy, Less Effort</title>
-      <link>https://news.google.com/rss/articles/CBMiWkFVX3lxTE1PUWpEM1lEVHBaTWFtcm0yeUxESTUxUjR0VHltMWlVeWRlTTVaT2N3YkRkbDM4YWRSY3R6THdVT0k5d0s0eFlFTkJKVDRISmtLOUM3SHlpd3ZDdw?oc=5</link>
-      <guid isPermaLink="false">cbmiwkfvx3lxte1puwpem1levhbatwftcm0yeuxestuxujr0vhltmwlvewrlttvat2n3ykrkbdm4ywrs</guid>
-      <pubDate>Mon, 14 Dec 2026 17:00:34 GMT</pubDate>
-      <description>Source: DeepSeek</description>
-      <source url="https://ai-pulse.vercel.app">DeepSeek</source>
-      <category>model</category>
-    </item>
-    <item>
       <title>Computer Use</title>
       <link>https://news.google.com/rss/articles/CBMiX0FVX3lxTFB0VDloNW9Vbk8wTV94UmxmTkpCWWlyZzhUYUh2SjlCYlJraGFMcDFiUFlzZmx5NVI4dTRfaXF3eWdGNnVEeGU2MGJEQURtMkNMTk85aWlEcVlkMlNKNzU4?oc=5</link>
       <guid isPermaLink="false">cbmix0fvx3lxtfb0vdlonw9vbk8wtv94umxmtkpcwwlyzzhuyuh2sjlcyljragfmcdfiuflzzmx5nvi4</guid>
@@ -348,6 +357,15 @@
       <description>Source: DeepSeek</description>
       <source url="https://ai-pulse.vercel.app">DeepSeek</source>
       <category>feature</category>
+    </item>
+    <item>
+      <title>DeepSeek-V4.1-Flash-1214: More Autonomy, Less Effort</title>
+      <link>https://news.google.com/rss/articles/CBMiWkFVX3lxTE1PUWpEM1lEVHBaTWFtcm0yeUxESTUxUjR0VHltMWlVeWRlTTVaT2N3YkRkbDM4YWRSY3R6THdVT0k5d0s0eFlFTkJKVDRISmtLOUM3SHlpd3ZDdw?oc=5</link>
+      <guid isPermaLink="false">cbmiwkfvx3lxte1puwpem1levhbatwftcm0yeuxestuxujr0vhltmwlvewrlttvat2n3ykrkbdm4ywrs</guid>
+      <pubDate>Mon, 14 Dec 2026 08:00:00 GMT</pubDate>
+      <description>Source: DeepSeek</description>
+      <source url="https://ai-pulse.vercel.app">DeepSeek</source>
+      <category>model</category>
     </item>
     <item>
       <title>Updating the alignment and AI R&amp;D risk assessments from our August Risk Report</title>
@@ -386,15 +404,6 @@
       <category>feature</category>
     </item>
     <item>
-      <title>Keyrings and TextOrca: a diversity-preserving, distortion-free watermark and a stronger detector, served under speculative decoding</title>
-      <link>https://news.google.com/rss/articles/CBMiYkFVX3lxTE10SWNaRzJWN1ZJeFdwU2NmREpPUTdqNWY4UW9rVVRvNFJGcFRWdGQtOHRYaG8zREwwRlVNWUZpNmxnSDVtQy1oR0ExZFp3M01WVmRHSmRCZDV4XzFPczltMGd3?oc=5</link>
-      <guid isPermaLink="false">cbmiykfvx3lxte10swnarzjwn1zjefdwu2nmrepputdqnwy4uw9rvvrvnfjgcfrwdgqtohryag8zreww</guid>
-      <pubDate>Wed, 02 Dec 2026 08:00:00 GMT</pubDate>
-      <description>Source: Mistral</description>
-      <source url="https://ai-pulse.vercel.app">Mistral</source>
-      <category>feature</category>
-    </item>
-    <item>
       <title>Content authenticity and detection tools for generative AI transparency</title>
       <link>https://news.google.com/rss/articles/CBMiWEFVX3lxTE1fTFlxa0ZTUHAtODRUQzVScnU5TzlrYVc1Yk9GZFNNbUR0Zi04WTlZRHppUUd1UDZRNjFaYkFfdjM4RTdNODZuVW8wMGJqZUVkOG5uUk5vZUE?oc=5</link>
       <guid isPermaLink="false">cbmiwefvx3lxte1ftflxa0ztuhatodruqzvscnu5tzlryvc1yk9gzfnnbur0zi04wtlzrhppuud1udzr</guid>
@@ -407,6 +416,15 @@
       <title>GLM-5.4 is now available on Mistral Cloud, on day zero.</title>
       <link>https://news.google.com/rss/articles/CBMiR0FVX3lxTE5qdHk1TFBQNWwxV0laV2xjbjBLVlNuWEZ5dEIwMTFYS2Q2QVdpcHhCWmlEd1V1NnRrSU5UbERzb05jU0RYUHZn?oc=5</link>
       <guid isPermaLink="false">cbmir0fvx3lxte5qdhk1tfbqnwwxv0lav2xjbjblvlnuwez5deiwmtfys2q2qvdpchhcwmled1v1nnrr</guid>
+      <pubDate>Wed, 02 Dec 2026 08:00:00 GMT</pubDate>
+      <description>Source: Mistral</description>
+      <source url="https://ai-pulse.vercel.app">Mistral</source>
+      <category>feature</category>
+    </item>
+    <item>
+      <title>Keyrings and TextOrca: a diversity-preserving, distortion-free watermark and a stronger detector, served under speculative decoding</title>
+      <link>https://news.google.com/rss/articles/CBMiYkFVX3lxTE10SWNaRzJWN1ZJeFdwU2NmREpPUTdqNWY4UW9rVVRvNFJGcFRWdGQtOHRYaG8zREwwRlVNWUZpNmxnSDVtQy1oR0ExZFp3M01WVmRHSmRCZDV4XzFPczltMGd3?oc=5</link>
+      <guid isPermaLink="false">cbmiykfvx3lxte10swnarzjwn1zjefdwu2nmrepputdqnwy4uw9rvvrvnfjgcfrwdgqtohryag8zreww</guid>
       <pubDate>Wed, 02 Dec 2026 08:00:00 GMT</pubDate>
       <description>Source: Mistral</description>
       <source url="https://ai-pulse.vercel.app">Mistral</source>
@@ -428,24 +446,6 @@
       <pubDate>Mon, 30 Nov 2026 08:00:00 GMT</pubDate>
       <description>Source: Mistral</description>
       <source url="https://ai-pulse.vercel.app">Mistral</source>
-      <category>feature</category>
-    </item>
-    <item>
-      <title>Anthropic announces closing of initial public offering</title>
-      <link>https://news.google.com/rss/articles/CBMiUkFVX3lxTE1pMHRici1uRTBSYVNzNnJ5UVFiS1gtRjdJNWJZNUpDV0JxdzJVWHVUVEh5dXhVcVBYWXpSQWs2N1dnclY1aXJFaDhzM21OamVwQ1E?oc=5</link>
-      <guid isPermaLink="false">cbmiukfvx3lxte1pmhrici1urtbsyvnznnj5uvfis1gtrjdjnwjznupdv0jxdzjvwhvuveh5dxhvcvby</guid>
-      <pubDate>Fri, 20 Nov 2026 08:00:00 GMT</pubDate>
-      <description>Source: Anthropic</description>
-      <source url="https://ai-pulse.vercel.app">Anthropic</source>
-      <category>feature</category>
-    </item>
-    <item>
-      <title>News</title>
-      <link>https://news.google.com/rss/articles/CBMickFVX3lxTE81Wi1wa1dpMXA4ckNWXzlvQkNSUjhGdElMSTlyMzE0RU9iZGJwR3lUMjFSXy1DWldHaWhMZWsxQ2l3RzYzY001NENMalA4WS1xeVc0bUIzOTBlVG9UamNselBqT2ZSdzh1QnZUc2RJNFRTQQ?oc=5</link>
-      <guid isPermaLink="false">cbmickfvx3lxte81wi1wa1dpmxa4cknwxzlvqknsujhgdelmstlymze0ru9izgjwr3lumjfsxy1dwldh</guid>
-      <pubDate>Thu, 19 Nov 2026 18:08:01 GMT</pubDate>
-      <description>Source: Anthropic</description>
-      <source url="https://ai-pulse.vercel.app">Anthropic</source>
       <category>feature</category>
     </item>
     <item>
