@@ -1,5 +1,66 @@
 [
   {
+    "id": "https-openai-com-index-chatgpt-financial-services-updates",
+    "lab": "OpenAI",
+    "title": "The new ChatGPT for Financial Services gets smarter with GPT-6.3 Astra",
+    "summary": "Explore the new ChatGPT for Financial Services with GPT-6.3 Astra: stronger financial reasoning, improved financial search, company screening tools, and expanded financial data.",
+    "date": "2026-12-22T19:00:00.000Z",
+    "category": "model",
+    "url": "https://openai.com/index/chatgpt-financial-services-updates",
+    "tags": [
+      "financial",
+      "chatgpt",
+      "services",
+      "gpt"
+    ]
+  },
+  {
+    "id": "cbmivefvx3lxtfbmqzbhdzvpy2zrcfnjd1bvdlngmvfer1lublnon1fvak1ns1pecf9yskwwcegtcec4",
+    "lab": "Mistral",
+    "title": "Mistral Discovery: Open Science Research Team",
+    "summary": "",
+    "date": "2026-12-22T15:34:38.000Z",
+    "category": "research",
+    "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTFBmQzBHdzVPY2ZRcFNJd1BvdlNGMVFER1lUblNoN1Fvak1NS1pEcF9YSkwwcEgtcEc4UHJSU3NkcXI5TXU0VG5Dd2xqSFF1RlVzVzdUOA?oc=5",
+    "tags": [
+      "mistral",
+      "discovery",
+      "open",
+      "science"
+    ]
+  },
+  {
+    "id": "https-deepmind-google-blog-bringing-real-time-security-oversight-to-ai-agents",
+    "lab": "Google DeepMind",
+    "title": "Bringing real-time security oversight to AI agents",
+    "summary": "An early assessment of Google DeepMind’s built-in security oversight agent.",
+    "date": "2026-12-22T14:02:46.000Z",
+    "category": "feature",
+    "url": "https://deepmind.google/blog/bringing-real-time-security-oversight-to-ai-agents/",
+    "image": "https://lh3.googleusercontent.com/ZhM8IQLqznSEvNgPz5cIS2Y8XdnM8v8VvXVpNyuyVQPm0uEnw4t1nJL6CN2Z2lkL4lRbnvCu7PaHQ789CKLIU87IINwXApI9c25vTQCgracm9nPIrw=w528-h297-n-nu-rw-lo",
+    "tags": [
+      "security",
+      "oversight",
+      "bringing",
+      "real"
+    ]
+  },
+  {
+    "id": "https-openai-com-index-openai-safety-cases-update",
+    "lab": "OpenAI",
+    "title": "An update on OpenAI’s approach to safety cases",
+    "summary": "OpenAI uses safety cases to decide when to start or pause a training run. We explain how teams assess alignment, containment, and monitoring.",
+    "date": "2026-12-22T12:00:00.000Z",
+    "category": "feature",
+    "url": "https://openai.com/index/openai-safety-cases-update",
+    "tags": [
+      "openai",
+      "safety",
+      "cases",
+      "approach"
+    ]
+  },
+  {
     "id": "cbmibefvx3lxte9quvhfcelrsmdmzkk2y05ptdvczvywt2rls3lzelpibjvrvwhiuuo5szlzmgctr3hb",
     "lab": "Anthropic",
     "title": "Updating Claude’s constitution",
@@ -11,6 +72,21 @@
       "updating",
       "claude",
       "constitution"
+    ]
+  },
+  {
+    "id": "https-openai-com-index-opening-an-openai-office-in-canada",
+    "lab": "OpenAI",
+    "title": "Opening an OpenAI Office in Canada",
+    "summary": "OpenAI is opening an office in Toronto and hiring locally. See how Canadian companies use AI to manage inventory and review financial documents.",
+    "date": "2026-12-22T00:00:00.000Z",
+    "category": "feature",
+    "url": "https://openai.com/index/opening-an-openai-office-in-canada",
+    "tags": [
+      "opening",
+      "openai",
+      "office",
+      "canada"
     ]
   },
   {
@@ -210,21 +286,6 @@
     ]
   },
   {
-    "id": "https-openai-com-index-introducing-gpt-live-1-2",
-    "lab": "OpenAI",
-    "title": "Introducing GPT-Live-1.2 with full-duplex video",
-    "summary": "GPT-Live-1.2 brings full-duplex video to ChatGPT and the OpenAI API. It can see what you share while listening and responding to you in real time.",
-    "date": "2026-12-18T08:00:00.000Z",
-    "category": "api",
-    "url": "https://openai.com/index/introducing-gpt-live-1-2",
-    "tags": [
-      "gpt",
-      "live",
-      "full",
-      "duplex"
-    ]
-  },
-  {
     "id": "https-huggingface-co-blog-qwen4-harness-adapters",
     "lab": "Hugging Face",
     "title": "The finest Qwen4 harness adapters: a single LoRA adapter for efficient agentic coding at every reasoning level",
@@ -237,36 +298,6 @@
       "qwen4",
       "harness",
       "adapters"
-    ]
-  },
-  {
-    "id": "https-openai-com-index-faster-inference-with-etched",
-    "lab": "OpenAI",
-    "title": "From better models to faster inference with Etched",
-    "summary": "OpenAI models sped up inference on Etched chips. In 28 hours, they built and optimized a Kimi-K3 kernel to reach 97% of its estimated performance ceiling.",
-    "date": "2026-12-18T00:00:00.000Z",
-    "category": "feature",
-    "url": "https://openai.com/index/faster-inference-with-etched",
-    "tags": [
-      "models",
-      "inference",
-      "etched",
-      "better"
-    ]
-  },
-  {
-    "id": "https-openai-com-business-customer-stories-qodo",
-    "lab": "OpenAI",
-    "title": "Qodo reviews code 1.5x as fast with 50% fewer tokens",
-    "summary": "GPT-5.6 speeds up reviews and cuts token use compared with GPT-5.5, while GPT-6 raises the share of bug findings users act on by 20%.",
-    "date": "2026-12-18T00:00:00.000Z",
-    "category": "model",
-    "url": "https://openai.com/business/customer-stories/qodo",
-    "tags": [
-      "gpt",
-      "reviews",
-      "qodo",
-      "code"
     ]
   },
   {
@@ -468,21 +499,6 @@
     ]
   },
   {
-    "id": "cbmid0fvx3lxte9ouvheeenqskexvfvnajbzvgfbshnebezwmzfpz2trsvrrotkztg5hbffyvfblcfy3",
-    "lab": "Anthropic",
-    "title": "Policy principles for embedding independent evaluators in frontier AI companies",
-    "summary": "",
-    "date": "2026-12-16T05:41:34.000Z",
-    "category": "feature",
-    "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE9OUVhEeENQSkExVFVNajBZVGFBSHNEbEZwMzFpZ2trSVRrOTkzTG5hbFFyVFBLcFY3UEVGWDZ4RGVoMXpBNXktQmlqelVPVzJnQ0pTbGo5SzJlWVpwTWI1eEdZektMam8wLTJKeDZCSk1OMXdaQ2k4?oc=5",
-    "tags": [
-      "policy",
-      "principles",
-      "embedding",
-      "independent"
-    ]
-  },
-  {
     "id": "https-huggingface-co-blog-tokenizers-v1-release",
     "lab": "Hugging Face",
     "title": "tokenizers v1.0.0: Faster. Correct. Everywhere.",
@@ -513,37 +529,6 @@
     ]
   },
   {
-    "id": "https-blog-google-innovation-and-ai-models-and-research-google-labs-google-flow-",
-    "lab": "Google DeepMind",
-    "title": "A more helpful creative agent in Google Flow",
-    "summary": "Google Flow agent enters experimental preview for AI Ultra, helping turn briefs into finished multi-shot videos in one workspace.",
-    "date": "2026-12-15T18:00:00.000Z",
-    "category": "feature",
-    "url": "https://blog.google/innovation-and-ai/models-and-research/google-labs/google-flow-agent-preview/",
-    "image": "https://storage.googleapis.com/gweb-uniblog-publish-prod/images/GoogleFlowAgent_BlogHero_FINAL_.max-600x600.format-webp.webp",
-    "tags": [
-      "agent",
-      "google",
-      "flow",
-      "helpful"
-    ]
-  },
-  {
-    "id": "cbmiekfvx3lxte1brdzhb0e4x2vly1lym0rirlzpymtjv1vfevjncnrzdhlzv3aywwrjwtfsewfnwdfh",
-    "lab": "Anthropic",
-    "title": "Disrupting a deceptive recruitment operation",
-    "summary": "",
-    "date": "2026-12-15T17:12:12.000Z",
-    "category": "feature",
-    "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE1BRDZHb0E4X2VLY1lYM0RIRlZpYmtJV1VFeVJNcnRZdHlZV3AyWWRjWTFSeWFnWDFHSFlnbENNbzFnZ2ZYTjNIUzF0am40U0hIMmJmby1JN19yb1p1b1J3aFNzYmNVLTc4T2UtLVprV0xLZ1lzQnBweVRn?oc=5",
-    "tags": [
-      "disrupting",
-      "deceptive",
-      "recruitment",
-      "operation"
-    ]
-  },
-  {
     "id": "https-huggingface-co-blog-multiversecomputingcai-ash-on-a-real-robot-arm",
     "lab": "Hugging Face",
     "title": "Ash drives a real robot arm from an 8 GB Jetson, with skills learned in simulation",
@@ -556,6 +541,36 @@
       "drives",
       "real",
       "robot"
+    ]
+  },
+  {
+    "id": "cbmiekfvx3lxte1brdzhb0e4x2vly1lym0rirlzpymtjv1vfevjncnrzdhlzv3aywwrjwtfsewfnwdfh",
+    "lab": "Anthropic",
+    "title": "Disrupting a deceptive recruitment operation",
+    "summary": "",
+    "date": "2026-12-15T08:00:00.000Z",
+    "category": "feature",
+    "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE1BRDZHb0E4X2VLY1lYM0RIRlZpYmtJV1VFeVJNcnRZdHlZV3AyWWRjWTFSeWFnWDFHSFlnbENNbzFnZ2ZYTjNIUzF0am40U0hIMmJmby1JN19yb1p1b1J3aFNzYmNVLTc4T2UtLVprV0xLZ1lzQnBweVRn?oc=5",
+    "tags": [
+      "disrupting",
+      "deceptive",
+      "recruitment",
+      "operation"
+    ]
+  },
+  {
+    "id": "cbmid0fvx3lxte9ouvheeenqskexvfvnajbzvgfbshnebezwmzfpz2trsvrrotkztg5hbffyvfblcfy3",
+    "lab": "Anthropic",
+    "title": "Policy principles for embedding independent evaluators in frontier AI companies",
+    "summary": "",
+    "date": "2026-12-15T08:00:00.000Z",
+    "category": "feature",
+    "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE9OUVhEeENQSkExVFVNajBZVGFBSHNEbEZwMzFpZ2trSVRrOTkzTG5hbFFyVFBLcFY3UEVGWDZ4RGVoMXpBNXktQmlqelVPVzJnQ0pTbGo5SzJlWVpwTWI1eEdZektMam8wLTJKeDZCSk1OMXdaQ2k4?oc=5",
+    "tags": [
+      "policy",
+      "principles",
+      "embedding",
+      "independent"
     ]
   },
   {
@@ -658,6 +673,21 @@
     ]
   },
   {
+    "id": "cbmiykfvx3lxte10swnarzjwn1zjefdwu2nmrepputdqnwy4uw9rvvrvnfjgcfrwdgqtohryag8zreww",
+    "lab": "Mistral",
+    "title": "Keyrings and TextOrca: a diversity-preserving, distortion-free watermark and a stronger detector, served under speculative decoding",
+    "summary": "",
+    "date": "2026-12-02T08:00:00.000Z",
+    "category": "feature",
+    "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE10SWNaRzJWN1ZJeFdwU2NmREpPUTdqNWY4UW9rVVRvNFJGcFRWdGQtOHRYaG8zREwwRlVNWUZpNmxnSDVtQy1oR0ExZFp3M01WVmRHSmRCZDV4XzFPczltMGd3?oc=5",
+    "tags": [
+      "keyrings",
+      "textorca",
+      "diversity",
+      "preserving"
+    ]
+  },
+  {
     "id": "cbmiwefvx3lxte1ftflxa0ztuhatodruqzvscnu5tzlryvc1yk9gzfnnbur0zi04wtlzrhppuud1udzr",
     "lab": "Mistral",
     "title": "Content authenticity and detection tools for generative AI transparency",
@@ -685,21 +715,6 @@
       "mistral",
       "cloud",
       "zero"
-    ]
-  },
-  {
-    "id": "cbmiykfvx3lxte10swnarzjwn1zjefdwu2nmrepputdqnwy4uw9rvvrvnfjgcfrwdgqtohryag8zreww",
-    "lab": "Mistral",
-    "title": "Keyrings and TextOrca: a diversity-preserving, distortion-free watermark and a stronger detector, served under speculative decoding",
-    "summary": "",
-    "date": "2026-12-02T08:00:00.000Z",
-    "category": "feature",
-    "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE10SWNaRzJWN1ZJeFdwU2NmREpPUTdqNWY4UW9rVVRvNFJGcFRWdGQtOHRYaG8zREwwRlVNWUZpNmxnSDVtQy1oR0ExZFp3M01WVmRHSmRCZDV4XzFPczltMGd3?oc=5",
-    "tags": [
-      "keyrings",
-      "textorca",
-      "diversity",
-      "preserving"
     ]
   },
   {
@@ -864,21 +879,6 @@
       "large",
       "chonk",
       "open"
-    ]
-  },
-  {
-    "id": "cbmieefvx3lxte5erem1nkpawtg3mvnmoustwdzocjduuffxvulfczfvu3hsrgfrugdwsunltvdjsnr0",
-    "lab": "Mistral",
-    "title": "Mistral Advances AI for Engineering with NVIDIA",
-    "summary": "",
-    "date": "2026-10-21T07:00:00.000Z",
-    "category": "feature",
-    "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE5EREM1NkpaWTg3MVNMOUstWDZOcjduUFFXVUlfczFVU3hSRGFRUGdwSUNLTVdJSnR0eWluOGJfeVJtbTM5TkgzdEZEdzhZZGxsbVdtSEVKSlAxNEFuTFNyZHRhbF81bEp2Z2h0WTQwNW5ncnJWMXhRag?oc=5",
-    "tags": [
-      "mistral",
-      "advances",
-      "engineering",
-      "nvidia"
     ]
   }
 ]
