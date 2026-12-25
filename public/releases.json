@@ -316,20 +316,6 @@
     ]
   },
   {
-    "id": "cbmiskfvx3lxte1ywdhqnkznzzbmmujmmwner25ma2lzxzvnuzb1tnpiv0fznenwnjnhdejpyuqzcdrw",
-    "lab": "Mistral",
-    "title": "Mistral 5. Nano and Flash",
-    "summary": "",
-    "date": "2026-12-17T18:27:54.000Z",
-    "category": "model",
-    "url": "https://news.google.com/rss/articles/CBMiSkFVX3lxTE1YWDhqNkZNZzBMMUJmMWNER25Ma2lZXzVnUzB1TnpIV0FZNENwNjNHdEJPYUQzcDRWS3RxRXdfWHZHVktLcjI1THZ3?oc=5",
-    "tags": [
-      "mistral",
-      "nano",
-      "flash"
-    ]
-  },
-  {
     "id": "https-huggingface-co-blog-ibm-granite-granite-switch-4-1-2",
     "lab": "Hugging Face",
     "title": "Granite Switch 4.1.2: Augmenting Frontier Models with Granite Switch",
@@ -390,6 +376,20 @@
       "tools",
       "artists",
       "taught"
+    ]
+  },
+  {
+    "id": "cbmiskfvx3lxte1ywdhqnkznzzbmmujmmwner25ma2lzxzvnuzb1tnpiv0fznenwnjnhdejpyuqzcdrw",
+    "lab": "Mistral",
+    "title": "Mistral 5. Nano and Flash",
+    "summary": "",
+    "date": "2026-12-17T08:00:00.000Z",
+    "category": "model",
+    "url": "https://news.google.com/rss/articles/CBMiSkFVX3lxTE1YWDhqNkZNZzBMMUJmMWNER25Ma2lZXzVnUzB1TnpIV0FZNENwNjNHdEJPYUQzcDRWS3RxRXdfWHZHVktLcjI1THZ3?oc=5",
+    "tags": [
+      "mistral",
+      "nano",
+      "flash"
     ]
   },
   {

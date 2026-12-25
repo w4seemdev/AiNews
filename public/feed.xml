@@ -5,7 +5,7 @@
     <link>https://ai-pulse.vercel.app</link>
     <description>Model, feature, API, and research drops from the top AI labs.</description>
     <language>en-us</language>
-    <lastBuildDate>Thu, 24 Dec 2026 13:10:43 GMT</lastBuildDate>
+    <lastBuildDate>Fri, 25 Dec 2026 12:59:39 GMT</lastBuildDate>
     <atom:link href="https://ai-pulse.vercel.app/feed.xml" rel="self" type="application/rss+xml"/>
     <item>
       <title>Animating worlds</title>
@@ -197,15 +197,6 @@
       <category>feature</category>
     </item>
     <item>
-      <title>Mistral 5. Nano and Flash</title>
-      <link>https://news.google.com/rss/articles/CBMiSkFVX3lxTE1YWDhqNkZNZzBMMUJmMWNER25Ma2lZXzVnUzB1TnpIV0FZNENwNjNHdEJPYUQzcDRWS3RxRXdfWHZHVktLcjI1THZ3?oc=5</link>
-      <guid isPermaLink="false">cbmiskfvx3lxte1ywdhqnkznzzbmmujmmwner25ma2lzxzvnuzb1tnpiv0fznenwnjnhdejpyuqzcdrw</guid>
-      <pubDate>Thu, 17 Dec 2026 18:27:54 GMT</pubDate>
-      <description>Source: Mistral</description>
-      <source url="https://ai-pulse.vercel.app">Mistral</source>
-      <category>model</category>
-    </item>
-    <item>
       <title>Granite Switch 4.1.2: Augmenting Frontier Models with Granite Switch</title>
       <link>https://huggingface.co/blog/ibm-granite/granite-switch-4-1-2</link>
       <guid isPermaLink="false">https-huggingface-co-blog-ibm-granite-granite-switch-4-1-2</guid>
@@ -240,6 +231,15 @@
       <description>Filmmakers, musicians, designers, and curators showed us what they need from creative tools. Here are 4 takeaways from 2026. (Source: Google DeepMind)</description>
       <source url="https://ai-pulse.vercel.app">Google DeepMind</source>
       <category>feature</category>
+    </item>
+    <item>
+      <title>Mistral 5. Nano and Flash</title>
+      <link>https://news.google.com/rss/articles/CBMiSkFVX3lxTE1YWDhqNkZNZzBMMUJmMWNER25Ma2lZXzVnUzB1TnpIV0FZNENwNjNHdEJPYUQzcDRWS3RxRXdfWHZHVktLcjI1THZ3?oc=5</link>
+      <guid isPermaLink="false">cbmiskfvx3lxte1ywdhqnkznzzbmmujmmwner25ma2lzxzvnuzb1tnpiv0fznenwnjnhdejpyuqzcdrw</guid>
+      <pubDate>Thu, 17 Dec 2026 08:00:00 GMT</pubDate>
+      <description>Source: Mistral</description>
+      <source url="https://ai-pulse.vercel.app">Mistral</source>
+      <category>model</category>
     </item>
     <item>
       <title>Mapping the AI Evaluation Ecosystem: Expertise, Access and Openness</title>
