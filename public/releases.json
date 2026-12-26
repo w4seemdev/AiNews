@@ -1,5 +1,18 @@
 [
   {
+    "id": "cbmivkfvx3lxte5auddcum1yzepbwu1xwmtonhriy2tnew15di1bsxhwru4wv0d5muszrw1fofrazzrq",
+    "lab": "DeepSeek",
+    "title": "Web Fetch",
+    "summary": "",
+    "date": "2026-12-25T13:42:45.000Z",
+    "category": "feature",
+    "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE5aUDdCUm1YZEpBWU1xWmtONHRIY2tneW15di1BSXhWRU4wV0d5MUszRW1fOFRaZzRQRi1uVGRtQXdWRHBwR1I4dDMtbTZmRWNmMGFwUm53?oc=5",
+    "tags": [
+      "web",
+      "fetch"
+    ]
+  },
+  {
     "id": "https-openai-com-index-animating-worlds",
     "lab": "OpenAI",
     "title": "Animating worlds",
@@ -256,20 +269,6 @@
     ]
   },
   {
-    "id": "cbmicefvx3lxtfbrdxf0n3dozhpky3rzwujxauvtdvltvxzxmtq2smt4ulvaz0vkexq3lvzzefvvthzr",
-    "lab": "Anthropic",
-    "title": "Expanding our safeguards on AI research",
-    "summary": "",
-    "date": "2026-12-19T01:45:19.000Z",
-    "category": "research",
-    "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTFBRdXF0N3dOZHpkY3RzWUJxaUVTdVlTVXZXMTQ2Smt4UlVaZ0VkeXQ3LVZZeFVVTHZRRXk4OGNKM2xKSDk1MUxEQ1hCU1ZWVkZHR1ZkcUo0ZW55QWUyU0VfbUN1OXdVT09MXzVXUi1NREc?oc=5",
-    "tags": [
-      "expanding",
-      "safeguards",
-      "research"
-    ]
-  },
-  {
     "id": "https-blog-google-innovation-and-ai-technology-ai-2026-google-year-in-review",
     "lab": "Google DeepMind",
     "title": "Google’s 2026 year in review: Research breakthroughs for the agentic era",
@@ -283,6 +282,20 @@
       "review",
       "research",
       "breakthroughs"
+    ]
+  },
+  {
+    "id": "cbmicefvx3lxtfbrdxf0n3dozhpky3rzwujxauvtdvltvxzxmtq2smt4ulvaz0vkexq3lvzzefvvthzr",
+    "lab": "Anthropic",
+    "title": "Expanding our safeguards on AI research",
+    "summary": "",
+    "date": "2026-12-18T08:00:00.000Z",
+    "category": "research",
+    "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTFBRdXF0N3dOZHpkY3RzWUJxaUVTdVlTVXZXMTQ2Smt4UlVaZ0VkeXQ3LVZZeFVVTHZRRXk4OGNKM2xKSDk1MUxEQ1hCU1ZWVkZHR1ZkcUo0ZW55QWUyU0VfbUN1OXdVT09MXzVXUi1NREc?oc=5",
+    "tags": [
+      "expanding",
+      "safeguards",
+      "research"
     ]
   },
   {
@@ -837,18 +850,6 @@
     "tags": [
       "text",
       "speech"
-    ]
-  },
-  {
-    "id": "cbmiu0fvx3lxtfbpri1yze9rtf95c09lddduefv6t05amuk4dzvva0vtbfgyvfnwcwtldjjesefsqnb1",
-    "lab": "DeepSeek",
-    "title": "OCR",
-    "summary": "",
-    "date": "2026-11-13T14:38:59.000Z",
-    "category": "feature",
-    "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTFBPRi1YZE9rTF95c09ldDdueFV6T05aMUk4dzVva0VTbFgyVFNwcWtLdjJESEFSQnB1YjkxVklEZERicDEtRmJXOUJIMmgzSFY0b0tZ?oc=5",
-    "tags": [
-      "ocr"
     ]
   },
   {

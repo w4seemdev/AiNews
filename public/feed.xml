@@ -5,8 +5,17 @@
     <link>https://ai-pulse.vercel.app</link>
     <description>Model, feature, API, and research drops from the top AI labs.</description>
     <language>en-us</language>
-    <lastBuildDate>Fri, 25 Dec 2026 12:59:39 GMT</lastBuildDate>
+    <lastBuildDate>Sat, 26 Dec 2026 12:22:01 GMT</lastBuildDate>
     <atom:link href="https://ai-pulse.vercel.app/feed.xml" rel="self" type="application/rss+xml"/>
+    <item>
+      <title>Web Fetch</title>
+      <link>https://news.google.com/rss/articles/CBMiVkFVX3lxTE5aUDdCUm1YZEpBWU1xWmtONHRIY2tneW15di1BSXhWRU4wV0d5MUszRW1fOFRaZzRQRi1uVGRtQXdWRHBwR1I4dDMtbTZmRWNmMGFwUm53?oc=5</link>
+      <guid isPermaLink="false">cbmivkfvx3lxte5auddcum1yzepbwu1xwmtonhriy2tnew15di1bsxhwru4wv0d5muszrw1fofrazzrq</guid>
+      <pubDate>Fri, 25 Dec 2026 13:42:45 GMT</pubDate>
+      <description>Source: DeepSeek</description>
+      <source url="https://ai-pulse.vercel.app">DeepSeek</source>
+      <category>feature</category>
+    </item>
     <item>
       <title>Animating worlds</title>
       <link>https://openai.com/index/animating-worlds</link>
@@ -161,21 +170,21 @@
       <category>research</category>
     </item>
     <item>
-      <title>Expanding our safeguards on AI research</title>
-      <link>https://news.google.com/rss/articles/CBMicEFVX3lxTFBRdXF0N3dOZHpkY3RzWUJxaUVTdVlTVXZXMTQ2Smt4UlVaZ0VkeXQ3LVZZeFVVTHZRRXk4OGNKM2xKSDk1MUxEQ1hCU1ZWVkZHR1ZkcUo0ZW55QWUyU0VfbUN1OXdVT09MXzVXUi1NREc?oc=5</link>
-      <guid isPermaLink="false">cbmicefvx3lxtfbrdxf0n3dozhpky3rzwujxauvtdvltvxzxmtq2smt4ulvaz0vkexq3lvzzefvvthzr</guid>
-      <pubDate>Sat, 19 Dec 2026 01:45:19 GMT</pubDate>
-      <description>Source: Anthropic</description>
-      <source url="https://ai-pulse.vercel.app">Anthropic</source>
-      <category>research</category>
-    </item>
-    <item>
       <title>Google’s 2026 year in review: Research breakthroughs for the agentic era</title>
       <link>https://blog.google/innovation-and-ai/technology/ai/2026-google-year-in-review/</link>
       <guid isPermaLink="false">https-blog-google-innovation-and-ai-technology-ai-2026-google-year-in-review</guid>
       <pubDate>Fri, 18 Dec 2026 16:00:00 GMT</pubDate>
       <description>Look back on a year of progress at Google that transformed how people work, create, and solve problems. (Source: Google DeepMind)</description>
       <source url="https://ai-pulse.vercel.app">Google DeepMind</source>
+      <category>research</category>
+    </item>
+    <item>
+      <title>Expanding our safeguards on AI research</title>
+      <link>https://news.google.com/rss/articles/CBMicEFVX3lxTFBRdXF0N3dOZHpkY3RzWUJxaUVTdVlTVXZXMTQ2Smt4UlVaZ0VkeXQ3LVZZeFVVTHZRRXk4OGNKM2xKSDk1MUxEQ1hCU1ZWVkZHR1ZkcUo0ZW55QWUyU0VfbUN1OXdVT09MXzVXUi1NREc?oc=5</link>
+      <guid isPermaLink="false">cbmicefvx3lxtfbrdxf0n3dozhpky3rzwujxauvtdvltvxzxmtq2smt4ulvaz0vkexq3lvzzefvvthzr</guid>
+      <pubDate>Fri, 18 Dec 2026 08:00:00 GMT</pubDate>
+      <description>Source: Anthropic</description>
+      <source url="https://ai-pulse.vercel.app">Anthropic</source>
       <category>research</category>
     </item>
     <item>
@@ -516,15 +525,6 @@
       <link>https://news.google.com/rss/articles/CBMiU0FVX3lxTE5LUmpMLWpvdDcxaVZZNkdoNlAxcVhTS2tLWk81TDJOZUFpemJkX3BSQ0JSYUVrUmE5bGtmcTZrMmpyQjR0SzREWlZLRVlSU3FDWnM0?oc=5</link>
       <guid isPermaLink="false">cbmiu0fvx3lxte5lumpmlwpvddcxavzznkdonlaxcvhts2tlwk81tdjozufpemjkx3bsq0jsyuvrume5</guid>
       <pubDate>Fri, 13 Nov 2026 14:39:00 GMT</pubDate>
-      <description>Source: DeepSeek</description>
-      <source url="https://ai-pulse.vercel.app">DeepSeek</source>
-      <category>feature</category>
-    </item>
-    <item>
-      <title>OCR</title>
-      <link>https://news.google.com/rss/articles/CBMiU0FVX3lxTFBPRi1YZE9rTF95c09ldDdueFV6T05aMUk4dzVva0VTbFgyVFNwcWtLdjJESEFSQnB1YjkxVklEZERicDEtRmJXOUJIMmgzSFY0b0tZ?oc=5</link>
-      <guid isPermaLink="false">cbmiu0fvx3lxtfbpri1yze9rtf95c09lddduefv6t05amuk4dzvva0vtbfgyvfnwcwtldjjesefsqnb1</guid>
-      <pubDate>Fri, 13 Nov 2026 14:38:59 GMT</pubDate>
       <description>Source: DeepSeek</description>
       <source url="https://ai-pulse.vercel.app">DeepSeek</source>
       <category>feature</category>
