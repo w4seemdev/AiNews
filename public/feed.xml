@@ -5,8 +5,17 @@
     <link>https://ai-pulse.vercel.app</link>
     <description>Model, feature, API, and research drops from the top AI labs.</description>
     <language>en-us</language>
-    <lastBuildDate>Sat, 26 Dec 2026 12:22:01 GMT</lastBuildDate>
+    <lastBuildDate>Sun, 27 Dec 2026 12:36:35 GMT</lastBuildDate>
     <atom:link href="https://ai-pulse.vercel.app/feed.xml" rel="self" type="application/rss+xml"/>
+    <item>
+      <title>Mistral Crash Dynamics (Crashtral): physics foundation model</title>
+      <link>https://news.google.com/rss/articles/CBMiW0FVX3lxTE1NczhzZS0zN1YwdGJfSXkwVGZ1bmVKWmd1c3FNOUhpYTNxVkpkVm1oY2hVaXdzdWx3TEJ1Z2NKc1Frb1RsM2xFXzdxT0VKTUdDRmVzazlVOGpVMHc?oc=5</link>
+      <guid isPermaLink="false">cbmiw0fvx3lxte1nczhzzs0zn1ywdgjfsxkwvgz1bmvkwmd1c3fnouhpytnxvkpkvm1oy2hvaxdzdwx3</guid>
+      <pubDate>Sat, 26 Dec 2026 12:23:16 GMT</pubDate>
+      <description>Source: Mistral</description>
+      <source url="https://ai-pulse.vercel.app">Mistral</source>
+      <category>model</category>
+    </item>
     <item>
       <title>Web Fetch</title>
       <link>https://news.google.com/rss/articles/CBMiVkFVX3lxTE5aUDdCUm1YZEpBWU1xWmtONHRIY2tneW15di1BSXhWRU4wV0d5MUszRW1fOFRaZzRQRi1uVGRtQXdWRHBwR1I4dDMtbTZmRWNmMGFwUm53?oc=5</link>
@@ -359,15 +368,6 @@
       <category>feature</category>
     </item>
     <item>
-      <title>Physical AI</title>
-      <link>https://news.google.com/rss/articles/CBMiVEFVX3lxTE15U0NyR2lKS3BkMTYxaDJ0MC15Tnh3Z3R5R2ZsZUZkZWM3V1VzRkVYaVJ4Vm1WUTR6VzJYOE1rZ3o0Q2FmSW1vTXl3dHlad1hobURWdw?oc=5</link>
-      <guid isPermaLink="false">cbmivefvx3lxte15u0nyr2lks3bkmtyxadj0mc15tnh3z3r5r2zszuzkzwm3v1vzrkvyavj4vm1wutr6</guid>
-      <pubDate>Tue, 15 Dec 2026 02:16:33 GMT</pubDate>
-      <description>Source: Anthropic</description>
-      <source url="https://ai-pulse.vercel.app">Anthropic</source>
-      <category>feature</category>
-    </item>
-    <item>
       <title>Computer Use</title>
       <link>https://news.google.com/rss/articles/CBMiX0FVX3lxTFB0VDloNW9Vbk8wTV94UmxmTkpCWWlyZzhUYUh2SjlCYlJraGFMcDFiUFlzZmx5NVI4dTRfaXF3eWdGNnVEeGU2MGJEQURtMkNMTk85aWlEcVlkMlNKNzU4?oc=5</link>
       <guid isPermaLink="false">cbmix0fvx3lxtfb0vdlonw9vbk8wtv94umxmtkpcwwlyzzhuyuh2sjlcyljragfmcdfiuflzzmx5nvi4</guid>
@@ -402,15 +402,6 @@
       <description>Source: Anthropic</description>
       <source url="https://ai-pulse.vercel.app">Anthropic</source>
       <category>feature</category>
-    </item>
-    <item>
-      <title>Mistral Crash Dynamics (Crashtral): physics foundation model</title>
-      <link>https://news.google.com/rss/articles/CBMiW0FVX3lxTE1NczhzZS0zN1YwdGJfSXkwVGZ1bmVKWmd1c3FNOUhpYTNxVkpkVm1oY2hVaXdzdWx3TEJ1Z2NKc1Frb1RsM2xFXzdxT0VKTUdDRmVzazlVOGpVMHc?oc=5</link>
-      <guid isPermaLink="false">cbmiw0fvx3lxte1nczhzzs0zn1ywdgjfsxkwvgz1bmvkwmd1c3fnouhpytnxvkpkvm1oy2hvaxdzdwx3</guid>
-      <pubDate>Thu, 03 Dec 2026 14:28:28 GMT</pubDate>
-      <description>Source: Mistral</description>
-      <source url="https://ai-pulse.vercel.app">Mistral</source>
-      <category>model</category>
     </item>
     <item>
       <title>Joint statement on transition to post-quantum cryptography</title>
@@ -464,6 +455,15 @@
       <pubDate>Mon, 30 Nov 2026 08:00:00 GMT</pubDate>
       <description>Source: Mistral</description>
       <source url="https://ai-pulse.vercel.app">Mistral</source>
+      <category>feature</category>
+    </item>
+    <item>
+      <title>Anthropic announces closing of initial public offering</title>
+      <link>https://news.google.com/rss/articles/CBMiUkFVX3lxTE1pMHRici1uRTBSYVNzNnJ5UVFiS1gtRjdJNWJZNUpDV0JxdzJVWHVUVEh5dXhVcVBYWXpSQWs2N1dnclY1aXJFaDhzM21OamVwQ1E?oc=5</link>
+      <guid isPermaLink="false">cbmiukfvx3lxte1pmhrici1urtbsyvnznnj5uvfis1gtrjdjnwjznupdv0jxdzjvwhvuveh5dxhvcvby</guid>
+      <pubDate>Fri, 20 Nov 2026 08:00:00 GMT</pubDate>
+      <description>Source: Anthropic</description>
+      <source url="https://ai-pulse.vercel.app">Anthropic</source>
       <category>feature</category>
     </item>
     <item>

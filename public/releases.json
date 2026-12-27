@@ -1,5 +1,20 @@
 [
   {
+    "id": "cbmiw0fvx3lxte1nczhzzs0zn1ywdgjfsxkwvgz1bmvkwmd1c3fnouhpytnxvkpkvm1oy2hvaxdzdwx3",
+    "lab": "Mistral",
+    "title": "Mistral Crash Dynamics (Crashtral): physics foundation model",
+    "summary": "",
+    "date": "2026-12-26T12:23:16.000Z",
+    "category": "model",
+    "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1NczhzZS0zN1YwdGJfSXkwVGZ1bmVKWmd1c3FNOUhpYTNxVkpkVm1oY2hVaXdzdWx3TEJ1Z2NKc1Frb1RsM2xFXzdxT0VKTUdDRmVzazlVOGpVMHc?oc=5",
+    "tags": [
+      "mistral",
+      "crash",
+      "dynamics",
+      "crashtral"
+    ]
+  },
+  {
     "id": "cbmivkfvx3lxte5auddcum1yzepbwu1xwmtonhriy2tnew15di1bsxhwru4wv0d5muszrw1fofrazzrq",
     "lab": "DeepSeek",
     "title": "Web Fetch",
@@ -587,18 +602,6 @@
     ]
   },
   {
-    "id": "cbmivefvx3lxte15u0nyr2lks3bkmtyxadj0mc15tnh3z3r5r2zszuzkzwm3v1vzrkvyavj4vm1wutr6",
-    "lab": "Anthropic",
-    "title": "Physical AI",
-    "summary": "",
-    "date": "2026-12-15T02:16:33.000Z",
-    "category": "feature",
-    "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE15U0NyR2lKS3BkMTYxaDJ0MC15Tnh3Z3R5R2ZsZUZkZWM3V1VzRkVYaVJ4Vm1WUTR6VzJYOE1rZ3o0Q2FmSW1vTXl3dHlad1hobURWdw?oc=5",
-    "tags": [
-      "physical"
-    ]
-  },
-  {
     "id": "cbmix0fvx3lxtfb0vdlonw9vbk8wtv94umxmtkpcwwlyzzhuyuh2sjlcyljragfmcdfiuflzzmx5nvi4",
     "lab": "DeepSeek",
     "title": "Computer Use",
@@ -653,21 +656,6 @@
       "statement",
       "anthropic",
       "openai"
-    ]
-  },
-  {
-    "id": "cbmiw0fvx3lxte1nczhzzs0zn1ywdgjfsxkwvgz1bmvkwmd1c3fnouhpytnxvkpkvm1oy2hvaxdzdwx3",
-    "lab": "Mistral",
-    "title": "Mistral Crash Dynamics (Crashtral): physics foundation model",
-    "summary": "",
-    "date": "2026-12-03T14:28:28.000Z",
-    "category": "model",
-    "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1NczhzZS0zN1YwdGJfSXkwVGZ1bmVKWmd1c3FNOUhpYTNxVkpkVm1oY2hVaXdzdWx3TEJ1Z2NKc1Frb1RsM2xFXzdxT0VKTUdDRmVzazlVOGpVMHc?oc=5",
-    "tags": [
-      "mistral",
-      "crash",
-      "dynamics",
-      "crashtral"
     ]
   },
   {
@@ -758,6 +746,21 @@
       "multimodal",
       "embed",
       "aka"
+    ]
+  },
+  {
+    "id": "cbmiukfvx3lxte1pmhrici1urtbsyvnznnj5uvfis1gtrjdjnwjznupdv0jxdzjvwhvuveh5dxhvcvby",
+    "lab": "Anthropic",
+    "title": "Anthropic announces closing of initial public offering",
+    "summary": "",
+    "date": "2026-11-20T08:00:00.000Z",
+    "category": "feature",
+    "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE1pMHRici1uRTBSYVNzNnJ5UVFiS1gtRjdJNWJZNUpDV0JxdzJVWHVUVEh5dXhVcVBYWXpSQWs2N1dnclY1aXJFaDhzM21OamVwQ1E?oc=5",
+    "tags": [
+      "anthropic",
+      "closing",
+      "initial",
+      "public"
     ]
   },
   {
