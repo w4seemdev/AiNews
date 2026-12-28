@@ -1,17 +1,18 @@
 [
   {
-    "id": "cbmiw0fvx3lxte1nczhzzs0zn1ywdgjfsxkwvgz1bmvkwmd1c3fnouhpytnxvkpkvm1oy2hvaxdzdwx3",
-    "lab": "Mistral",
-    "title": "Mistral Crash Dynamics (Crashtral): physics foundation model",
+    "id": "https-deepmind-google-blog-dedicated-cryptanalysis-safeguards-for-gemini",
+    "lab": "Google DeepMind",
+    "title": "Dedicated cryptanalysis safeguards for Gemini",
     "summary": "",
-    "date": "2026-12-26T12:23:16.000Z",
-    "category": "model",
-    "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1NczhzZS0zN1YwdGJfSXkwVGZ1bmVKWmd1c3FNOUhpYTNxVkpkVm1oY2hVaXdzdWx3TEJ1Z2NKc1Frb1RsM2xFXzdxT0VKTUdDRmVzazlVOGpVMHc?oc=5",
+    "date": "2026-12-27T14:50:31.000Z",
+    "category": "feature",
+    "url": "https://deepmind.google/blog/dedicated-cryptanalysis-safeguards-for-gemini/",
+    "image": "https://lh3.googleusercontent.com/_nRi1Tr2FTHrOZxsCUoUH1NBvNd4-6ph8apqgWi0tMMhOOdam5LFB5M3mCwf_mcaZg_iLcKGE79BsKkPjDstGhu0rYjLgY9AWw3sTykZ1sRMLczYPFA=w528-h297-n-nu-rw-lo",
     "tags": [
-      "mistral",
-      "crash",
-      "dynamics",
-      "crashtral"
+      "dedicated",
+      "cryptanalysis",
+      "safeguards",
+      "gemini"
     ]
   },
   {
@@ -542,21 +543,6 @@
     ]
   },
   {
-    "id": "https-deepmind-google-blog-lyria-4-evolving-music-generation-into-co-production",
-    "lab": "Google DeepMind",
-    "title": "Lyria 4: Evolving music generation into co-production",
-    "summary": "",
-    "date": "2026-12-15T18:01:30.000Z",
-    "category": "feature",
-    "url": "https://deepmind.google/blog/lyria-4-evolving-music-generation-into-co-production/",
-    "tags": [
-      "lyria",
-      "evolving",
-      "music",
-      "generation"
-    ]
-  },
-  {
     "id": "https-huggingface-co-blog-multiversecomputingcai-ash-on-a-real-robot-arm",
     "lab": "Hugging Face",
     "title": "Ash drives a real robot arm from an 8 GB Jetson, with skills learned in simulation",
@@ -656,6 +642,21 @@
       "statement",
       "anthropic",
       "openai"
+    ]
+  },
+  {
+    "id": "cbmiw0fvx3lxte1nczhzzs0zn1ywdgjfsxkwvgz1bmvkwmd1c3fnouhpytnxvkpkvm1oy2hvaxdzdwx3",
+    "lab": "Mistral",
+    "title": "Mistral Crash Dynamics (Crashtral): physics foundation model",
+    "summary": "",
+    "date": "2026-12-03T14:28:28.000Z",
+    "category": "model",
+    "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1NczhzZS0zN1YwdGJfSXkwVGZ1bmVKWmd1c3FNOUhpYTNxVkpkVm1oY2hVaXdzdWx3TEJ1Z2NKc1Frb1RsM2xFXzdxT0VKTUdDRmVzazlVOGpVMHc?oc=5",
+    "tags": [
+      "mistral",
+      "crash",
+      "dynamics",
+      "crashtral"
     ]
   },
   {

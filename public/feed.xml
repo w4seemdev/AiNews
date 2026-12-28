@@ -5,16 +5,16 @@
     <link>https://ai-pulse.vercel.app</link>
     <description>Model, feature, API, and research drops from the top AI labs.</description>
     <language>en-us</language>
-    <lastBuildDate>Sun, 27 Dec 2026 12:36:35 GMT</lastBuildDate>
+    <lastBuildDate>Mon, 28 Dec 2026 15:29:31 GMT</lastBuildDate>
     <atom:link href="https://ai-pulse.vercel.app/feed.xml" rel="self" type="application/rss+xml"/>
     <item>
-      <title>Mistral Crash Dynamics (Crashtral): physics foundation model</title>
-      <link>https://news.google.com/rss/articles/CBMiW0FVX3lxTE1NczhzZS0zN1YwdGJfSXkwVGZ1bmVKWmd1c3FNOUhpYTNxVkpkVm1oY2hVaXdzdWx3TEJ1Z2NKc1Frb1RsM2xFXzdxT0VKTUdDRmVzazlVOGpVMHc?oc=5</link>
-      <guid isPermaLink="false">cbmiw0fvx3lxte1nczhzzs0zn1ywdgjfsxkwvgz1bmvkwmd1c3fnouhpytnxvkpkvm1oy2hvaxdzdwx3</guid>
-      <pubDate>Sat, 26 Dec 2026 12:23:16 GMT</pubDate>
-      <description>Source: Mistral</description>
-      <source url="https://ai-pulse.vercel.app">Mistral</source>
-      <category>model</category>
+      <title>Dedicated cryptanalysis safeguards for Gemini</title>
+      <link>https://deepmind.google/blog/dedicated-cryptanalysis-safeguards-for-gemini/</link>
+      <guid isPermaLink="false">https-deepmind-google-blog-dedicated-cryptanalysis-safeguards-for-gemini</guid>
+      <pubDate>Sun, 27 Dec 2026 14:50:31 GMT</pubDate>
+      <description>Source: Google DeepMind</description>
+      <source url="https://ai-pulse.vercel.app">Google DeepMind</source>
+      <category>feature</category>
     </item>
     <item>
       <title>Web Fetch</title>
@@ -332,15 +332,6 @@
       <category>model</category>
     </item>
     <item>
-      <title>Lyria 4: Evolving music generation into co-production</title>
-      <link>https://deepmind.google/blog/lyria-4-evolving-music-generation-into-co-production/</link>
-      <guid isPermaLink="false">https-deepmind-google-blog-lyria-4-evolving-music-generation-into-co-production</guid>
-      <pubDate>Tue, 15 Dec 2026 18:01:30 GMT</pubDate>
-      <description>Source: Google DeepMind</description>
-      <source url="https://ai-pulse.vercel.app">Google DeepMind</source>
-      <category>feature</category>
-    </item>
-    <item>
       <title>Ash drives a real robot arm from an 8 GB Jetson, with skills learned in simulation</title>
       <link>https://huggingface.co/blog/MultiverseComputingCAI/ash-on-a-real-robot-arm</link>
       <guid isPermaLink="false">https-huggingface-co-blog-multiversecomputingcai-ash-on-a-real-robot-arm</guid>
@@ -402,6 +393,15 @@
       <description>Source: Anthropic</description>
       <source url="https://ai-pulse.vercel.app">Anthropic</source>
       <category>feature</category>
+    </item>
+    <item>
+      <title>Mistral Crash Dynamics (Crashtral): physics foundation model</title>
+      <link>https://news.google.com/rss/articles/CBMiW0FVX3lxTE1NczhzZS0zN1YwdGJfSXkwVGZ1bmVKWmd1c3FNOUhpYTNxVkpkVm1oY2hVaXdzdWx3TEJ1Z2NKc1Frb1RsM2xFXzdxT0VKTUdDRmVzazlVOGpVMHc?oc=5</link>
+      <guid isPermaLink="false">cbmiw0fvx3lxte1nczhzzs0zn1ywdgjfsxkwvgz1bmvkwmd1c3fnouhpytnxvkpkvm1oy2hvaxdzdwx3</guid>
+      <pubDate>Thu, 03 Dec 2026 14:28:28 GMT</pubDate>
+      <description>Source: Mistral</description>
+      <source url="https://ai-pulse.vercel.app">Mistral</source>
+      <category>model</category>
     </item>
     <item>
       <title>Joint statement on transition to post-quantum cryptography</title>
