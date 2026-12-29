@@ -5,8 +5,17 @@
     <link>https://ai-pulse.vercel.app</link>
     <description>Model, feature, API, and research drops from the top AI labs.</description>
     <language>en-us</language>
-    <lastBuildDate>Mon, 28 Dec 2026 15:29:31 GMT</lastBuildDate>
+    <lastBuildDate>Tue, 29 Dec 2026 14:28:55 GMT</lastBuildDate>
     <atom:link href="https://ai-pulse.vercel.app/feed.xml" rel="self" type="application/rss+xml"/>
+    <item>
+      <title>6 ways to stick to your 2027 resolutions with Search</title>
+      <link>https://blog.google/products-and-platforms/products/search/new-years-resolutions-tips-2027/</link>
+      <guid isPermaLink="false">https-blog-google-products-and-platforms-products-search-new-years-resolutions-t</guid>
+      <pubDate>Mon, 28 Dec 2026 16:00:00 GMT</pubDate>
+      <description>See how AI Mode, Search Live, Personal Intelligence and Google Flights can help you tackle New Year’s resolutions in 2027. (Source: Google DeepMind)</description>
+      <source url="https://ai-pulse.vercel.app">Google DeepMind</source>
+      <category>feature</category>
+    </item>
     <item>
       <title>Dedicated cryptanalysis safeguards for Gemini</title>
       <link>https://deepmind.google/blog/dedicated-cryptanalysis-safeguards-for-gemini/</link>
@@ -80,30 +89,12 @@
       <category>feature</category>
     </item>
     <item>
-      <title>Updating Claude’s constitution</title>
-      <link>https://news.google.com/rss/articles/CBMibEFVX3lxTE9QUVhfcElRSmdMZkk2Y05pTDVCZVYwT2RlS3lzelpIbjVrVWhIUUo5SzlzMGctR3hBMDh5T0Y1dzFDcHNPMjdsek1XNk5IcW1GVkVSSWdNTGt0U010b1I0Skw3LWFHM2tkVXN2Nw?oc=5</link>
-      <guid isPermaLink="false">cbmibefvx3lxte9quvhfcelrsmdmzkk2y05ptdvczvywt2rls3lzelpibjvrvwhiuuo5szlzmgctr3hb</guid>
-      <pubDate>Tue, 22 Dec 2026 01:52:35 GMT</pubDate>
-      <description>Source: Anthropic</description>
-      <source url="https://ai-pulse.vercel.app">Anthropic</source>
-      <category>feature</category>
-    </item>
-    <item>
       <title>Opening an OpenAI Office in Canada</title>
       <link>https://openai.com/index/opening-an-openai-office-in-canada</link>
       <guid isPermaLink="false">https-openai-com-index-opening-an-openai-office-in-canada</guid>
       <pubDate>Tue, 22 Dec 2026 00:00:00 GMT</pubDate>
       <description>OpenAI is opening an office in Toronto and hiring locally. See how Canadian companies use AI to manage inventory and review financial documents. (Source: OpenAI)</description>
       <source url="https://ai-pulse.vercel.app">OpenAI</source>
-      <category>feature</category>
-    </item>
-    <item>
-      <title>Piloting a speed limit on AI self-improvement</title>
-      <link>https://news.google.com/rss/articles/CBMiY0FVX3lxTE1SNW1VUEtSbmtvR2FpUk5KZUpXOFRvSnBINmNPRHF3NmhSU2xQSXlUU1k0LWtvWTVaTnRYZ0NPUThWeHRiczRqbm5BeFl3eGNBWWpPZ3FpVmhwN2k3UFNkY281bw?oc=5</link>
-      <guid isPermaLink="false">cbmiy0fvx3lxte1snw1vuetsbmtvr2fpuk5kzupxofrvsnbinmnprhf3nmhsu2xqsxluu1k0lwtvwtva</guid>
-      <pubDate>Mon, 21 Dec 2026 23:57:16 GMT</pubDate>
-      <description>Source: Anthropic</description>
-      <source url="https://ai-pulse.vercel.app">Anthropic</source>
       <category>feature</category>
     </item>
     <item>
@@ -141,6 +132,24 @@
       <description>OpenAI Voyager is a new program giving companies and researchers access to the next major leaps in AI capabilities to solve longstanding problems and achieve previously impossible results. (Source: OpenAI)</description>
       <source url="https://ai-pulse.vercel.app">OpenAI</source>
       <category>research</category>
+    </item>
+    <item>
+      <title>Piloting a speed limit on AI self-improvement</title>
+      <link>https://news.google.com/rss/articles/CBMiY0FVX3lxTE1SNW1VUEtSbmtvR2FpUk5KZUpXOFRvSnBINmNPRHF3NmhSU2xQSXlUU1k0LWtvWTVaTnRYZ0NPUThWeHRiczRqbm5BeFl3eGNBWWpPZ3FpVmhwN2k3UFNkY281bw?oc=5</link>
+      <guid isPermaLink="false">cbmiy0fvx3lxte1snw1vuetsbmtvr2fpuk5kzupxofrvsnbinmnprhf3nmhsu2xqsxluu1k0lwtvwtva</guid>
+      <pubDate>Mon, 21 Dec 2026 08:00:00 GMT</pubDate>
+      <description>Source: Anthropic</description>
+      <source url="https://ai-pulse.vercel.app">Anthropic</source>
+      <category>feature</category>
+    </item>
+    <item>
+      <title>Updating Claude’s constitution</title>
+      <link>https://news.google.com/rss/articles/CBMibEFVX3lxTE9QUVhfcElRSmdMZkk2Y05pTDVCZVYwT2RlS3lzelpIbjVrVWhIUUo5SzlzMGctR3hBMDh5T0Y1dzFDcHNPMjdsek1XNk5IcW1GVkVSSWdNTGt0U010b1I0Skw3LWFHM2tkVXN2Nw?oc=5</link>
+      <guid isPermaLink="false">cbmibefvx3lxte9quvhfcelrsmdmzkk2y05ptdvczvywt2rls3lzelpibjvrvwhiuuo5szlzmgctr3hb</guid>
+      <pubDate>Mon, 21 Dec 2026 08:00:00 GMT</pubDate>
+      <description>Source: Anthropic</description>
+      <source url="https://ai-pulse.vercel.app">Anthropic</source>
+      <category>feature</category>
     </item>
     <item>
       <title>GPT-Ada helps physicists make progress on decades-old problems</title>
@@ -292,15 +301,6 @@
       <guid isPermaLink="false">https-deepmind-google-blog-advancing-frontier-cyber-defense-with-gemini-titanium</guid>
       <pubDate>Wed, 16 Dec 2026 16:00:35 GMT</pubDate>
       <description>Source: Google DeepMind</description>
-      <source url="https://ai-pulse.vercel.app">Google DeepMind</source>
-      <category>feature</category>
-    </item>
-    <item>
-      <title>Advancing frontier cyber defense with Gemini Titanium</title>
-      <link>https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-titanium-frontier-cyber-defense/</link>
-      <guid isPermaLink="false">https-blog-google-innovation-and-ai-models-and-research-gemini-models-gemini-tit</guid>
-      <pubDate>Wed, 16 Dec 2026 16:00:00 GMT</pubDate>
-      <description>Gemini Titanium is our frontier cybersecurity model with state-of-the-art performance for cyber defense. (Source: Google DeepMind)</description>
       <source url="https://ai-pulse.vercel.app">Google DeepMind</source>
       <category>feature</category>
     </item>

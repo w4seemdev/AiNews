@@ -1,5 +1,21 @@
 [
   {
+    "id": "https-blog-google-products-and-platforms-products-search-new-years-resolutions-t",
+    "lab": "Google DeepMind",
+    "title": "6 ways to stick to your 2027 resolutions with Search",
+    "summary": "See how AI Mode, Search Live, Personal Intelligence and Google Flights can help you tackle New Year’s resolutions in 2027.",
+    "date": "2026-12-28T16:00:00.000Z",
+    "category": "feature",
+    "url": "https://blog.google/products-and-platforms/products/search/new-years-resolutions-tips-2027/",
+    "image": "https://storage.googleapis.com/gweb-uniblog-publish-prod/images/2027_hero.max-600x600.format-webp.webp",
+    "tags": [
+      "resolutions",
+      "search",
+      "ways",
+      "stick"
+    ]
+  },
+  {
     "id": "https-deepmind-google-blog-dedicated-cryptanalysis-safeguards-for-gemini",
     "lab": "Google DeepMind",
     "title": "Dedicated cryptanalysis safeguards for Gemini",
@@ -120,20 +136,6 @@
     ]
   },
   {
-    "id": "cbmibefvx3lxte9quvhfcelrsmdmzkk2y05ptdvczvywt2rls3lzelpibjvrvwhiuuo5szlzmgctr3hb",
-    "lab": "Anthropic",
-    "title": "Updating Claude’s constitution",
-    "summary": "",
-    "date": "2026-12-22T01:52:35.000Z",
-    "category": "feature",
-    "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9QUVhfcElRSmdMZkk2Y05pTDVCZVYwT2RlS3lzelpIbjVrVWhIUUo5SzlzMGctR3hBMDh5T0Y1dzFDcHNPMjdsek1XNk5IcW1GVkVSSWdNTGt0U010b1I0Skw3LWFHM2tkVXN2Nw?oc=5",
-    "tags": [
-      "updating",
-      "claude",
-      "constitution"
-    ]
-  },
-  {
     "id": "https-openai-com-index-opening-an-openai-office-in-canada",
     "lab": "OpenAI",
     "title": "Opening an OpenAI Office in Canada",
@@ -146,21 +148,6 @@
       "openai",
       "office",
       "canada"
-    ]
-  },
-  {
-    "id": "cbmiy0fvx3lxte1snw1vuetsbmtvr2fpuk5kzupxofrvsnbinmnprhf3nmhsu2xqsxluu1k0lwtvwtva",
-    "lab": "Anthropic",
-    "title": "Piloting a speed limit on AI self-improvement",
-    "summary": "",
-    "date": "2026-12-21T23:57:16.000Z",
-    "category": "feature",
-    "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE1SNW1VUEtSbmtvR2FpUk5KZUpXOFRvSnBINmNPRHF3NmhSU2xQSXlUU1k0LWtvWTVaTnRYZ0NPUThWeHRiczRqbm5BeFl3eGNBWWpPZ3FpVmhwN2k3UFNkY281bw?oc=5",
-    "tags": [
-      "piloting",
-      "speed",
-      "limit",
-      "self"
     ]
   },
   {
@@ -222,6 +209,35 @@
       "voyager",
       "program",
       "giving"
+    ]
+  },
+  {
+    "id": "cbmiy0fvx3lxte1snw1vuetsbmtvr2fpuk5kzupxofrvsnbinmnprhf3nmhsu2xqsxluu1k0lwtvwtva",
+    "lab": "Anthropic",
+    "title": "Piloting a speed limit on AI self-improvement",
+    "summary": "",
+    "date": "2026-12-21T08:00:00.000Z",
+    "category": "feature",
+    "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE1SNW1VUEtSbmtvR2FpUk5KZUpXOFRvSnBINmNPRHF3NmhSU2xQSXlUU1k0LWtvWTVaTnRYZ0NPUThWeHRiczRqbm5BeFl3eGNBWWpPZ3FpVmhwN2k3UFNkY281bw?oc=5",
+    "tags": [
+      "piloting",
+      "speed",
+      "limit",
+      "self"
+    ]
+  },
+  {
+    "id": "cbmibefvx3lxte9quvhfcelrsmdmzkk2y05ptdvczvywt2rls3lzelpibjvrvwhiuuo5szlzmgctr3hb",
+    "lab": "Anthropic",
+    "title": "Updating Claude’s constitution",
+    "summary": "",
+    "date": "2026-12-21T08:00:00.000Z",
+    "category": "feature",
+    "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9QUVhfcElRSmdMZkk2Y05pTDVCZVYwT2RlS3lzelpIbjVrVWhIUUo5SzlzMGctR3hBMDh5T0Y1dzFDcHNPMjdsek1XNk5IcW1GVkVSSWdNTGt0U010b1I0Skw3LWFHM2tkVXN2Nw?oc=5",
+    "tags": [
+      "updating",
+      "claude",
+      "constitution"
     ]
   },
   {
@@ -479,22 +495,6 @@
       "frontier",
       "cyber",
       "defense"
-    ]
-  },
-  {
-    "id": "https-blog-google-innovation-and-ai-models-and-research-gemini-models-gemini-tit",
-    "lab": "Google DeepMind",
-    "title": "Advancing frontier cyber defense with Gemini Titanium",
-    "summary": "Gemini Titanium is our frontier cybersecurity model with state-of-the-art performance for cyber defense.",
-    "date": "2026-12-16T16:00:00.000Z",
-    "category": "feature",
-    "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-titanium-frontier-cyber-defense/",
-    "image": "https://storage.googleapis.com/gweb-uniblog-publish-prod/images/gemini-titanium__blog-cover__16.max-600x600.format-webp.webp",
-    "tags": [
-      "frontier",
-      "cyber",
-      "defense",
-      "gemini"
     ]
   },
   {
