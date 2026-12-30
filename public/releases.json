@@ -1,5 +1,34 @@
 [
   {
+    "id": "https-blog-google-innovation-and-ai-technology-ai-google-announcements-recap-202",
+    "lab": "Google DeepMind",
+    "title": "60 of our biggest announcements in 2026",
+    "summary": "A month-by-month timeline of 60 of our top Google AI launches in 2026, including Gemini 4, Gemini Omni, Pixel 11, and more.",
+    "date": "2026-12-29T15:00:00.000Z",
+    "category": "model",
+    "url": "https://blog.google/innovation-and-ai/technology/ai/google-announcements-recap-2026/",
+    "image": "https://storage.googleapis.com/gweb-uniblog-publish-prod/images/00-hero-2026-static-no-months.max-600x600.format-webp.webp",
+    "tags": [
+      "gemini",
+      "biggest",
+      "timeline",
+      "top"
+    ]
+  },
+  {
+    "id": "https-blog-google-innovation-and-ai-technology-ai-google-ai-updates-december-202",
+    "lab": "Google DeepMind",
+    "title": "The latest AI news we announced in December 2026",
+    "summary": "Here are Google’s latest AI updates from December 2026",
+    "date": "2026-12-29T15:00:00.000Z",
+    "category": "feature",
+    "url": "https://blog.google/innovation-and-ai/technology/ai/google-ai-updates-december-2026/",
+    "image": "https://storage.googleapis.com/gweb-uniblog-publish-prod/images/dec-2026-ai-recap-hero-alt-mode.max-600x600.format-webp.webp",
+    "tags": [
+      "google"
+    ]
+  },
+  {
     "id": "https-blog-google-products-and-platforms-products-search-new-years-resolutions-t",
     "lab": "Google DeepMind",
     "title": "6 ways to stick to your 2027 resolutions with Search",
@@ -468,36 +497,6 @@
     ]
   },
   {
-    "id": "https-deepmind-google-blog-introducing-gemini-live-duplex-1-and-gemini-live-1",
-    "lab": "Google DeepMind",
-    "title": "Pushing the frontier of natural conversations with Gemini Live 1 and Gemini Live Duplex 1",
-    "summary": "",
-    "date": "2026-12-16T20:03:38.000Z",
-    "category": "feature",
-    "url": "https://deepmind.google/blog/introducing-gemini-live-duplex-1-and-gemini-live-1/",
-    "tags": [
-      "gemini",
-      "live",
-      "pushing",
-      "frontier"
-    ]
-  },
-  {
-    "id": "https-deepmind-google-blog-advancing-frontier-cyber-defense-with-gemini-titanium",
-    "lab": "Google DeepMind",
-    "title": "Advancing frontier cyber defense with Gemini Titanium",
-    "summary": "",
-    "date": "2026-12-16T16:00:35.000Z",
-    "category": "feature",
-    "url": "https://deepmind.google/blog/advancing-frontier-cyber-defense-with-gemini-titanium/",
-    "tags": [
-      "advancing",
-      "frontier",
-      "cyber",
-      "defense"
-    ]
-  },
-  {
     "id": "https-huggingface-co-blog-huggingface-hugging-face-memo-series-security",
     "lab": "Hugging Face",
     "title": "Hugging Face Memo Series",
@@ -765,19 +764,6 @@
     ]
   },
   {
-    "id": "cbmiz0fvx3lxtfbwnzaxcffrmxrotdduswv2zwm1nwzzuxpqvlbsoe9wnxv6yzvxuwk5emnwntlkruli",
-    "lab": "DeepSeek",
-    "title": "Conversation Title",
-    "summary": "",
-    "date": "2026-11-13T15:01:35.000Z",
-    "category": "feature",
-    "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFBWNzAxcFFRMXROTDduSWV2ZWM1NWZZUXpQVlBsOE9WNXV6YzVXUWk5emNWNTlkRUlicnlzdkVDdjI4UFpOWnc4eEc4TFhvS2lnRUxKSkVQMUpHbmlwSDV6a0N6dHVUU1k?oc=5",
-    "tags": [
-      "conversation",
-      "title"
-    ]
-  },
-  {
     "id": "cbmiv0fvx3lxtfbvx0nryja4tgzlvlpmbjzbq2fkqjlnmmx4zujuahdjmmtnqtrvnfjstldmbutrbux1",
     "lab": "DeepSeek",
     "title": "Model Content Safety",
@@ -789,6 +775,19 @@
       "model",
       "content",
       "safety"
+    ]
+  },
+  {
+    "id": "cbmiz0fvx3lxtfbwnzaxcffrmxrotdduswv2zwm1nwzzuxpqvlbsoe9wnxv6yzvxuwk5emnwntlkruli",
+    "lab": "DeepSeek",
+    "title": "Conversation Title",
+    "summary": "",
+    "date": "2026-11-13T15:01:35.000Z",
+    "category": "feature",
+    "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFBWNzAxcFFRMXROTDduSWV2ZWM1NWZZUXpQVlBsOE9WNXV6YzVXUWk5emNWNTlkRUlicnlzdkVDdjI4UFpOWnc4eEc4TFhvS2lnRUxKSkVQMUpHbmlwSDV6a0N6dHVUU1k?oc=5",
+    "tags": [
+      "conversation",
+      "title"
     ]
   },
   {

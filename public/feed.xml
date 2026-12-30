@@ -5,8 +5,26 @@
     <link>https://ai-pulse.vercel.app</link>
     <description>Model, feature, API, and research drops from the top AI labs.</description>
     <language>en-us</language>
-    <lastBuildDate>Tue, 29 Dec 2026 14:28:55 GMT</lastBuildDate>
+    <lastBuildDate>Wed, 30 Dec 2026 13:37:06 GMT</lastBuildDate>
     <atom:link href="https://ai-pulse.vercel.app/feed.xml" rel="self" type="application/rss+xml"/>
+    <item>
+      <title>60 of our biggest announcements in 2026</title>
+      <link>https://blog.google/innovation-and-ai/technology/ai/google-announcements-recap-2026/</link>
+      <guid isPermaLink="false">https-blog-google-innovation-and-ai-technology-ai-google-announcements-recap-202</guid>
+      <pubDate>Tue, 29 Dec 2026 15:00:00 GMT</pubDate>
+      <description>A month-by-month timeline of 60 of our top Google AI launches in 2026, including Gemini 4, Gemini Omni, Pixel 11, and more. (Source: Google DeepMind)</description>
+      <source url="https://ai-pulse.vercel.app">Google DeepMind</source>
+      <category>model</category>
+    </item>
+    <item>
+      <title>The latest AI news we announced in December 2026</title>
+      <link>https://blog.google/innovation-and-ai/technology/ai/google-ai-updates-december-2026/</link>
+      <guid isPermaLink="false">https-blog-google-innovation-and-ai-technology-ai-google-ai-updates-december-202</guid>
+      <pubDate>Tue, 29 Dec 2026 15:00:00 GMT</pubDate>
+      <description>Here are Google’s latest AI updates from December 2026 (Source: Google DeepMind)</description>
+      <source url="https://ai-pulse.vercel.app">Google DeepMind</source>
+      <category>feature</category>
+    </item>
     <item>
       <title>6 ways to stick to your 2027 resolutions with Search</title>
       <link>https://blog.google/products-and-platforms/products/search/new-years-resolutions-tips-2027/</link>
@@ -287,24 +305,6 @@
       <category>feature</category>
     </item>
     <item>
-      <title>Pushing the frontier of natural conversations with Gemini Live 1 and Gemini Live Duplex 1</title>
-      <link>https://deepmind.google/blog/introducing-gemini-live-duplex-1-and-gemini-live-1/</link>
-      <guid isPermaLink="false">https-deepmind-google-blog-introducing-gemini-live-duplex-1-and-gemini-live-1</guid>
-      <pubDate>Wed, 16 Dec 2026 20:03:38 GMT</pubDate>
-      <description>Source: Google DeepMind</description>
-      <source url="https://ai-pulse.vercel.app">Google DeepMind</source>
-      <category>feature</category>
-    </item>
-    <item>
-      <title>Advancing frontier cyber defense with Gemini Titanium</title>
-      <link>https://deepmind.google/blog/advancing-frontier-cyber-defense-with-gemini-titanium/</link>
-      <guid isPermaLink="false">https-deepmind-google-blog-advancing-frontier-cyber-defense-with-gemini-titanium</guid>
-      <pubDate>Wed, 16 Dec 2026 16:00:35 GMT</pubDate>
-      <description>Source: Google DeepMind</description>
-      <source url="https://ai-pulse.vercel.app">Google DeepMind</source>
-      <category>feature</category>
-    </item>
-    <item>
       <title>Hugging Face Memo Series</title>
       <link>https://huggingface.co/blog/huggingface/hugging-face-memo-series-security</link>
       <guid isPermaLink="false">https-huggingface-co-blog-huggingface-hugging-face-memo-series-security</guid>
@@ -467,18 +467,18 @@
       <category>feature</category>
     </item>
     <item>
-      <title>Conversation Title</title>
-      <link>https://news.google.com/rss/articles/CBMiZ0FVX3lxTFBWNzAxcFFRMXROTDduSWV2ZWM1NWZZUXpQVlBsOE9WNXV6YzVXUWk5emNWNTlkRUlicnlzdkVDdjI4UFpOWnc4eEc4TFhvS2lnRUxKSkVQMUpHbmlwSDV6a0N6dHVUU1k?oc=5</link>
-      <guid isPermaLink="false">cbmiz0fvx3lxtfbwnzaxcffrmxrotdduswv2zwm1nwzzuxpqvlbsoe9wnxv6yzvxuwk5emnwntlkruli</guid>
+      <title>Model Content Safety</title>
+      <link>https://news.google.com/rss/articles/CBMiV0FVX3lxTFBvX0NrYjA4TGZlVlpMbjZBQ2FKQjlNMmx4ZUJuaHdJMmtNQTRVNFJSTldMbUtrbUx1eVJVb1NtSWxfLUNvM2RLSkoyeDRocm82ZW5fWHM3bw?oc=5</link>
+      <guid isPermaLink="false">cbmiv0fvx3lxtfbvx0nryja4tgzlvlpmbjzbq2fkqjlnmmx4zujuahdjmmtnqtrvnfjstldmbutrbux1</guid>
       <pubDate>Fri, 13 Nov 2026 15:01:35 GMT</pubDate>
       <description>Source: DeepSeek</description>
       <source url="https://ai-pulse.vercel.app">DeepSeek</source>
       <category>feature</category>
     </item>
     <item>
-      <title>Model Content Safety</title>
-      <link>https://news.google.com/rss/articles/CBMiV0FVX3lxTFBvX0NrYjA4TGZlVlpMbjZBQ2FKQjlNMmx4ZUJuaHdJMmtNQTRVNFJSTldMbUtrbUx1eVJVb1NtSWxfLUNvM2RLSkoyeDRocm82ZW5fWHM3bw?oc=5</link>
-      <guid isPermaLink="false">cbmiv0fvx3lxtfbvx0nryja4tgzlvlpmbjzbq2fkqjlnmmx4zujuahdjmmtnqtrvnfjstldmbutrbux1</guid>
+      <title>Conversation Title</title>
+      <link>https://news.google.com/rss/articles/CBMiZ0FVX3lxTFBWNzAxcFFRMXROTDduSWV2ZWM1NWZZUXpQVlBsOE9WNXV6YzVXUWk5emNWNTlkRUlicnlzdkVDdjI4UFpOWnc4eEc4TFhvS2lnRUxKSkVQMUpHbmlwSDV6a0N6dHVUU1k?oc=5</link>
+      <guid isPermaLink="false">cbmiz0fvx3lxtfbwnzaxcffrmxrotdduswv2zwm1nwzzuxpqvlbsoe9wnxv6yzvxuwk5emnwntlkruli</guid>
       <pubDate>Fri, 13 Nov 2026 15:01:35 GMT</pubDate>
       <description>Source: DeepSeek</description>
       <source url="https://ai-pulse.vercel.app">DeepSeek</source>
