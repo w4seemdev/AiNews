@@ -5,7 +5,7 @@
     <link>https://ai-pulse.vercel.app</link>
     <description>Model, feature, API, and research drops from the top AI labs.</description>
     <language>en-us</language>
-    <lastBuildDate>Wed, 30 Dec 2026 13:37:06 GMT</lastBuildDate>
+    <lastBuildDate>Thu, 31 Dec 2026 13:50:53 GMT</lastBuildDate>
     <atom:link href="https://ai-pulse.vercel.app/feed.xml" rel="self" type="application/rss+xml"/>
     <item>
       <title>60 of our biggest announcements in 2026</title>
@@ -80,15 +80,6 @@
       <category>model</category>
     </item>
     <item>
-      <title>Mistral Discovery: Open Science Research Team</title>
-      <link>https://news.google.com/rss/articles/CBMiVEFVX3lxTFBmQzBHdzVPY2ZRcFNJd1BvdlNGMVFER1lUblNoN1Fvak1NS1pEcF9YSkwwcEgtcEc4UHJSU3NkcXI5TXU0VG5Dd2xqSFF1RlVzVzdUOA?oc=5</link>
-      <guid isPermaLink="false">cbmivefvx3lxtfbmqzbhdzvpy2zrcfnjd1bvdlngmvfer1lublnon1fvak1ns1pecf9yskwwcegtcec4</guid>
-      <pubDate>Tue, 22 Dec 2026 15:34:38 GMT</pubDate>
-      <description>Source: Mistral</description>
-      <source url="https://ai-pulse.vercel.app">Mistral</source>
-      <category>research</category>
-    </item>
-    <item>
       <title>Bringing real-time security oversight to AI agents</title>
       <link>https://deepmind.google/blog/bringing-real-time-security-oversight-to-ai-agents/</link>
       <guid isPermaLink="false">https-deepmind-google-blog-bringing-real-time-security-oversight-to-ai-agents</guid>
@@ -105,6 +96,15 @@
       <description>OpenAI uses safety cases to decide when to start or pause a training run. We explain how teams assess alignment, containment, and monitoring. (Source: OpenAI)</description>
       <source url="https://ai-pulse.vercel.app">OpenAI</source>
       <category>feature</category>
+    </item>
+    <item>
+      <title>Mistral Discovery: Open Science Research Team</title>
+      <link>https://news.google.com/rss/articles/CBMiVEFVX3lxTFBmQzBHdzVPY2ZRcFNJd1BvdlNGMVFER1lUblNoN1Fvak1NS1pEcF9YSkwwcEgtcEc4UHJSU3NkcXI5TXU0VG5Dd2xqSFF1RlVzVzdUOA?oc=5</link>
+      <guid isPermaLink="false">cbmivefvx3lxtfbmqzbhdzvpy2zrcfnjd1bvdlngmvfer1lublnon1fvak1ns1pecf9yskwwcegtcec4</guid>
+      <pubDate>Tue, 22 Dec 2026 08:00:00 GMT</pubDate>
+      <description>Source: Mistral</description>
+      <source url="https://ai-pulse.vercel.app">Mistral</source>
+      <category>research</category>
     </item>
     <item>
       <title>Opening an OpenAI Office in Canada</title>

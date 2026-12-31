@@ -119,21 +119,6 @@
     ]
   },
   {
-    "id": "cbmivefvx3lxtfbmqzbhdzvpy2zrcfnjd1bvdlngmvfer1lublnon1fvak1ns1pecf9yskwwcegtcec4",
-    "lab": "Mistral",
-    "title": "Mistral Discovery: Open Science Research Team",
-    "summary": "",
-    "date": "2026-12-22T15:34:38.000Z",
-    "category": "research",
-    "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTFBmQzBHdzVPY2ZRcFNJd1BvdlNGMVFER1lUblNoN1Fvak1NS1pEcF9YSkwwcEgtcEc4UHJSU3NkcXI5TXU0VG5Dd2xqSFF1RlVzVzdUOA?oc=5",
-    "tags": [
-      "mistral",
-      "discovery",
-      "open",
-      "science"
-    ]
-  },
-  {
     "id": "https-deepmind-google-blog-bringing-real-time-security-oversight-to-ai-agents",
     "lab": "Google DeepMind",
     "title": "Bringing real-time security oversight to AI agents",
@@ -162,6 +147,21 @@
       "safety",
       "cases",
       "approach"
+    ]
+  },
+  {
+    "id": "cbmivefvx3lxtfbmqzbhdzvpy2zrcfnjd1bvdlngmvfer1lublnon1fvak1ns1pecf9yskwwcegtcec4",
+    "lab": "Mistral",
+    "title": "Mistral Discovery: Open Science Research Team",
+    "summary": "",
+    "date": "2026-12-22T08:00:00.000Z",
+    "category": "research",
+    "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTFBmQzBHdzVPY2ZRcFNJd1BvdlNGMVFER1lUblNoN1Fvak1NS1pEcF9YSkwwcEgtcEc4UHJSU3NkcXI5TXU0VG5Dd2xqSFF1RlVzVzdUOA?oc=5",
+    "tags": [
+      "mistral",
+      "discovery",
+      "open",
+      "science"
     ]
   },
   {
