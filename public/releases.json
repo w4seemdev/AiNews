@@ -1,5 +1,35 @@
 [
   {
+    "id": "cbmiw0fvx3lxte1nczhzzs0zn1ywdgjfsxkwvgz1bmvkwmd1c3fnouhpytnxvkpkvm1oy2hvaxdzdwx3",
+    "lab": "Mistral",
+    "title": "Mistral Crash Dynamics (Crashtral): physics foundation model",
+    "summary": "",
+    "date": "2027-01-01T05:01:40.000Z",
+    "category": "model",
+    "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1NczhzZS0zN1YwdGJfSXkwVGZ1bmVKWmd1c3FNOUhpYTNxVkpkVm1oY2hVaXdzdWx3TEJ1Z2NKc1Frb1RsM2xFXzdxT0VKTUdDRmVzazlVOGpVMHc?oc=5",
+    "tags": [
+      "mistral",
+      "crash",
+      "dynamics",
+      "crashtral"
+    ]
+  },
+  {
+    "id": "https-huggingface-co-blog-agentic-resource-discovery",
+    "lab": "Hugging Face",
+    "title": "Agentic Resource Discovery 1.0 and Banyan: Connecting Agents to the World's Open Data",
+    "summary": "",
+    "date": "2026-12-30T00:00:00.000Z",
+    "category": "feature",
+    "url": "https://huggingface.co/blog/agentic-resource-discovery",
+    "tags": [
+      "agentic",
+      "resource",
+      "discovery",
+      "banyan"
+    ]
+  },
+  {
     "id": "https-blog-google-innovation-and-ai-technology-ai-google-announcements-recap-202",
     "lab": "Google DeepMind",
     "title": "60 of our biggest announcements in 2026",
@@ -542,21 +572,6 @@
     ]
   },
   {
-    "id": "https-huggingface-co-blog-multiversecomputingcai-ash-on-a-real-robot-arm",
-    "lab": "Hugging Face",
-    "title": "Ash drives a real robot arm from an 8 GB Jetson, with skills learned in simulation",
-    "summary": "",
-    "date": "2026-12-15T15:47:52.000Z",
-    "category": "feature",
-    "url": "https://huggingface.co/blog/MultiverseComputingCAI/ash-on-a-real-robot-arm",
-    "tags": [
-      "ash",
-      "drives",
-      "real",
-      "robot"
-    ]
-  },
-  {
     "id": "cbmiekfvx3lxte1brdzhb0e4x2vly1lym0rirlzpymtjv1vfevjncnrzdhlzv3aywwrjwtfsewfnwdfh",
     "lab": "Anthropic",
     "title": "Disrupting a deceptive recruitment operation",
@@ -641,21 +656,6 @@
       "statement",
       "anthropic",
       "openai"
-    ]
-  },
-  {
-    "id": "cbmiw0fvx3lxte1nczhzzs0zn1ywdgjfsxkwvgz1bmvkwmd1c3fnouhpytnxvkpkvm1oy2hvaxdzdwx3",
-    "lab": "Mistral",
-    "title": "Mistral Crash Dynamics (Crashtral): physics foundation model",
-    "summary": "",
-    "date": "2026-12-03T14:28:28.000Z",
-    "category": "model",
-    "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1NczhzZS0zN1YwdGJfSXkwVGZ1bmVKWmd1c3FNOUhpYTNxVkpkVm1oY2hVaXdzdWx3TEJ1Z2NKc1Frb1RsM2xFXzdxT0VKTUdDRmVzazlVOGpVMHc?oc=5",
-    "tags": [
-      "mistral",
-      "crash",
-      "dynamics",
-      "crashtral"
     ]
   },
   {

@@ -5,8 +5,26 @@
     <link>https://ai-pulse.vercel.app</link>
     <description>Model, feature, API, and research drops from the top AI labs.</description>
     <language>en-us</language>
-    <lastBuildDate>Thu, 31 Dec 2026 13:50:53 GMT</lastBuildDate>
+    <lastBuildDate>Fri, 01 Jan 2027 14:27:24 GMT</lastBuildDate>
     <atom:link href="https://ai-pulse.vercel.app/feed.xml" rel="self" type="application/rss+xml"/>
+    <item>
+      <title>Mistral Crash Dynamics (Crashtral): physics foundation model</title>
+      <link>https://news.google.com/rss/articles/CBMiW0FVX3lxTE1NczhzZS0zN1YwdGJfSXkwVGZ1bmVKWmd1c3FNOUhpYTNxVkpkVm1oY2hVaXdzdWx3TEJ1Z2NKc1Frb1RsM2xFXzdxT0VKTUdDRmVzazlVOGpVMHc?oc=5</link>
+      <guid isPermaLink="false">cbmiw0fvx3lxte1nczhzzs0zn1ywdgjfsxkwvgz1bmvkwmd1c3fnouhpytnxvkpkvm1oy2hvaxdzdwx3</guid>
+      <pubDate>Fri, 01 Jan 2027 05:01:40 GMT</pubDate>
+      <description>Source: Mistral</description>
+      <source url="https://ai-pulse.vercel.app">Mistral</source>
+      <category>model</category>
+    </item>
+    <item>
+      <title>Agentic Resource Discovery 1.0 and Banyan: Connecting Agents to the World&apos;s Open Data</title>
+      <link>https://huggingface.co/blog/agentic-resource-discovery</link>
+      <guid isPermaLink="false">https-huggingface-co-blog-agentic-resource-discovery</guid>
+      <pubDate>Wed, 30 Dec 2026 00:00:00 GMT</pubDate>
+      <description>Source: Hugging Face</description>
+      <source url="https://ai-pulse.vercel.app">Hugging Face</source>
+      <category>feature</category>
+    </item>
     <item>
       <title>60 of our biggest announcements in 2026</title>
       <link>https://blog.google/innovation-and-ai/technology/ai/google-announcements-recap-2026/</link>
@@ -332,15 +350,6 @@
       <category>model</category>
     </item>
     <item>
-      <title>Ash drives a real robot arm from an 8 GB Jetson, with skills learned in simulation</title>
-      <link>https://huggingface.co/blog/MultiverseComputingCAI/ash-on-a-real-robot-arm</link>
-      <guid isPermaLink="false">https-huggingface-co-blog-multiversecomputingcai-ash-on-a-real-robot-arm</guid>
-      <pubDate>Tue, 15 Dec 2026 15:47:52 GMT</pubDate>
-      <description>Source: Hugging Face</description>
-      <source url="https://ai-pulse.vercel.app">Hugging Face</source>
-      <category>feature</category>
-    </item>
-    <item>
       <title>Disrupting a deceptive recruitment operation</title>
       <link>https://news.google.com/rss/articles/CBMiekFVX3lxTE1BRDZHb0E4X2VLY1lYM0RIRlZpYmtJV1VFeVJNcnRZdHlZV3AyWWRjWTFSeWFnWDFHSFlnbENNbzFnZ2ZYTjNIUzF0am40U0hIMmJmby1JN19yb1p1b1J3aFNzYmNVLTc4T2UtLVprV0xLZ1lzQnBweVRn?oc=5</link>
       <guid isPermaLink="false">cbmiekfvx3lxte1brdzhb0e4x2vly1lym0rirlzpymtjv1vfevjncnrzdhlzv3aywwrjwtfsewfnwdfh</guid>
@@ -393,15 +402,6 @@
       <description>Source: Anthropic</description>
       <source url="https://ai-pulse.vercel.app">Anthropic</source>
       <category>feature</category>
-    </item>
-    <item>
-      <title>Mistral Crash Dynamics (Crashtral): physics foundation model</title>
-      <link>https://news.google.com/rss/articles/CBMiW0FVX3lxTE1NczhzZS0zN1YwdGJfSXkwVGZ1bmVKWmd1c3FNOUhpYTNxVkpkVm1oY2hVaXdzdWx3TEJ1Z2NKc1Frb1RsM2xFXzdxT0VKTUdDRmVzazlVOGpVMHc?oc=5</link>
-      <guid isPermaLink="false">cbmiw0fvx3lxte1nczhzzs0zn1ywdgjfsxkwvgz1bmvkwmd1c3fnouhpytnxvkpkvm1oy2hvaxdzdwx3</guid>
-      <pubDate>Thu, 03 Dec 2026 14:28:28 GMT</pubDate>
-      <description>Source: Mistral</description>
-      <source url="https://ai-pulse.vercel.app">Mistral</source>
-      <category>model</category>
     </item>
     <item>
       <title>Joint statement on transition to post-quantum cryptography</title>
